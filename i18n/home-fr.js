@@ -9,7 +9,7 @@ window.AMPLIFY_FR = {
  "hub.g2": "Créer des chatbots",
  "hub.d2": "jeu. 4 mars",
  "hub.r2": "<span class=\"t\">Gestion des connaissances : notebooks &amp; RAG</span>",
- "hub.g3": "MCP NTDeliver",
+ "hub.g3": "A créé un MCP pour NTDeliver : transformez les données d’expédition de médicaments donnés en tableaux de bord et rapports",
  "hub.d3": "jeu. 18 mars",
  "hub.r3": "<span class=\"t\">Connecteurs : intégrés &amp; personnalisés</span>",
  "hub.g4": "Cartes et tableaux de bord IA bien conçus",

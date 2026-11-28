@@ -92,7 +92,7 @@ window.SLIDES_FR = {
  "k093": "<b>ESPEN et Sightsavers</b><span>Créer des chatbots</span>",
  "k094": "jeu. 18 mars",
  "k095": "<b>Connecteurs : intégrés et personnalisés</b><span>Donner à Claude accès à des outils externes, Drive, la messagerie et les données de l’OMS ESPEN</span>",
- "k096": "<b>Standard Co</b><span>MCP NTDeliver</span>",
+ "k096": "<b>Standard Co</b><span>A créé un MCP pour NTDeliver : transformez les données d’expédition de médicaments donnés en tableaux de bord et rapports</span>",
  "k097": "jeu. 1er avr.",
  "k098": "<b>L’IA pour l’analyse et la visualisation de données</b><span>Nettoyage des données de programme, tableaux de bord interactifs et cartes MTN</span>",
  "k099": "<b>Manta Ray Media</b><span>Cartes et tableaux de bord IA bien conçus</span>",
