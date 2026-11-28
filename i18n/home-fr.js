@@ -18,7 +18,7 @@ window.AMPLIFY_FR = {
  "hub.g5": "Utiliser Asana et Claude pour produire des rapports",
  "hub.d5": "jeu. 15 avr.",
  "hub.r5": "<span class=\"t\">L’IA pour les documents &amp; présentations</span>",
- "hub.g6": "À confirmer",
+ "hub.g6": "Utiliser l’IA pour créer un outil d’analyse de couverture permettant aux programmes nationaux d’analyser eux-mêmes leurs enquêtes de couverture",
  "hub.d6": "jeu. 29 avr.",
  "hub.r6": "<span class=\"t\">Présentations de groupe &amp; l’IA pour décider</span>",
  "hub.g7": "Comment l’équipe MTN du Kenya utilise l’IA pour suivre l’approvisionnement en médicaments dans le SIGL",

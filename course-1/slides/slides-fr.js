@@ -1,6 +1,7 @@
 /* French text for the Session 1 slides. Keys match data-i18n attributes in index.html.
    English stays in index.html; edit both when changing copy. */
 window.SLIDES_FR = {
+ "k471": "<b>Task Force for Global Health</b><span>Utiliser l’IA pour créer un outil d’analyse de couverture permettant aux programmes nationaux d’analyser eux-mêmes leurs enquêtes de couverture</span>",
  "k470": "<b>Dickson Kioko</b><span>Comment l’équipe MTN du Kenya utilise l’IA pour suivre l’approvisionnement en médicaments dans le SIGL</span>",
  "k001": "← AMPLIFY",
  "k002": "Diapositives de la session 1 · Introduction et prompts",
