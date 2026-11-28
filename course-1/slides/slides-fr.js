@@ -95,7 +95,7 @@ window.SLIDES_FR = {
  "k096": "<b>Standard Co</b><span>A créé un MCP pour NTDeliver : transformez les données d’expédition de médicaments donnés en tableaux de bord et rapports</span>",
  "k097": "jeu. 1er avr.",
  "k098": "<b>L’IA pour l’analyse et la visualisation de données</b><span>Nettoyage des données de programme, tableaux de bord interactifs et cartes MTN</span>",
- "k099": "<b>Manta Ray Media</b><span>Cartes et tableaux de bord IA bien conçus</span>",
+ "k099": "<b>Manta Ray Media</b><span>Au-delà des cartes et tableaux de bord standard : appliquer de bons principes de design pour un rendu unique</span>",
  "k100": "jeu. 15 avr.",
  "k101": "<b>L’IA pour les documents bureautiques et les présentations</b><span>Rapports, Word/Excel, conception de diapositives et présentation de votre solution</span>",
  "k102": "<b>Elia Muhima Adrien</b><span>Utiliser Asana et Claude pour produire des rapports</span>",

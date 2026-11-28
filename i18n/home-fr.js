@@ -12,7 +12,7 @@ window.AMPLIFY_FR = {
  "hub.g3": "A créé un MCP pour NTDeliver : transformez les données d’expédition de médicaments donnés en tableaux de bord et rapports",
  "hub.d3": "jeu. 18 mars",
  "hub.r3": "<span class=\"t\">Connecteurs : intégrés &amp; personnalisés</span>",
- "hub.g4": "Cartes et tableaux de bord IA bien conçus",
+ "hub.g4": "Au-delà des cartes et tableaux de bord standard : appliquer de bons principes de design pour un rendu unique",
  "hub.d4": "jeu. 1er avr.",
  "hub.r4": "<span class=\"t\">L’IA pour l’analyse de données &amp; les visualisations</span>",
  "hub.g5": "Utiliser Asana et Claude pour produire des rapports",
