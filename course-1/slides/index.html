@@ -100,6 +100,19 @@ h2{font-size:2.6cqw;line-height:1.12;letter-spacing:-.02em;font-weight:700}
 .row{display:grid;grid-template-columns:13cqw 1fr;align-items:center;gap:1cqw;background:var(--muted);border-radius:.7cqw;padding:.6cqw 1cqw;border-left:.35cqw solid var(--sky)}
 .row .k{font-size:.95cqw}
 .row p{font-family:var(--mono);font-size:1cqw}
+.pdf-link{font:600 13px var(--font);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:#fff}
+.pdf-link:hover{border-color:var(--ink)}
+/* PDF export: one slide per 16:9 page, no page chrome or speaker notes, quiz answers revealed */
+@page{size:13.333in 7.5in;margin:0}
+@media print{
+  html,body{background:#fff;padding:0}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  header.doc,.label,.notes,.screen-only{display:none!important}
+  .wrap{max-width:none;margin:0;break-after:page;page-break-after:always}
+  .wrap:last-of-type{break-after:auto;page-break-after:auto}
+  .slide{width:13.333in;height:7.5in;aspect-ratio:auto;border-radius:0;box-shadow:none}
+  .quiz .ans{display:block}
+}
 </style>
 </head>
 <body>
@@ -110,6 +123,7 @@ h2{font-size:2.6cqw;line-height:1.12;letter-spacing:-.02em;font-weight:700}
 <button aria-pressed="true" class="lang-btn" data-lang="en" type="button">EN</button>
 <button aria-pressed="false" class="lang-btn" data-lang="fr" lang="fr" type="button">FR</button>
 </div>
+<a class="pdf-link" download="" href="session-1-slides-en.pdf">Download PDF</a>
 </header>
 <!-- 1 -->
 <div class="wrap" id="s1"><div class="label"><span>Slide 1 · Title</span></div>
@@ -349,7 +363,7 @@ h2{font-size:2.6cqw;line-height:1.12;letter-spacing:-.02em;font-weight:700}
 <div class="card"><span class="k">C</span><p class="ex" data-i18n="k289">Draft TAS results still waiting for Ministry clearance</p><div class="ans no" data-i18n="k290">Not safe<span>Unreleased results</span></div></div>
 <div class="card"><span class="k">D</span><p class="ex" data-i18n="k291">A phone photo of an MDA register page</p><div class="ans no" data-i18n="k292">Not safe<span>Names and household details (PII)</span></div></div>
 </div>
-<p data-i18n="k293" style="font-size:1cqw;color:var(--ink-2)">Presenter: click each card to reveal the answer</p>
+<p class="screen-only" data-i18n="k293" style="font-size:1cqw;color:var(--ink-2)">Presenter: click each card to reveal the answer</p>
 </div>
 <div class="foot"><span></span><span>12</span></div></div>
 <div class="notes" data-i18n="k294"><b>Notes</b>Give the room 60 seconds to vote in the chat before revealing. Most people get A, C and D right. B is the one to slow down on: aggregate data still needs enough people in each cell, and in a low-prevalence setting 3 TT cases in one village can point to a specific person. Ask: how would you make B safe? (Aggregate to district level, or suppress small counts.)</div></div>
@@ -561,6 +575,8 @@ h2{font-size:2.6cqw;line-height:1.12;letter-spacing:-.02em;font-weight:700}
     els.forEach(function(el){ var k = el.getAttribute('data-i18n'), v = fr ? FR[k] : EN[k]; if (v != null) el.innerHTML = v; });
     document.documentElement.lang = lang;
     document.title = titles[lang];
+    var pdf = document.querySelector('.pdf-link');
+    if (pdf) { pdf.href = 'session-1-slides-' + lang + '.pdf'; pdf.textContent = fr ? 'Télécharger le PDF' : 'Download PDF'; pdf.lang = lang; }
     btns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
   }
   var start = 'en';

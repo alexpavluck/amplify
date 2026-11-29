@@ -1307,7 +1307,23 @@
         ],
         "createdAt": "2026-11-16T19:09:00.051Z",
         "reason": "room top border colour identifies the privacy zone (me/team/world)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "ibm plex mono",
+        "files": [
+          "course-1/slides/index.html"
+        ],
+        "createdAt": "2026-11-28T22:16:19.716Z",
+        "reason": "Slide deck keeps the AMPLIFY Session 1 deck design system (backups/chort2Slides-v1-2026-11-21/slides.css), which uses IBM Plex Mono for kickers"
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument sans",
+        "createdAt": "2026-11-29T20:12:55.847Z",
+        "reason": "Site design system: DESIGN.md names Instrument Sans as the single family for every role on amplify-course.com"
       }
     ]
-  }
+  },
+  "buildPath": "code"
 }
