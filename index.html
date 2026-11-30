@@ -232,10 +232,13 @@ button{font:inherit;color:inherit}
 .sched-t button:focus-visible{outline:3px solid var(--sky);outline-offset:4px;border-radius:4px}
 .sched-t .badge{display:inline-flex;align-items:center;gap:.3rem;background:var(--gold);color:var(--ink);border-radius:999px;padding:.15rem .55rem;font-size:.72rem;font-weight:700}
 .sched-t .badge .ic{width:.8em;height:.8em}
-.sched-g{width:30%}
+.sched-g{width:38%}
 .sched-g b{display:block;font-weight:600}
 .sched-g span{display:block;font-size:var(--fs-small);color:var(--ink-2)}
 .sched-g.muted,.hub-sched .muted{color:var(--ink-2)}
+/* every session row the same height, sized to the tallest row (guest name + two-line description) */
+@media (min-width:701px){.hub-sched tbody td{height:6.5rem}}
+@media (min-width:701px) and (max-width:1100px){.hub-sched tbody td{height:8.5rem}}
 .sched-note{margin-top:.75rem;font-size:var(--fs-small);color:var(--ink-2);text-align:left}
 .sched-note b{color:var(--ink)}
 @media (max-width:700px){
