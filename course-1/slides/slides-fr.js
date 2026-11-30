@@ -1,6 +1,7 @@
 /* French text for the Session 1 slides. Keys match data-i18n attributes in index.html.
    English stays in index.html; edit both when changing copy. */
 window.SLIDES_FR = {
+ "k473": "Déposez le fichier issu du site de la session interactive amplify-course.com. Vous recevrez sur Slack le retour de votre formateur·rice sur votre travail.",
  "k471": "<b>Task Force for Global Health</b><span>Un outil d’IA pour analyser les enquêtes de couverture</span>",
  "k470": "<b>Dickson Kioko</b><span>Kenya : l’IA pour suivre les médicaments dans le SIGL</span>",
  "k001": "← AMPLIFY",
@@ -140,13 +141,6 @@ window.SLIDES_FR = {
  "k146": "Vous et les formateurs uniquement",
  "k147": "Déposez vos devoirs (PrénomNom_Devoir#) et recevez des retours en fil de discussion",
  "k148": "Pas d’e-mail · Pas de WhatsApp → 100 % sur Slack (EN et FR bienvenus partout)",
- "k149": "Comment circulent les devoirs et les échanges",
- "k150": "Recevoir, rendre, échanger — dans un seul fil",
- "k151": "Récupérez-le dans #module-N juste après la session en direct",
- "k152": "Travaillez sur votre propre problème MTN réel",
- "k153": "Déposez-le dans votre canal privé ; les formateurs répondent dans le fil",
- "k154": "Participez sur #all-amplify ; chaque session commence par 10 min de présentation des participants",
- "k155": "Activez les notifications Slack sur ordinateur et mobile !",
  "k156": "<b>Notes</b>Présentez Slack : TOUTE la communication, les devoirs, les retours et les échanges sur le contenu du cours se font sur Slack. Pas d’e-mail, pas de WhatsApp.",
  "k157": "Partie 1 · Claude Cowork et Code via Claude Teams",
  "k158": "Cours court : amplify-course.com/shortcourses/claude-teams",
