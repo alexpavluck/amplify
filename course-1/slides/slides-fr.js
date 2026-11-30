@@ -139,7 +139,7 @@ window.SLIDES_FR = {
  "k144": "Présentations, problèmes de la semaine 1, réussites, articles et questions partagées",
  "k145": "#votre-nom (privé)",
  "k146": "Vous et les formateurs uniquement",
- "k147": "Déposez vos devoirs (PrénomNom_Devoir#) et recevez des retours en fil de discussion",
+ "k147": "Nommez votre fichier PrénomNom_Devoir#",
  "k148": "Pas d’e-mail · Pas de WhatsApp → 100 % sur Slack (EN et FR bienvenus partout)",
  "k156": "<b>Notes</b>Présentez Slack : TOUTE la communication, les devoirs, les retours et les échanges sur le contenu du cours se font sur Slack. Pas d’e-mail, pas de WhatsApp.",
  "k157": "Partie 1 · Claude Cowork et Code via Claude Teams",
