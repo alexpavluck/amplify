@@ -156,7 +156,7 @@ h4 { font-size: 16px; font-weight: 700; }
 /* hero */
 .hero { display: grid; gap: 22px; padding-bottom: 8px; }
 .hero h1 { font-size: clamp(38px, 6.4vw, 66px); font-weight: 800; letter-spacing: -.025em; line-height: 1.02; max-width: 15ch; }
-.hero h1 em { font-style: normal; color: var(--accent); }
+.hero h1 em { font-style: normal; color: inherit; }
 .ladder { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
 .ladder a { padding: 14px 14px 16px; text-decoration: none; color: var(--fg); display: grid; gap: 4px; border-right: 1px solid var(--line); position: relative; transition: background .15s ease; }
 .ladder a:last-child { border-right: 0; background: var(--accent-soft); }
@@ -458,8 +458,8 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
   <div class="brand">
    <div class="brand-row">
     <div>
-     <b>Programme Data Academy</b>
-     <span class="eyebrow">Self-paced course</span>
+     <b>AMPLIFY</b>
+     <span class="eyebrow"><span class="lang-en">Short course · Data visualisation</span><span class="lang-fr">Cours court · Visualisation</span></span>
     </div>
     <div class="lang-toggle" role="group" aria-label="Language / Langue">
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
@@ -468,13 +468,14 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
    </div>
   </div>
   <div class="progress" aria-live="polite">
-   <div class="row"><span><span class="lang-en">Your progress</span><span class="lang-fr">Votre progression</span></span><span id="progText"><span class="lang-en">1 section</span><span class="lang-fr">1 section</span></span></div>
+   <div class="row"><span><span class="lang-en">Your progress</span><span class="lang-fr">Votre progression</span></span><span id="progText"><span class="lang-en">3 parts</span><span class="lang-fr">3 parties</span></span></div>
    <div class="bar"><i id="progBar"></i></div>
   </div>
     <nav>
    <ol>
-    <li><a href="#charts"><span class="n">01</span><span><span class="lang-en">Choose the right chart</span><span class="lang-fr">Choisir le bon graphique</span></span></a></li>
-    <li><a href="#charts"><span class="n">↗</span><span><span class="lang-en">Interactive chooser</span><span class="lang-fr">Sélecteur interactif</span></span></a></li>
+    <li><a href="#chooser"><span class="n">01</span><span><span class="lang-en">Interactive chooser</span><span class="lang-fr">Sélecteur interactif</span></span></a></li>
+    <li><a href="#reference"><span class="n">02</span><span><span class="lang-en">Quick reference</span><span class="lang-fr">Aide-mémoire</span></span></a></li>
+    <li><a href="#rules"><span class="n">03</span><span><span class="lang-en">Chart rules</span><span class="lang-fr">Règles de conception</span></span></a></li>
    </ol>
   </nav>
   <nav aria-label="Back">
@@ -488,21 +489,20 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
  <main>
   <!-- ======== 00 START ======== -->
     <section id="start" class="hero">
-   <h1><span class="lang-en">Choose the <em>right visual</em> for programme data</span><span class="lang-fr">Choisissez le <em>bon visuel</em> pour les données de programme</span></h1>
-   <div class="hmeta"><span class="lang-en">Short course</span><span class="lang-fr">Cours court</span></div>
-   <p class="lede"><span class="lang-en">A 20-minute guide to picking the chart that answers your question — with a quick-reference table and programme-specific rules you can use the next time you brief your programme.</span><span class="lang-fr">Un guide de 20 minutes pour choisir le graphique qui répond à votre question — avec un tableau récapitulatif et des règles spécifiques au programme à utiliser lors de votre prochain briefing.</span></p>
+   <h1><span class="lang-en">Choose the right visual for programme data</span><span class="lang-fr">Choisir le bon visuel pour les données de programme</span></h1>
+   <div class="hmeta"><span class="lang-en">AMPLIFY short course · 20 min · Beginner</span><span class="lang-fr">Cours court AMPLIFY · 20 min · Débutant</span></div>
+   <p class="lede"><span class="lang-en">Pick the chart that answers your programme question, inspect a real NTD example, and copy a Tufte-styled prompt built for WHO ESPEN data.</span><span class="lang-fr">Choisissez le graphique qui répond à votre question programmatique, examinez un exemple MTN concret et copiez un prompt conçu selon les principes de Tufte pour les données OMS ESPEN.</span></p>
   </section>
 
-  <!-- ======== 01 WHAT ======== -->
-          <section id="charts">
-   <h2>Choose the right chart</h2>
-   <div class="hmeta">05 · Visualise</div>
-   <p class="lede">The right chart depends on the question, not on the data you happen to have. Answer two or three questions below and the chooser recommends a chart, shows an example, and writes the prompt to build it from your downloaded programme file.</p>
+  <!-- ======== 01 CHOOSER ======== -->
+  <section id="charts">
+   <h2><span class="lang-en">Choose the right chart</span><span class="lang-fr">Choisir le bon graphique</span></h2>
+   <p class="lede"><span class="lang-en">Start from the question your audience needs to answer. Select two or three options below to get a recommended chart, an NTD example, and a ready-to-use prompt for your CSV.</span><span class="lang-fr">Partez de la question à laquelle votre public doit répondre. Sélectionnez deux ou trois options ci-dessous pour obtenir le graphique recommandé, un exemple MTN et un prompt prêt à l’emploi pour votre fichier CSV.</span></p>
 
    <div class="panel chooser" id="chooser">
     <div class="qbar">
-     <div class="hmeta">Chart chooser</div>
-     <button type="button" class="linkbtn" id="ch-reset">Start over</button>
+     <div class="hmeta"><span class="lang-en">Chart chooser</span><span class="lang-fr">Sélecteur de graphique</span></div>
+     <button type="button" class="linkbtn" id="ch-reset"><span class="lang-en">Start over</span><span class="lang-fr">Recommencer</span></button>
     </div>
     <div id="ch-steps" class="chooser"></div>
     <div class="rec" id="ch-rec" hidden aria-live="polite">
@@ -513,20 +513,20 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
      </div>
      <figure class="fig" id="ch-fig" style="margin:0"></figure>
      <div class="grid2">
-      <div><h4 style="margin-bottom:8px">Make it read well</h4><ul class="rules" id="ch-do"></ul></div>
-      <div><h4 style="margin-bottom:8px">Avoid</h4><ul class="rules dont" id="ch-dont"></ul></div>
+      <div><h4 style="margin-bottom:8px"><span class="lang-en">Make it read well</span><span class="lang-fr">Pour une lecture claire</span></h4><ul class="rules" id="ch-do"></ul></div>
+      <div><h4 style="margin-bottom:8px"><span class="lang-en">Avoid</span><span class="lang-fr">À éviter</span></h4><ul class="rules dont" id="ch-dont"></ul></div>
      </div>
      <div class="alts" id="ch-alts"></div>
 
-     <h3 style="margin-top:6px">Build it</h3>
+     <h3 style="margin-top:6px"><span class="lang-en">Build it</span><span class="lang-fr">Le créer</span></h3>
      <ol class="howto">
-      <li><span>Download the IU-level dataset for your disease and country from <a href="#" >your programme data portal</a> (choose IU level, the disease, and all years; export as CSV).</span></li>
-      <li><span>Set your country and disease below, then add the file to your Claude chat along with the prompt.</span></li>
-      <li><span>Check the columns Claude plans to use before it builds, then compare the chart with the checklist above.</span></li>
+      <li><span class="lang-en">Download the IU-level dataset for your disease and country from the <a href="https://espen.afro.who.int/tools-resources/download-data" target="_blank" rel="noopener">WHO ESPEN Data Portal</a> (choose IU level, the disease, and all years; export as CSV).</span><span class="lang-fr">Téléchargez le jeu de données au niveau UI pour votre maladie et votre pays sur le <a href="https://espen.afro.who.int/tools-resources/download-data" target="_blank" rel="noopener">Portail de données OMS ESPEN</a> (niveau UI, maladie, toutes les années ; exportez en CSV).</span></li>
+      <li><span class="lang-en">Set your country and disease below, then attach the CSV to your Claude chat along with the prompt.</span><span class="lang-fr">Indiquez votre pays et votre maladie ci-dessous, puis joignez le fichier CSV à votre conversation Claude avec le prompt.</span></li>
+      <li><span class="lang-en">Review the columns Claude plans to use before it builds, then verify the finished chart against the checklist above.</span><span class="lang-fr">Vérifiez les colonnes que Claude prévoit d’utiliser avant la génération, puis contrôlez le graphique final avec la liste ci-dessus.</span></li>
      </ol>
      <div class="fill-in">
-      <label for="ch-country">Country <input id="ch-country" value="Ghana"></label>
-      <label for="ch-disease">Disease
+      <label for="ch-country"><span class="lang-en">Country</span><span class="lang-fr">Pays</span> <input id="ch-country" value="Ghana"></label>
+      <label for="ch-disease"><span class="lang-en">Disease</span><span class="lang-fr">Maladie</span>
        <select id="ch-disease">
         <option value="lymphatic filariasis (LF)">Lymphatic filariasis (LF)</option>
         <option value="onchocerciasis">Onchocerciasis</option>
@@ -540,42 +540,42 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
     </div>
    </div>
 
-   <h3>Quick reference</h3>
+   <h3 id="reference"><span class="lang-en">Quick reference</span><span class="lang-fr">Aide-mémoire rapide</span></h3>
    <div class="tbl">
     <table class="cheat">
-     <thead><tr><th>If your question is…</th><th>Use</th><th>Programme example</th><th>Not</th></tr></thead>
+     <thead><tr><th><span class="lang-en">If your question is…</span><span class="lang-fr">Si votre question est…</span></th><th><span class="lang-en">Use</span><span class="lang-fr">Utilisez</span></th><th><span class="lang-en">Programme example</span><span class="lang-fr">Exemple programme</span></th><th><span class="lang-en">Avoid</span><span class="lang-fr">À éviter</span></th></tr></thead>
      <tbody>
-      <tr><td>How has it changed over time?</td><td>Line chart</td><td>LF coverage 2014 to latest year</td><td>Bars for 10+ years; a second y-axis</td></tr>
-      <tr><td>Which is biggest or smallest?</td><td>Ranked bar</td><td>Districts by oncho coverage</td><td>Pie chart; unsorted bars</td></tr>
-      <tr><td>Did each one hit the target?</td><td>Bar with target line</td><td>Districts vs the 65% threshold</td><td>Red/green colour alone</td></tr>
-      <tr><td>How big is the gap per item?</td><td>Dumbbell</td><td>Population requiring vs treated</td><td>Two separate charts side by side</td></tr>
-      <tr><td>Where is it?</td><td>District map</td><td>Endemicity by IU, same-year boundaries</td><td>Rainbow colours; mismatched boundary years</td></tr>
-      <tr><td>How is the total split?</td><td>100% stacked bar</td><td>Districts by endemicity status, per disease</td><td>Pie with more than 3 slices</td></tr>
-      <tr><td>When will we get there?</td><td>Trend with projection</td><td>Districts needing MDA, forecast to target</td><td>Forecast drawn like real data</td></tr>
-      <tr><td>What's the one number?</td><td>Headline number</td><td>People treated in the latest complete year</td><td>A one-bar chart</td></tr>
-      <tr><td>What was submitted when?</td><td>Status grid</td><td>JAP components × year</td><td>Colour without a symbol or label</td></tr>
-      <tr><td>Patterns across many districts and years?</td><td>Heatmap</td><td>IU coverage, 2016 to latest year</td><td>A line per district</td></tr>
-      <tr><td>Are two measures linked?</td><td>Scatter plot</td><td>Effective rounds vs coverage, per IU</td><td>Reading it as cause and effect</td></tr>
+      <tr><td><span class="lang-en">How has it changed over time?</span><span class="lang-fr">Comment cela évolue-t-il dans le temps ?</span></td><td><span class="lang-en">Line chart</span><span class="lang-fr">Courbe</span></td><td><span class="lang-en">LF coverage 2014 to latest year</span><span class="lang-fr">Couverture FL de 2014 à la dernière année</span></td><td><span class="lang-en">Bars for 10+ years; dual y-axes; smooth curves</span><span class="lang-fr">Barres sur 10+ ans ; double axe Y ; courbes lissées</span></td></tr>
+      <tr><td><span class="lang-en">Which is biggest or smallest?</span><span class="lang-fr">Lequel est le plus élevé ou le plus bas ?</span></td><td><span class="lang-en">Ranked bar</span><span class="lang-fr">Barres triées</span></td><td><span class="lang-en">Districts by oncho coverage</span><span class="lang-fr">Districts par couverture oncho</span></td><td><span class="lang-en">Pie chart; unsorted bars</span><span class="lang-fr">Camembert ; barres non triées</span></td></tr>
+      <tr><td><span class="lang-en">Did each one hit the target?</span><span class="lang-fr">Chacun a-t-il atteint la cible ?</span></td><td><span class="lang-en">Bar with target line</span><span class="lang-fr">Barres avec ligne seuil</span></td><td><span class="lang-en">Districts vs the 65% threshold</span><span class="lang-fr">Districts face au seuil de 65 %</span></td><td><span class="lang-en">Red/green colour alone</span><span class="lang-fr">Rouge/vert sans étiquette</span></td></tr>
+      <tr><td><span class="lang-en">How big is the gap per item?</span><span class="lang-fr">Quelle est l’ampleur de l’écart ?</span></td><td><span class="lang-en">Dumbbell</span><span class="lang-fr">Haltères</span></td><td><span class="lang-en">Population requiring vs treated</span><span class="lang-fr">Population à traiter vs traitée</span></td><td><span class="lang-en">Two separate charts side by side</span><span class="lang-fr">Deux graphiques côte à côte</span></td></tr>
+      <tr><td><span class="lang-en">Where is it?</span><span class="lang-fr">Où se situe le problème ?</span></td><td><span class="lang-en">District map</span><span class="lang-fr">Carte par district</span></td><td><span class="lang-en">Endemicity by IU, same-year boundaries</span><span class="lang-fr">Endémicité par UI, limites de la même année</span></td><td><span class="lang-en">Rainbow colours; mismatched boundary years</span><span class="lang-fr">Palette arc-en-ciel ; limites décalées</span></td></tr>
+      <tr><td><span class="lang-en">How is the total split?</span><span class="lang-fr">Comment le total se répartit-il ?</span></td><td><span class="lang-en">100% stacked bar</span><span class="lang-fr">Barres empilées 100 %</span></td><td><span class="lang-en">Districts by endemicity status, per disease</span><span class="lang-fr">Districts par statut d’endémicité et maladie</span></td><td><span class="lang-en">Pie with more than 3 slices</span><span class="lang-fr">Camembert à plus de 3 parts</span></td></tr>
+      <tr><td><span class="lang-en">When will we get there?</span><span class="lang-fr">Quand atteindrons-nous l’objectif ?</span></td><td><span class="lang-en">Trend with projection</span><span class="lang-fr">Tendance avec projection</span></td><td><span class="lang-en">Districts needing MDA, forecast to target</span><span class="lang-fr">Districts nécessitant TDM, projection</span></td><td><span class="lang-en">Forecast drawn like real data</span><span class="lang-fr">Projection tracée comme des données réelles</span></td></tr>
+      <tr><td><span class="lang-en">What’s the one number?</span><span class="lang-fr">Quel est le chiffre clé ?</span></td><td><span class="lang-en">Headline number</span><span class="lang-fr">Chiffre clé</span></td><td><span class="lang-en">People treated in the latest complete year</span><span class="lang-fr">Personnes traitées sur la dernière année complète</span></td><td><span class="lang-en">A one-bar chart or gauge</span><span class="lang-fr">Graphique à une barre ou jauge</span></td></tr>
+      <tr><td><span class="lang-en">What was submitted when?</span><span class="lang-fr">Qu’est-ce qui a été soumis et quand ?</span></td><td><span class="lang-en">Status grid</span><span class="lang-fr">Grille de statut</span></td><td><span class="lang-en">JAP components × year</span><span class="lang-fr">Composantes JAP × année</span></td><td><span class="lang-en">Colour without a symbol or label</span><span class="lang-fr">Couleur sans symbole ni étiquette</span></td></tr>
+      <tr><td><span class="lang-en">Patterns across many districts and years?</span><span class="lang-fr">Tendances sur de nombreux districts et années ?</span></td><td><span class="lang-en">Heatmap</span><span class="lang-fr">Carte de chaleur</span></td><td><span class="lang-en">IU coverage, 2016 to latest year</span><span class="lang-fr">Couverture UI, 2016 à dernière année</span></td><td><span class="lang-en">A line per district</span><span class="lang-fr">Une courbe par district</span></td></tr>
+      <tr><td><span class="lang-en">Are two measures linked?</span><span class="lang-fr">Deux indicateurs sont-ils liés ?</span></td><td><span class="lang-en">Scatter plot</span><span class="lang-fr">Nuage de points</span></td><td><span class="lang-en">Effective rounds vs coverage, per IU</span><span class="lang-fr">Tours efficaces vs couverture par UI</span></td><td><span class="lang-en">Reading correlation as cause</span><span class="lang-fr">Confondre corrélation et causalité</span></td></tr>
      </tbody>
     </table>
    </div>
 
-   <div class="grid2">
+   <div class="grid2" id="rules">
     <div class="panel">
-     <h4>Chart rules for programme data</h4>
+     <h4><span class="lang-en">Chart rules for programme data</span><span class="lang-fr">Règles graphiques pour les données de programme</span></h4>
      <ul class="rules">
-      <li>One y-axis per chart. Put coverage (%) and people treated (counts) on separate charts.</li>
-      <li>Start percentage axes at 0 and draw the programme threshold as a reference line.</li>
-      <li>Dash or flag the latest year if it looks incompletely reported.</li>
-      <li>Use shades of one colour for ordered categories like endemicity; a different colour only when categories are unrelated.</li>
-      <li>Label lines directly and always give a legend; never rely on colour alone.</li>
-      <li>Put the table and years under every chart.</li>
+      <li><span class="lang-en"><strong>Lead with the finding.</strong> Write a sentence-case title that states the takeaway and number, with units and years underneath. No eyebrow labels or multi-colour titles.</span><span class="lang-fr"><strong>Commencez par le constat.</strong> Rédigez un titre clair qui énonce le résultat et le chiffre, avec unités et années dessous. Pas de surtitre ni de mots multicolores dans le titre.</span></li>
+      <li><span class="lang-en"><strong>Direct labels over legends.</strong> Put names right beside lines and values on bars; drop legend boxes wherever labels fit.</span><span class="lang-fr"><strong>Étiquettes directes plutôt que légendes.</strong> Placez les noms au bout des courbes et les valeurs sur les barres ; supprimez la légende dès que possible.</span></li>
+      <li><span class="lang-en"><strong>One y-axis per chart, straight lines between years.</strong> Stack coverage (%) and people treated (counts) on separate aligned charts, and never smooth annual points with curved splines.</span><span class="lang-fr"><strong>Un seul axe Y et des segments droits.</strong> Superposez couverture (%) et personnes traitées sur deux graphiques alignés, sans courbes lissées entre années.</span></li>
+      <li><span class="lang-en"><strong>Draw policy thresholds and flag anomalies.</strong> Mark 65% / 75% targets with a dashed line, dash incomplete latest years, and annotate &gt;100% coverage outliers instead of clipping them.</span><span class="lang-fr"><strong>Tracez les seuils et signalez les anomalies.</strong> Ajoutez une ligne pointillée au seuil (65 % / 75 %), tracez les années incomplètes en pointillés et annotez toute couverture &gt;100 % sans la tronquer.</span></li>
+      <li><span class="lang-en"><strong>One colour does the work.</strong> Highlight the finding in one strong accent with muted grey context, or use shades of one CVD-safe colour for ordered bands — with neutral grey for no data / no MDA.</span><span class="lang-fr"><strong>Une couleur pour ce qui compte.</strong> Mettez le constat en valeur avec une seule teinte d’accent sur fond gris neutre, ou un dégradé monochrome accessible daltoniens, avec du gris neutre pour « sans données / sans TDM ».</span></li>
+      <li><span class="lang-en"><strong>Slide-ready footer.</strong> Put the dataset table, geography, and year range cleanly under every chart so it stands on its own when pasted into a briefing.</span><span class="lang-fr"><strong>Pied de source prêt pour les diapositives.</strong> Indiquez le tableau, le pays et les années sous chaque graphique afin qu’il reste autonome dans une présentation.</span></li>
      </ul>
     </div>
     <div class="panel">
-     <h4>Not sure? Ask Claude to choose</h4>
-     <p style="font-size:15px;color:var(--muted)">Describe the question and audience and let Claude propose the chart before it builds anything.</p>
-     <div class="prompt" id="ch-ask">I have attached the IU-level programme dataset for [COUNTRY] and [YOUR DISEASE]. I want to show [YOUR QUESTION] to [AUDIENCE]. Using only this file, recommend the best chart type and explain why, name one alternative you rejected and why, and list the columns you'd use. Wait for my go-ahead before building it.</div>
+     <h4><span class="lang-en">Not sure? Ask Claude to choose</span><span class="lang-fr">Vous hésitez ? Demandez à Claude de choisir</span></h4>
+     <p style="font-size:15px;color:var(--muted)"><span class="lang-en">Describe the question and audience and let Claude propose the chart before it builds anything.</span><span class="lang-fr">Décrivez la question et le public cible pour que Claude propose le graphique avant de le construire.</span></p>
+     <div class="prompt" id="ch-ask">I have attached the IU-level programme dataset for [COUNTRY] and [YOUR DISEASE]. I want to show [YOUR QUESTION] to [AUDIENCE]. Using only this file, recommend the best chart type and explain why, name one alternative you rejected and why, and list the columns you'd use. Follow Edward Tufte's direct-labelling approach: insight-first title with units (no eyebrow or recoloured title words), direct labels instead of a legend where possible, straight segments for annual data, one accent colour plus muted grey context, and annotations for thresholds, incomplete years, or &gt;100% anomalies. Wait for my go-ahead before building it.</div>
     </div>
    </div>
   </section>
@@ -585,32 +585,46 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
 <script>
 (function () {
  var store = {
-  get: function (k) { try { return JSON.parse(localStorage.getItem('programme-data-academy:' + k)); } catch (e) { return null; } },
-  set: function (k, v) { try { localStorage.setItem('programme-data-academy:' + k, JSON.stringify(v)); } catch (e) {} }
+  get: function (k) { try { return JSON.parse(localStorage.getItem('amplify-choose-visual:' + k)); } catch (e) { return null; } },
+  set: function (k, v) { try { localStorage.setItem('amplify-choose-visual:' + k, JSON.stringify(v)); } catch (e) {} }
  };
  var toastEl = document.getElementById('toast'), toastT;
  function toast(msg) { toastEl.textContent = msg; toastEl.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('on'); }, 1600); }
 
  /* ---------- language (EN/FR) ---------- */
+ var curLang = 'en';
  var langBtns = document.querySelectorAll('.lang-toggle [data-lang]');
  function setLang(lang) {
-  document.documentElement.lang = lang;
-  document.body.classList.toggle('fr', lang === 'fr');
-  langBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
-  try { localStorage.setItem('programme-data-academy:lang', lang); } catch (e) {}
+  curLang = lang === 'fr' ? 'fr' : 'en';
+  document.documentElement.lang = curLang;
+  document.body.classList.toggle('fr', curLang === 'fr');
+  langBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === curLang)); });
+  try { localStorage.setItem('amplify-lang', curLang); } catch (e) {}
+  if (typeof renderChooser === 'function') renderChooser(false);
  }
  langBtns.forEach(function (btn) {
   btn.addEventListener('click', function () { setLang(btn.getAttribute('data-lang')); });
  });
- try { var savedLang = localStorage.getItem('programme-data-academy:lang'); if (savedLang === 'fr' || savedLang === 'en') setLang(savedLang); } catch (e) {}
+ try {
+  var qLang = new URLSearchParams(location.search).get('lang');
+  var savedLang = localStorage.getItem('amplify-lang') || localStorage.getItem('programme-data-academy:lang');
+  if (qLang === 'fr' || qLang === 'en') curLang = qLang;
+  else if (savedLang === 'fr' || savedLang === 'en') curLang = savedLang;
+  else if (/^fr\b/i.test(navigator.language || '')) curLang = 'fr';
+  document.documentElement.lang = curLang;
+  document.body.classList.toggle('fr', curLang === 'fr');
+  langBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === curLang)); });
+ } catch (e) {}
 
  function copyText(text, el) {
-  function fallback() { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); toast('Selected. Press Ctrl/Cmd+C to copy'); }
-  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { toast('Copied'); }, fallback);
+  var fr = curLang === 'fr';
+  function fallback() { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); toast(fr ? 'Sélectionné. Appuyez sur Ctrl/Cmd+C' : 'Selected. Press Ctrl/Cmd+C to copy'); }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { toast(fr ? 'Copié' : 'Copied'); }, fallback);
   else fallback();
  }
  function addCopy(el) {
-  var b = document.createElement('button'); b.type = 'button'; b.className = 'copy'; b.textContent = 'Copy';
+  var old = el.querySelector('.copy'); if (old) old.remove();
+  var b = document.createElement('button'); b.type = 'button'; b.className = 'copy'; b.textContent = curLang === 'fr' ? 'Copier' : 'Copy';
   b.addEventListener('click', function () { var t = el.cloneNode(true); t.querySelector('.copy') && t.querySelector('.copy').remove(); copyText(t.textContent.trim(), el); });
   el.appendChild(b);
  }
@@ -809,9 +823,9 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
   fc: ['query_disease_data', 'Forecast table for the disease'],
   japs: ['list_japs', 'JAP submissions and the status of each component']
  };
- var CHECK = 'Before building, briefly note which columns from the attached file you\'ll use and flag any year that looks incompletely reported.';
- function manyNote(a) { return a.items === 'many' ? ' There are many districts, so show the 15 that matter most in the chart and put every district in a sortable table below it.' : ''; }
-
+var TUFTE = 'Style rules: write a plain sentence-case title stating the key finding and number (no eyebrow label above it and no italic or recoloured words in the title); put units and year range right under the title; label series or bars directly instead of using a legend box wherever labels fit; use straight line segments between years (never smooth curves); use one loud accent for the main focus with muted greys for context on a clean white background (no heavy card boxes or drop shadows); annotate 1–2 key moments or >100% coverage anomalies directly on the chart; put tabular numerals on figures; and end with a plain source line naming the table and years.';
+var CHECK = 'Before building, briefly note which columns from the attached file you\'ll use and flag any incomplete reporting year or >100% anomaly. ' + TUFTE;
+function manyNote(a) { return a.items === 'many' ? ' There are many districts, so chart the 15 that matter most and list every district in a sortable table below.' : ''; }
  var RECS = {
   line: {
    name: 'Line chart',
@@ -828,13 +842,13 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
    dos: ['Up to four lines; label each one at its end', 'Dash the latest year if it looks incompletely reported', 'Draw the programme threshold as a dashed reference line', 'Hover shows the exact value and year'],
    donts: ['Bars for ten or more years (they hide the trend)', 'A second y-axis for a different measure', 'Joining a gap year as if it were reported'],
    src: ['country'],
-   prompt: function (a) {
-    var meas = a.unit === 'count' ? 'people treated for {D}' : '{D} epidemiological coverage (%)';
-    return 'The IU-level dataset for {D} in {C} is attached — using this file only, make a line chart of ' + meas + ' in {C} from 2014 to the latest year available, using the attached file\'s yearly rows. Years on the x-axis and a single y-axis starting at 0.' +
-     (a.unit === 'count' ? '' : ' Add a dashed reference line at the programme effective-coverage threshold for {D}.') +
-     (a.n === 'few' ? ' Add the other diseases or regions I need to compare, up to four lines in total, each labelled directly at its end, plus a legend.' : '') +
-     ' If the latest year looks incompletely reported, draw it as a dashed segment and say why. Add hover tooltips and a source line naming the table and years. ' + CHECK;
-   },
+  prompt: function (a) {
+   var meas = a.unit === 'count' ? 'people treated for {D}' : '{D} epidemiological coverage (%)';
+   return 'The IU-level dataset for {D} in {C} is attached — using this file only, make a line chart of ' + meas + ' in {C} from 2014 to the latest year available, using the attached file\'s yearly rows. Years on the x-axis and a single y-axis starting at 0.' +
+    (a.unit === 'count' ? '' : ' Add a labelled dashed reference line at the programme effective-coverage threshold for {D}.') +
+    (a.n === 'few' ? ' Compare up to four diseases or regions, each labelled directly at the end of its line (no legend box).' : ' Label the series directly at the end of the line (no legend box).') +
+    ' If the latest year looks incompletely reported, draw that final segment dashed with a direct callout explaining why. ' + CHECK;
+  },
    alts: ['twoline', 'smallmult', 'forecast']
   },
   twoline: {
@@ -888,19 +902,18 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
   },
   barref: {
    name: 'Bar chart with a target line',
-   why: 'Bars for each district with the threshold drawn across them. Bars that miss get a contrasting colour, and the legend names it, so misses stand out without relying on colour alone.',
-   draw: function () {
-    return fig('Districts against the 65% threshold', 'LF epidemiological coverage, latest complete year',
-     hbars({ items: DISTRICTS.map(function (d) { return { l: d[0], v: d[1], cls: d[1] < 65 ? 'f2' : 'f1' }; }), max: 100, ticks: [0, 25, 50, 75, 100], ref: { v: 65, label: 'programme 65%' }, label: 'Bar chart of district coverage with a 65% threshold line' }) +
-     legend([['b1', 'Met threshold'], ['b2', 'Below threshold']]), '5 of 12 districts below 65%');
-   },
-   dos: ['State how many missed, out of how many', 'Use the right threshold: 65% for LF and oncho, 75% of school-age children for SCH and STH', 'Name the year beside the title'],
-   donts: ['Red and green as the only signal', 'Counting districts that didn\'t need MDA as misses'],
-   src: ['iu'],
-   prompt: function (a) {
-    return 'The IU-level dataset for {D} in {C} is attached — using this file only, make a horizontal bar chart of {D} epidemiological coverage by district (IU) in {C} for the latest complete year, sorted high to low. Draw a dashed vertical line at the programme effective-coverage threshold for {D}. Colour bars below the threshold in a contrasting colour and add a legend, so the meaning isn\'t carried by colour alone. Report how many districts were below the threshold out of how many had MDA that year, and leave out districts that didn\'t need MDA.' + manyNote(a) +
-     ' Add hover tooltips and a source line with table and year. ' + CHECK;
-   },
+  why: 'Bars for each district with the threshold drawn across them. Highlight missed districts in one contrasting accent while keeping districts that met the target muted, and label values directly.',
+  draw: function () {
+   return fig('Districts against the 65% threshold', 'LF epidemiological coverage, latest complete year',
+    hbars({ items: DISTRICTS.map(function (d) { return { l: d[0], v: d[1], cls: d[1] < 65 ? 'f2' : 'f1' }; }), max: 100, ticks: [0, 25, 50, 75, 100], ref: { v: 65, label: 'programme 65%' }, label: 'Bar chart of district coverage with a 65% threshold line' }) +
+    legend([['b1', 'Met threshold'], ['b2', 'Below threshold']]), '5 of 12 districts below 65%');
+  },
+  dos: ['State how many missed, out of how many ran MDA', 'Use the right threshold: 65% for LF and oncho, 75% of school-age children for SCH and STH', 'Label bar values directly and annotate any >100% anomaly honestly'],
+  donts: ['Red and green as the only signal', 'Counting districts that didn\'t need MDA as misses', 'Silently clipping values over 100%'],
+  src: ['iu'],
+  prompt: function (a) {
+   return 'The IU-level dataset for {D} in {C} is attached — using this file only, make a horizontal bar chart of {D} epidemiological coverage by district (IU) in {C} for the latest complete year, sorted high to low. Draw a labelled dashed vertical line at the programme effective-coverage threshold for {D}. Highlight bars below the threshold in one contrasting colour, keep bars at or above the threshold muted, and print each value at the end of its bar. State how many districts missed the threshold out of how many held MDA, leave out districts without MDA, and flag any >100% coverage anomaly honestly without clipping.' + manyNote(a) + ' ' + CHECK;
+  },
    alts: ['barh', 'mapnum', 'dumbbell']
   },
   dumbbell: {
@@ -912,12 +925,12 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
      hbars({ items: d.map(function (x) { return { l: x[0], a: x[1], b: x[2] }; }), max: 450e3, ticks: [0, 150e3, 300e3, 450e3], fmt: big, label: 'Dumbbell chart of population requiring versus treated' }) +
      legend([['bq2', 'Population requiring MDA'], ['bq4', 'Population treated']]));
    },
-   dos: ['Two shades of one colour, with a legend', 'Sort rows by the size of the gap', 'Show both numbers and the % on hover'],
-   donts: ['Two separate bar charts side by side', 'Stacking treated on top of requiring (double-counts)'],
-   src: ['iu'],
-   prompt: function (a) {
-    return 'The IU-level dataset for {D} in {C} is attached — using this file only, make a dumbbell chart for {C} comparing population requiring MDA with population treated for {D}, one row per district (IU), for the latest complete year. Use two shades of one colour for the two dots, joined by a line, and sort rows by the size of the gap. Add a legend, hover tooltips showing both numbers and the coverage, and a source line.' + manyNote(a) + ' ' + CHECK;
-   },
+  dos: ['Two shades of one colour with direct labels on the top row', 'Sort rows by the size of the gap', 'Show both numbers and the % on hover'],
+  donts: ['Two separate bar charts side by side', 'Stacking treated on top of requiring (double-counts)'],
+  src: ['iu'],
+  prompt: function (a) {
+   return 'The IU-level dataset for {D} in {C} is attached — using this file only, make a dumbbell chart for {C} comparing population requiring MDA with population treated for {D}, one row per district (IU), for the latest complete year. Use two shades of one colour for the two dots joined by a line, label the two dots directly on the first row instead of a legend box, and sort rows by the size of the gap.' + manyNote(a) + ' ' + CHECK;
+  },
    alts: ['barref', 'barh']
   },
   stackh: {
@@ -1051,8 +1064,8 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
    dos: ['Right-align numbers', 'A dash for "no data", never 0', 'Filters for region and status, plus search'],
    donts: ['Hundreds of rows with no filter', 'Mixing years in one column without saying so'],
    src: ['iu'],
-   prompt: 'The IU-level dataset for [COUNTRY] is attached — using this file only, build an interactive table for {C} with one row per district (IU): region, {D} endemicity, latest complete year, epidemiological coverage, cumulative rounds and effective rounds. Let me filter by region and status, search by district name, and sort any column. Right-align numbers, show a dash for no data rather than 0, and add a source line with table and year. ' + CHECK,
-   alts: ['barh', 'mapcat']
+  prompt: 'The IU-level dataset for {C} is attached — using this file only, build an interactive table for {C} with one row per district (IU): region, {D} endemicity, latest complete year, epidemiological coverage, cumulative rounds and effective rounds. Let me filter by region and status, search by district name, and sort any column. Right-align numbers with tabular numerals, show a dash for no data rather than 0, and add a source line with table and year. ' + CHECK,
+  alts: ['barh', 'mapcat']
   }
  };
 
@@ -1099,64 +1112,112 @@ footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--lin
   }
  }
 
- var ch = store.get('chooser') || { a: {} }, stepsEl = document.getElementById('ch-steps'), recEl = document.getElementById('ch-rec');
- function steps() {
-  var list = [{ k: 'goal', q: 'What should the chart help someone answer?', o: GOALS }];
-  if (ch.a.goal) FOLLOW[ch.a.goal].forEach(function (f) { if (!f.when || f.when(ch.a)) list.push(f); });
-  return list;
- }
- function renderChooser(scroll) {
-  var list = steps(), html = '', done = true;
-  list.forEach(function (st, i) {
-   if (!done) return;
-   html += '<fieldset class="qstep"><legend><span>' + st.q + '</span><span class="qn">Q' + (i + 1) + '</span></legend><div class="qopts">' +
-    st.o.map(function (o) { return '<button type="button" data-k="' + st.k + '" data-v="' + o[0] + '" aria-pressed="' + (ch.a[st.k] === o[0]) + '"><strong>' + o[1] + '</strong><span>' + o[2] + '</span></button>'; }).join('') + '</div></fieldset>';
-   if (!ch.a[st.k]) done = false;
-  });
-  stepsEl.innerHTML = html;
-  if (!done) { recEl.hidden = true; return; }
-  var wasHidden = recEl.hidden;
-  showRec(ch.alt || pick(ch.a), !!ch.alt);
-  if (scroll && wasHidden) recEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
- }
- var curRec;
- function showRec(id, isAlt) {
-  var r = RECS[id]; curRec = id;
-  recEl.hidden = false;
-  document.getElementById('ch-kicker').textContent = isAlt ? 'Alternative you picked' : 'Recommended for your question';
-  document.getElementById('ch-name').textContent = r.name;
-  document.getElementById('ch-why').textContent = r.why;
-  document.getElementById('ch-fig').innerHTML = r.draw(ch.a);
-  document.getElementById('ch-do').innerHTML = r.dos.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
-  document.getElementById('ch-dont').innerHTML = r.donts.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
-  var alts = r.alts.slice(); var main = pick(ch.a); if (isAlt && alts.indexOf(main) < 0) alts.unshift(main);
-  document.getElementById('ch-alts').innerHTML = '<span>Also consider:</span>' + alts.filter(function (x) { return x !== id; }).map(function (x) { return '<button type="button" data-rec="' + x + '">' + RECS[x].name + (x === main ? ' (recommended)' : '') + '</button>'; }).join('');
-  writeChartPrompt();
- }
- function writeChartPrompt() {
-  var r = RECS[curRec], el = document.getElementById('ch-prompt');
-  var c = document.getElementById('ch-country').value.trim() || '[COUNTRY]', d = document.getElementById('ch-disease').value;
-  el.textContent = (typeof r.prompt === 'function' ? r.prompt(ch.a) : r.prompt).replace(/\{C\}/g, c).replace(/\{D\}/g, d);
-  addCopy(el);
- }
- stepsEl.addEventListener('click', function (e) {
-  var b = e.target.closest('button[data-k]'); if (!b) return;
-  var k = b.getAttribute('data-k'), list = steps().map(function (s) { return s.k; }), idx = list.indexOf(k);
-  list.slice(idx + 1).forEach(function (x) { delete ch.a[x]; });
-  if (k === 'goal') ch.a = {};
-  ch.a[k] = b.getAttribute('data-v'); delete ch.alt;
-  store.set('chooser', ch); renderChooser(true);
+var FR_GOALS = {
+ trend: ['Voir l’évolution dans le temps', 'La couverture progresse-t-elle ? Moins de districts nécessitent-ils un TDM ?'],
+ compare: ['Comparer des districts, maladies ou pays', 'Quels districts ont la couverture la plus faible ?'],
+ target: ['Comparer à un objectif', 'Quels districts sont sous 65 % ? Quand atteindre l’élimination ?'],
+ where: ['Montrer où cela se passe', 'Où l’onchocercose est-elle encore endémique ?'],
+ share: ['Montrer la répartition d’un total', 'Quelle part des districts a arrêté le TDM ?'],
+ headline: ['Mettre en avant un chiffre clé', 'Combien de personnes ont été traitées l’an dernier ?'],
+ status: ['Suivre des statuts dans une grille', 'Quels formulaires JAP ont été soumis chaque année ?'],
+ relate: ['Voir si deux mesures sont liées', 'Les districts avec plus de tours ont-ils une meilleure couverture ?'],
+ lookup: ['Consulter des chiffres précis', 'Détail pour chaque district']
+};
+var FR_REC_NAMES = {
+ line: 'Courbe', twoline: 'Deux courbes alignées', smallmult: 'Petits multiples',
+ barh: 'Barres triées', barref: 'Barres avec ligne seuil', dumbbell: 'Graphique en haltères',
+ stackh: 'Barres empilées 100 %', stack100: 'Colonnes empilées dans le temps',
+ mapcat: 'Carte par catégorie', mapnum: 'Carte par classes de valeur',
+ forecast: 'Tendance avec projection', stat: 'Chiffre clé',
+ statusgrid: 'Grille de statut', heatmap: 'Carte de chaleur',
+ scatter: 'Nuage de points', table: 'Tableau filtrable'
+};
+var FR_FOLLOW_Q = {
+ n: ['Combien de courbes souhaitez-vous afficher ?', { one: ['Une seule', 'Une maladie, un pays ou un district'], few: ['Deux à quatre', 'ex. FL et oncho côte à côte'], many: ['Cinq ou plus', 'ex. chaque région'] }],
+ unit: ['Que mesurez-vous ?', { pct: ['Des pourcentages', 'ex. couverture épidémiologique'], count: ['Des effectifs', 'ex. personnes traitées'], both: ['Les deux', 'ex. couverture et personnes traitées'] }],
+ vals: ['De quelles valeurs disposez-vous par élément ?', { one: ['Un seul chiffre', 'ex. couverture'], two: ['Deux chiffres à comparer', 'ex. population à traiter vs traitée'], parts: ['Une répartition', 'ex. districts par statut d’endémicité'] }],
+ items: ['Combien d’éléments ?', { few: ['Jusqu’à environ 15', 'ex. régions ou maladies'], many: ['Plus de 15', 'ex. tous les districts du pays'] }],
+ kind: ['Quel type d’objectif ?', { line: ['Un seuil fixe', 'ex. 65 % de couverture épidémiologique'], pair: ['Prévu vs réalisé', 'ex. population à traiter vs traitée'], time: ['Une date cible', 'ex. élimination d’ici 2030'] }],
+ colour: ['Que doit représenter la couleur de chaque district ?', { cat: ['Un statut ou une catégorie', 'ex. endémicité'], num: ['Un nombre', 'ex. couverture %'] }],
+ when: ['À un moment donné ou sur plusieurs années ?', { once: ['Un moment précis', 'ex. dernière année complète'], time: ['Sur plusieurs années', 'ex. évolution depuis 2016'] }],
+ cell: ['Que contient chaque cellule ?', { state: ['Un statut', 'ex. accepté, soumis, manquant'], num: ['Un nombre', 'ex. couverture par district et par année'] }]
+};
+
+var ch = store.get('chooser') || { a: {} }, stepsEl = document.getElementById('ch-steps'), recEl = document.getElementById('ch-rec');
+function steps() {
+ var list = [{ k: 'goal', q: 'What should the chart help someone answer?', o: GOALS }];
+ if (ch.a.goal) FOLLOW[ch.a.goal].forEach(function (f) { if (!f.when || f.when(ch.a)) list.push(f); });
+ return list;
+}
+function renderChooser(scroll) {
+ var fr = curLang === 'fr';
+ var list = steps(), html = '', done = true;
+ list.forEach(function (st, i) {
+  if (!done) return;
+  var qText = st.q;
+  if (fr) qText = st.k === 'goal' ? 'À quelle question le graphique doit-il répondre ?' : (FR_FOLLOW_Q[st.k] ? FR_FOLLOW_Q[st.k][0] : st.q);
+  html += '<fieldset class="qstep"><legend><span>' + qText + '</span><span class="qn">Q' + (i + 1) + '</span></legend><div class="qopts">' +
+   st.o.map(function (o) {
+    var t1 = o[1], t2 = o[2];
+    if (fr && st.k === 'goal' && FR_GOALS[o[0]]) { t1 = FR_GOALS[o[0]][0]; t2 = FR_GOALS[o[0]][1]; }
+    else if (fr && FR_FOLLOW_Q[st.k] && FR_FOLLOW_Q[st.k][1][o[0]]) { t1 = FR_FOLLOW_Q[st.k][1][o[0]][0]; t2 = FR_FOLLOW_Q[st.k][1][o[0]][1]; }
+    return '<button type="button" data-k="' + st.k + '" data-v="' + o[0] + '" aria-pressed="' + (ch.a[st.k] === o[0]) + '"><strong>' + t1 + '</strong><span>' + t2 + '</span></button>';
+   }).join('') + '</div></fieldset>';
+  if (!ch.a[st.k]) done = false;
  });
- document.getElementById('ch-alts').addEventListener('click', function (e) {
-  var b = e.target.closest('button[data-rec]'); if (!b) return;
-  var id = b.getAttribute('data-rec');
-  if (id === pick(ch.a)) delete ch.alt; else ch.alt = id;
-  store.set('chooser', ch); showRec(id, !!ch.alt);
- });
- document.getElementById('ch-reset').addEventListener('click', function () { ch = { a: {} }; store.set('chooser', ch); renderChooser(); stepsEl.querySelector('button').focus(); });
- ['ch-country', 'ch-disease'].forEach(function (id) { document.getElementById(id).addEventListener('input', function () { if (curRec) writeChartPrompt(); }); });
- renderChooser();
- addCopy(document.getElementById('ch-ask'));
+ stepsEl.innerHTML = html;
+ var askEl = document.getElementById('ch-ask');
+ if (askEl) addCopy(askEl);
+ if (!done) { recEl.hidden = true; return; }
+ var wasHidden = recEl.hidden;
+ showRec(ch.alt || pick(ch.a), !!ch.alt);
+ if (scroll && wasHidden) recEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+var curRec;
+function showRec(id, isAlt) {
+ var fr = curLang === 'fr';
+ var r = RECS[id]; curRec = id;
+ recEl.hidden = false;
+ document.getElementById('ch-kicker').textContent = fr
+  ? (isAlt ? 'Alternative choisie' : 'Recommandé pour votre question')
+  : (isAlt ? 'Alternative you picked' : 'Recommended for your question');
+ document.getElementById('ch-name').textContent = fr && FR_REC_NAMES[id] ? FR_REC_NAMES[id] : r.name;
+ document.getElementById('ch-why').textContent = r.why;
+ document.getElementById('ch-fig').innerHTML = r.draw(ch.a);
+ document.getElementById('ch-do').innerHTML = r.dos.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+ document.getElementById('ch-dont').innerHTML = r.donts.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+ var alts = r.alts.slice(); var main = pick(ch.a); if (isAlt && alts.indexOf(main) < 0) alts.unshift(main);
+ document.getElementById('ch-alts').innerHTML = '<span>' + (fr ? 'À considérer aussi :' : 'Also consider:') + '</span>' + alts.filter(function (x) { return x !== id; }).map(function (x) {
+  var lbl = fr && FR_REC_NAMES[x] ? FR_REC_NAMES[x] : RECS[x].name;
+  var recTag = x === main ? (fr ? ' (recommandé)' : ' (recommended)') : '';
+  return '<button type="button" data-rec="' + x + '">' + lbl + recTag + '</button>';
+ }).join('');
+ writeChartPrompt();
+}
+function writeChartPrompt() {
+ var r = RECS[curRec], el = document.getElementById('ch-prompt');
+ var c = document.getElementById('ch-country').value.trim() || '[COUNTRY]', d = document.getElementById('ch-disease').value;
+ el.textContent = (typeof r.prompt === 'function' ? r.prompt(ch.a) : r.prompt).replace(/\{C\}/g, c).replace(/\{D\}/g, d);
+ addCopy(el);
+}
+stepsEl.addEventListener('click', function (e) {
+ var b = e.target.closest('button[data-k]'); if (!b) return;
+ var k = b.getAttribute('data-k'), list = steps().map(function (s) { return s.k; }), idx = list.indexOf(k);
+ list.slice(idx + 1).forEach(function (x) { delete ch.a[x]; });
+ if (k === 'goal') ch.a = {};
+ ch.a[k] = b.getAttribute('data-v'); delete ch.alt;
+ store.set('chooser', ch); renderChooser(true);
+});
+document.getElementById('ch-alts').addEventListener('click', function (e) {
+ var b = e.target.closest('button[data-rec]'); if (!b) return;
+ var id = b.getAttribute('data-rec');
+ if (id === pick(ch.a)) delete ch.alt; else ch.alt = id;
+ store.set('chooser', ch); showRec(id, !!ch.alt);
+});
+document.getElementById('ch-reset').addEventListener('click', function () { ch = { a: {} }; store.set('chooser', ch); renderChooser(); stepsEl.querySelector('button').focus(); });
+['ch-country', 'ch-disease'].forEach(function (id) { document.getElementById(id).addEventListener('input', function () { if (curRec) writeChartPrompt(); }); });
+renderChooser();
+addCopy(document.getElementById('ch-ask'));
 
  /* ---------- active nav ---------- */
  var links = Array.prototype.slice.call(document.querySelectorAll('.map nav a'));

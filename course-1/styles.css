@@ -177,7 +177,7 @@ main:where(:not(.shell > main)) { max-width: 1060px; }
 
 /* ---------------- hero ---------------- */
 .hero { padding: 42px 0 8px; }
-.hero h2 { font-size: 2.2rem; margin: 0 0 6px; letter-spacing: -.02em; }
+.hero h1, .hero h2 { font-size: 2.2rem; margin: 0 0 6px; letter-spacing: -.02em; }
 .hero-meta { margin: 0 0 14px; font-size: .88rem; color: var(--muted); }
 .lead { max-width: 74ch; font-size: 1.02rem; margin: 0 0 14px; }
 .hero .chips { margin: 4px 0 14px; display: flex; gap: 8px; flex-wrap: wrap; }
