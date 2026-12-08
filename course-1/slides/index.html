@@ -71,6 +71,8 @@ h2{font-size:2.6cqw;line-height:1.12;letter-spacing:-.02em;font-weight:700}
 .sched tr.today td{background:var(--gold-soft)}
 .sched.tech td{font-size:1cqw}.sched.tech td:nth-child(1){font-family:var(--font);width:auto;white-space:normal}.sched.tech td:nth-child(2){font-family:var(--mono);font-size:.92cqw;width:auto;white-space:normal}.sched.tech td:nth-child(4){width:auto}
 .sched .tbd{color:var(--ink-2)}
+/* roadmap slide: guest names run to two lines, so tighten rows to keep the workshop banner on the slide */
+#s3 .sched td{padding:.3cqw .9cqw;line-height:1.3}#s3 .sched td:nth-child(4){width:26cqw}
 .flow{display:flex;flex-direction:column;gap:.55cqw}
 .flow .st{display:grid;grid-template-columns:2.2cqw 1fr;gap:.8cqw;align-items:start;position:relative}
 .flow .st:not(:last-child)::after{content:"";position:absolute;left:calc(1.1cqw - 1px);top:2.2cqw;bottom:-.55cqw;width:2px;background:var(--sky-border)}
