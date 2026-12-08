@@ -2,6 +2,9 @@
    English stays in index.html; edit both when changing copy. */
 window.SLIDES_FR = {
  "k473": "Déposez le fichier issu du site de la session interactive amplify-course.com. Vous recevrez sur Slack le retour de votre formateur·rice sur votre travail.",
+ "k475": "Partie 1 · Intervenant invité",
+ "k476": "Dieu merci Dwe (participant·e de la cohorte 1)",
+ "k477": "Conseils aux nouveaux participant·e·s",
  "k474": "<b>Dieu merci Dwe (participant·e de la cohorte 1)</b><span>Conseils aux nouveaux participant·e·s</span>",
  "k471": "<b>Task Force for Global Health</b><span>Un outil d’IA pour analyser les enquêtes de couverture</span>",
  "k470": "<b>Dickson Kioko</b><span>Kenya : l’IA pour suivre les médicaments dans le SIGL</span>",
@@ -93,7 +96,7 @@ window.SLIDES_FR = {
  "k092": "<b>Gestion des connaissances : notebooks et RAG</b><span>Organisation pour le code, Gemini Notebook et génération augmentée par récupération</span>",
  "k093": "<b>ESPEN et Sightsavers</b><span>Créer des chatbots</span>",
  "k094": "jeu. 18 mars",
- "k095": "<b>Connecteurs : intégrés et personnalisés</b><span>Donner à Claude accès à des outils externes, Drive, la messagerie et les données de l’OMS ESPEN</span>",
+ "k095": "<b>Connecteurs : intégrés et personnalisés</b><span>Connecter Claude à Slack, Drive, la messagerie et les données de l’OMS ESPEN, et publier dans Slack depuis Claude</span>",
  "k096": "<b>Standard Co</b><span>Un MCP qui transforme les envois NTDeliver en rapports</span>",
  "k097": "jeu. 1er avr.",
  "k098": "<b>L’IA pour l’analyse et la visualisation de données</b><span>Nettoyage des données de programme, tableaux de bord interactifs et cartes MTN</span>",
