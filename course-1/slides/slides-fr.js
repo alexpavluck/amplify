@@ -2,6 +2,7 @@
    English stays in index.html; edit both when changing copy. */
 window.SLIDES_FR = {
  "k473": "Déposez le fichier issu du site de la session interactive amplify-course.com. Vous recevrez sur Slack le retour de votre formateur·rice sur votre travail.",
+ "k474": "<b>Dieu merci Dwe (participant·e de la cohorte 1)</b><span>Conseils aux nouveaux participant·e·s</span>",
  "k471": "<b>Task Force for Global Health</b><span>Un outil d’IA pour analyser les enquêtes de couverture</span>",
  "k470": "<b>Dickson Kioko</b><span>Kenya : l’IA pour suivre les médicaments dans le SIGL</span>",
  "k001": "← AMPLIFY",
