@@ -78,6 +78,12 @@
   <h2 data-i18n="setup.h2">1 · How the course runs</h2>
   <p class="section-lead" data-i18n="setup.lead">Four months, eight classes, one growing project. Know the rules of the road before we start.</p>
 
+  <div class="callout callout-accent">
+    <h3 data-i18n="pre.t">Before Class 1: complete your project starter</h3>
+    <p data-i18n="pre.d">Six short questions about the real output you will build during the course. It takes about 15 minutes. Download your answers and post the file in your private Slack channel before Class 1.</p>
+    <p><a class="btn primary" href="/project-starter/" data-i18n="pre.btn">Open the project starter</a></p>
+  </div>
+
   <div class="grid3">
     <div class="card card-icon">
       <span class="ic" aria-hidden="true"><svg class="i" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg></span>
@@ -519,6 +525,7 @@
     <div class="card card-step"><span class="step-n">1</span>
       <h3><span data-i18n="seed.s1.t">Let the AI interview you</span> <span class="seed-time" data-i18n="seed.s1.time">about 15 min</span></h3>
       <p data-i18n="seed.s1.d">This gets you talking about your actual work before you jump to how to build anything. Fill in the three boxes — they go straight into the prompt.</p>
+      <p class="hint" data-i18n="seed.s1.starter">Completed the project starter? Paste your answers into the chat right after this prompt, so the interview starts from them.</p>
       <div class="seed-grid3">
         <label class="seed-field"><span data-i18n="seed.f.role">Your role</span><input type="text" data-seed="role" data-i18n-ph="seed.f.role.ph" placeholder="e.g. M&amp;E officer"></label>
         <label class="seed-field"><span data-i18n="seed.f.prog">Programme / disease</span><input type="text" data-seed="prog" data-i18n-ph="seed.f.prog.ph" placeholder="e.g. trachoma elimination"></label>
@@ -539,7 +546,7 @@
 
     <div class="card card-step"><span class="step-n">3</span>
       <h3><span data-i18n="seed.s3.t">Write your project statement</span> <span class="seed-time" data-i18n="seed.s3.time">about 5 min</span></h3>
-      <p class="seed-prompt" id="seed-p3">Using the option I chose, write my project statement in two sentences, in first person: what I will deliver, who it’s for, when it’s due, and what makes it hard. Write it plainly, without suggesting AI tools or how to build it. Then ask me if it sounds like my work.</p>
+      <p class="seed-prompt" id="seed-p3">Using the option I chose, write my project statement in this form, in first person: “By Class 8, I will produce [output] for [audience] so they can [decision or action]. Today this takes [time] and is difficult because [main difficulty].” Write it plainly, without suggesting AI tools or how to build it. Then ask me if it sounds like my work.</p>
       <button class="btn small" type="button" data-seed-copy="3" data-i18n="seed.copy">Copy prompt</button>
       <label class="seed-field"><span data-i18n="seed.s3.paste">What did Claude say? Paste its reply — this becomes your project statement.</span><textarea rows="3" data-seed="statement"></textarea></label>
     </div>

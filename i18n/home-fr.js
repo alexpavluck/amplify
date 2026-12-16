@@ -144,6 +144,7 @@ window.AMPLIFY_FR = {
   "c2.how.h": "Comment vous apprendrez",
   "c2.how": "\n            <li><b>Chaque session est un atelier.</b> Un court exposé, puis vous travaillez sur votre propre tâche réelle avec une aide en direct.</li>\n            <li><b>Des devoirs entre les sessions,</b> rendus et discutés avec le groupe sur Slack.</li>\n            <li><b>Des retours sur ce que vous avez créé,</b> en petits groupes.</li>\n            <li><b>Des mentors de la Cohorte 1.</b> Cinq anciens reviennent accompagner la nouvelle cohorte.</li>\n          ",
   "c2.lang": "<b>Cette session se déroule en français et en anglais.</b> D’autres langues suivront lors d’une seconde formation au troisième trimestre 2027.",
+  "c2.starter": "<b>Retenu·e pour la cohorte 2 ?</b> Avant la session 1, remplissez votre <a href=\"/project-starter/?lang=fr\">fiche de démarrage de projet</a> : six questions courtes sur le livrable que vous allez construire (environ 15 minutes).",
   "c2.cta.eyebrow": "Places limitées · participants engagés uniquement",
   "c2.cta.title": "Candidatez à la Cohorte 2",
   "c2.cta.sub": "La présence et les devoirs sont obligatoires. Attendez-vous à des séances pratiques en direct et à des devoirs entre chaque session : ne candidatez que si vous disposez du temps nécessaire.",
