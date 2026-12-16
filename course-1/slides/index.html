@@ -73,6 +73,8 @@ h2{font-size:2.6cqw;line-height:1.12;letter-spacing:-.02em;font-weight:700}
 .sched .tbd{color:var(--ink-2)}
 /* roadmap slide: guest names run to two lines, so tighten rows to keep the workshop banner on the slide */
 #s3 .sched td{padding:.3cqw .9cqw;line-height:1.3}#s3 .sched td:nth-child(4){width:26cqw}
+/* Claude Teams slide: larger type for a shared screen now the red-lines strip has moved to slide 14 */
+#s6 .card{padding:2cqw;gap:1cqw}#s6 .card h3{font-size:1.9cqw}#s6 .card p{font-size:1.45cqw;line-height:1.45}
 .flow{display:flex;flex-direction:column;gap:.55cqw}
 .flow .st{display:grid;grid-template-columns:2.2cqw 1fr;gap:.8cqw;align-items:start;position:relative}
 .flow .st:not(:last-child)::after{content:"";position:absolute;left:calc(1.1cqw - 1px);top:2.2cqw;bottom:-.55cqw;width:2px;background:var(--sky-border)}
@@ -148,7 +150,7 @@ body.presenting.show-bar .pbar{opacity:1}
 <div class="in" style="flex-direction:row;gap:3cqw;padding-top:8cqw">
 <div style="flex:1.4;display:flex;flex-direction:column;gap:1.6cqw">
 <h2 data-i18n="k005" style="font-size:4.4cqw">Introduction and prompting for AMPLIFY</h2>
-<p class="sub" data-i18n="k006" style="max-width:none">Making AI work for NTD programme leaders. Over four months you bring one real problem from your programme and build a working tool you can explain, maintain, and iterate.</p>
+<p class="sub" data-i18n="k006" style="max-width:none">Making AI work for NTD professionals. Over four months you bring one real output you need to deliver, build it with AI, and keep the reusable skills and prompts behind it.</p>
 <div class="grid g4 mt-auto" style="margin-bottom:2cqw">
 <div class="card"><span class="k" data-i18n="k007">Planned run</span><span class="big" data-i18n="k008">80 min</span><p data-i18n="k009">+ 10 min slack buffer</p></div>
 <div class="card"><span class="k" data-i18n="k010">Cadence</span><span class="big" data-i18n="k011">8 sessions</span><p data-i18n="k012">every 2 weeks · 4 mo</p></div>
@@ -181,7 +183,7 @@ body.presenting.show-bar .pbar{opacity:1}
 <div class="card"><div class="avatar">O</div><h3>Obo</h3><p data-i18n="k035"><b style="color:var(--ink)">AMPLIFY instructor</b><br/>WHO ESPEN</p><span class="lang" data-i18n="k036">French</span></div>
 </div>
 <div class="grid g2 mt-auto">
-<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border)"><span class="k" data-i18n="k037">Cohort 1 alumni</span><h3 data-i18n="k038">Returning students share their experience</h3><p data-i18n="k039">Participants from Cohort 1 will come back to talk about the problem they tackled, what they built, and what they wish they had known at the start.</p></div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border)"><span class="k" data-i18n="k037">Cohort 1 alumni</span><h3 data-i18n="k038">Returning students share their experience</h3><p data-i18n="k039">Participants from Cohort 1 will come back to talk about the project they built, what worked, and what they wish they had known at the start.</p></div>
 <div class="card" style="background:var(--gold-soft);border-color:#F2DB8F"><span class="k" data-i18n="k040" style="color:var(--gold-ink)">Guest speakers</span><h3 data-i18n="k041">AI experts from the field</h3><p data-i18n="k042">We will invite AI practitioners to show how they use AI in production software and critical processes, and how they keep it reliable.</p></div>
 </div>
 </div>
@@ -192,22 +194,32 @@ body.presenting.show-bar .pbar{opacity:1}
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k044">Part 1 · Welcome &amp; Introductions</span></div>
 <div class="in">
 <h2 data-i18n="k045">Welcome to Cohort 2 — meet your fellow participants</h2>
-<p class="sub" data-i18n="k046">Share your name, Ministry / NTD role, and one recurring task you want off your desk</p>
+<p class="sub" data-i18n="k046">Share your name, Ministry / NTD role, and the output you’re building and when it’s due</p>
 <div class="grid g5">
-<div class="card"><span class="k" data-i18n="k047">Country pair 01</span><ul><li data-i18n="k048">Participant 1 — Name &amp; Role</li><li data-i18n="k049">Participant 2 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k050">Country pair 02</span><ul><li data-i18n="k051">Participant 3 — Name &amp; Role</li><li data-i18n="k052">Participant 4 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k053">Country pair 03</span><ul><li data-i18n="k054">Participant 5 — Name &amp; Role</li><li data-i18n="k055">Participant 6 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k056">Country pair 04</span><ul><li data-i18n="k057">Participant 7 — Name &amp; Role</li><li data-i18n="k058">Participant 8 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k059">Country pair 05</span><ul><li data-i18n="k060">Participant 9 — Name &amp; Role</li><li data-i18n="k061">Participant 10 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k062">Country pair 06</span><ul><li data-i18n="k063">Participant 11 — Name &amp; Role</li><li data-i18n="k064">Participant 12 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k065">Country pair 07</span><ul><li data-i18n="k066">Participant 13 — Name &amp; Role</li><li data-i18n="k067">Participant 14 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k068">Country pair 08</span><ul><li data-i18n="k069">Participant 15 — Name &amp; Role</li><li data-i18n="k070">Participant 16 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k071">Country pair 09</span><ul><li data-i18n="k072">Participant 17 — Name &amp; Role</li><li data-i18n="k073">Participant 18 — Name &amp; Role</li></ul></div>
-<div class="card"><span class="k" data-i18n="k074">Country pair 10</span><ul><li data-i18n="k075">Participant 19 — Name &amp; Role</li><li data-i18n="k076">Participant 20 — Name &amp; Role</li></ul></div>
+<div class="card"><p data-i18n="k048" style="color:var(--ink)">Participant 1 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k049" style="color:var(--ink)">Participant 2 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k051" style="color:var(--ink)">Participant 3 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k052" style="color:var(--ink)">Participant 4 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k054" style="color:var(--ink)">Participant 5 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k055" style="color:var(--ink)">Participant 6 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k057" style="color:var(--ink)">Participant 7 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k058" style="color:var(--ink)">Participant 8 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k060" style="color:var(--ink)">Participant 9 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k061" style="color:var(--ink)">Participant 10 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k063" style="color:var(--ink)">Participant 11 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k064" style="color:var(--ink)">Participant 12 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k066" style="color:var(--ink)">Participant 13 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k067" style="color:var(--ink)">Participant 14 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k069" style="color:var(--ink)">Participant 15 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k070" style="color:var(--ink)">Participant 16 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k072" style="color:var(--ink)">Participant 17 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k073" style="color:var(--ink)">Participant 18 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k075" style="color:var(--ink)">Participant 19 — Name &amp; Role</p></div>
+<div class="card"><p data-i18n="k076" style="color:var(--ink)">Participant 20 — Name &amp; Role</p></div>
 </div>
 </div>
 <div class="foot"><span></span><span>03</span></div></div>
-<div class="notes" data-i18n="k078"><b>Notes</b>Open slide to list out all Cohort 2 students! Have each participant share: Name, Ministry/NTD role, and 1 recurring task they want off their desk.</div></div>
+<div class="notes" data-i18n="k078"><b>Notes</b>Open this slide to list all Cohort 2 participants. Each person shares their name, Ministry / NTD role, and the output they are building and when it is due.</div></div>
 <!-- 2b guest -->
 <div class="wrap" id="s2b"><div class="label"><span>Slide 4 · Guest speaker</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k475">Part 1 · Guest Speaker</span></div>
@@ -216,7 +228,7 @@ body.presenting.show-bar .pbar{opacity:1}
 <p class="sub" data-i18n="k477">Advice to the new students</p>
 </div>
 <div class="foot"><span></span><span>04</span></div></div>
-</div>
+<div class="notes" data-i18n="k478"><b>Notes</b>Introduce Dieu merci Dwe, a Cohort 1 participant, and hand over for their advice to new participants. Afterwards, invite one or two questions from the cohort, in English or French.</div></div>
 <!-- 3 -->
 <div class="wrap" id="s3"><div class="label"><span>Slide 5 · Course roadmap</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k079">Part 2 · Course Roadmap</span></div>
@@ -225,20 +237,20 @@ body.presenting.show-bar .pbar{opacity:1}
 <table class="sched">
 <thead><tr><th data-i18n="k081">Session</th><th data-i18n="k082">Date</th><th data-i18n="k083">Topic</th><th data-i18n="k084">Guest speaker</th></tr></thead>
 <tbody>
-<tr class="today"><td data-i18n="k085">1 · Today</td><td data-i18n="k086">Thu 4 Feb</td><td data-i18n="k087"><b>Introduction &amp; prompting</b><span>Workspace setup, framing your problem &amp; P-T-C-F-I prompting</span></td><td data-i18n="k474"><b>Dieu merci Dwe (Cohort 1 participant)</b><span>Advice to the new students</span></td></tr>
-<tr><td>2</td><td data-i18n="k088">Thu 18 Feb</td><td data-i18n="k089"><b>Chat vs agents &amp; prompts to skills</b><span>Chat vs Cowork vs Code, turning prompts into skills &amp; adding public skills</span></td><td data-i18n="k090"><b>Serme Mamadou (Cohort 1 participant)</b><span>Built AI skills for a protocol review tool</span></td></tr>
-<tr><td>3</td><td data-i18n="k091">Thu 4 Mar</td><td data-i18n="k092"><b>Knowledge management: notebooks &amp; RAG</b><span>Organization for code, Gemini Notebook &amp; retrieval-augmented generation</span></td><td data-i18n="k093"><b>ESPEN &amp; Sightsavers</b><span>Building chatbots</span></td></tr>
-<tr><td>4</td><td data-i18n="k094">Thu 18 Mar</td><td data-i18n="k095"><b>Connectors: built-in &amp; custom</b><span>Connecting Claude to Slack, Drive, email &amp; WHO ESPEN data, and posting updates to Slack from Claude</span></td><td data-i18n="k096"><b>Standard Co</b><span>An MCP that turns NTDeliver shipments into reports</span></td></tr>
-<tr><td>5</td><td data-i18n="k097">Thu 1 Apr</td><td data-i18n="k098"><b>AI for data analysis &amp; visualisations</b><span>Cleaning programme datasets, interactive dashboards &amp; NTD maps</span></td><td data-i18n="k099"><b>Manta Ray Media</b><span>Design principles for maps with your own look</span></td></tr>
-<tr><td>6</td><td data-i18n="k100">Thu 15 Apr</td><td data-i18n="k101"><b>AI for office documents &amp; presentations</b><span>Reports, Word/Excel workflows, slide design &amp; pitching your solution</span></td><td data-i18n="k102"><b>Elia Muhima Adrien (Cohort 1 participant)</b><span>Using Asana and Claude to build reports</span></td></tr>
-<tr><td>7</td><td data-i18n="k103">Thu 29 Apr</td><td data-i18n="k104"><b>Group presentations &amp; AI for decision-making</b><span>Pair presentations and data-to-action frameworks</span></td><td data-i18n="k471"><b>Task Force for Global Health</b><span>An AI tool for national coverage survey analysis</span></td></tr>
-<tr><td>8</td><td data-i18n="k105">Thu 13 May</td><td data-i18n="k106"><b>Group presentations &amp; taking your memory and chats with you</b><span>Pair presentations and exporting your chats, projects and skills</span></td><td data-i18n="k470"><b>Dickson Kioko</b><span>Kenya’s NTD team: AI to monitor LMIS drug supply</span></td></tr>
+<tr class="today"><td data-i18n="k085">1 · Today</td><td data-i18n="k086">Thu 18 Feb</td><td data-i18n="k087"><b>Introduction &amp; prompting</b><span>Workspace setup, naming your project &amp; P-T-C-F-I prompting</span></td><td data-i18n="k474"><b>Dieu merci Dwe (Cohort 1 participant)</b><span>Advice to the new students</span></td></tr>
+<tr><td>2</td><td data-i18n="k088">Thu 4 Mar</td><td data-i18n="k089"><b>Chat vs agents &amp; prompts to skills</b><span>Chat vs Cowork vs Code, turning prompts into skills &amp; adding public skills</span></td><td data-i18n="k090"><b>Serme Mamadou (Cohort 1 participant)</b><span>Built AI skills for a protocol review tool</span></td></tr>
+<tr><td>3</td><td data-i18n="k091">Thu 18 Mar</td><td data-i18n="k092"><b>Knowledge management: notebooks &amp; RAG</b><span>Organization for code, Gemini Notebook &amp; retrieval-augmented generation</span></td><td data-i18n="k093"><b>ESPEN &amp; Sightsavers</b><span>Building chatbots</span></td></tr>
+<tr><td>4</td><td data-i18n="k094">Thu 1 Apr</td><td data-i18n="k095"><b>Connectors: built-in &amp; custom</b><span>Connecting Claude to Slack, Drive, email &amp; WHO ESPEN data, and posting updates to Slack from Claude</span></td><td data-i18n="k096"><b>Standard Co</b><span>An MCP that turns NTDeliver shipments into reports</span></td></tr>
+<tr><td>5</td><td data-i18n="k097">Thu 15 Apr</td><td data-i18n="k098"><b>AI for data analysis &amp; visualisations</b><span>Cleaning programme datasets, interactive dashboards &amp; NTD maps</span></td><td data-i18n="k099"><b>Manta Ray Media</b><span>Design principles for maps with your own look</span></td></tr>
+<tr><td>6</td><td data-i18n="k100">Thu 29 Apr</td><td data-i18n="k101"><b>AI for office documents &amp; presentations</b><span>Reports, Word/Excel workflows, slide design &amp; pitching your project</span></td><td data-i18n="k102"><b>Elia Muhima Adrien (Cohort 1 participant)</b><span>Using Asana and Claude to build reports</span></td></tr>
+<tr><td>7</td><td data-i18n="k103">Thu 13 May</td><td data-i18n="k104"><b>Group presentations &amp; AI for decision-making</b><span>Project presentations and data-to-action frameworks</span></td><td data-i18n="k471"><b>Task Force for Global Health</b><span>An AI tool for national coverage survey analysis</span></td></tr>
+<tr><td>8</td><td data-i18n="k105">Thu 27 May</td><td data-i18n="k106"><b>Group presentations &amp; taking your memory and chats with you</b><span>Project presentations and exporting your chats, projects and skills</span></td><td data-i18n="k470"><b>Dickson Kioko</b><span>Kenya’s NTD team: AI to monitor LMIS drug supply</span></td></tr>
 </tbody>
 </table>
-<div class="banner sky" data-i18n="k107" style="font-size:1.05cqw;padding:.7cqw 1.2cqw"><b>Optional workshop · Thursday 11 March:</b> Alex will run a session on how to set up a local AI RAG system</div>
+<div class="banner sky" data-i18n="k107" style="font-size:1.05cqw;padding:.7cqw 1.2cqw"><b>Optional workshop · Thursday 25 March:</b> Alex will run a session on how to set up a local AI RAG system</div>
 </div>
 <div class="foot" style="border-top:0"><span></span><span>05</span></div></div>
-<div class="notes" data-i18n="k108"><b>Notes</b>Walk through the Cohort 2 schedule: 8 sessions, every other Thursday from 4 Feb to 13 May 2027, each one building on your problem.</div></div>
+<div class="notes" data-i18n="k108"><b>Notes</b>Walk through the Cohort 2 schedule: 8 sessions, every other Thursday from 18 Feb to 27 May 2027, each one building on your project.</div></div>
 <!-- 4 -->
 <div class="wrap" id="s4"><div class="label"><span>Slide 6 · Warm-up poll</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k109">Part 1 · Warm-up Poll</span></div>
@@ -262,7 +274,7 @@ body.presenting.show-bar .pbar{opacity:1}
 <p class="sub" data-i18n="k140">All communication, homework submissions, instructor feedback, and engagement with course content happen on our Slack account</p>
 <div class="grid" style="flex:1">
 <div class="card"><span class="k" data-i18n="k141">Your workspace map</span>
-<div class="row" style="grid-template-columns:14cqw 1fr;background:#fff"><b data-i18n="k142" style="font-family:var(--mono)">#all-amplify</b><div><b data-i18n="k143">Whole cohort, mentors &amp; instructors</b><p data-i18n="k144" style="font-family:var(--font)">Introductions, Week 1 problem posts, wins, articles, and shared questions</p></div></div>
+<div class="row" style="grid-template-columns:14cqw 1fr;background:#fff"><b data-i18n="k142" style="font-family:var(--mono)">#all-amplify</b><div><b data-i18n="k143">Whole cohort, mentors &amp; instructors</b><p data-i18n="k144" style="font-family:var(--font)">Introductions, Week 1 project posts, wins, articles, and shared questions</p></div></div>
 <div class="row" style="grid-template-columns:14cqw 1fr;background:#fff"><b data-i18n="k145" style="font-family:var(--mono)">#your-name (private)</b><div><b data-i18n="k146">Only you and the instructors</b><p data-i18n="k147" style="font-family:var(--font)">Name your file FirstNameLastName_Assignment#</p></div></div>
 <div class="banner sky" data-i18n="k473">Upload the file from the amplify-course.com interactive session website. You will receive feedback from the instructor on your work in Slack.</div>
 <div class="banner red mt-auto" data-i18n="k148">No Email · No WhatsApp → 100% on Slack (EN &amp; FR welcome everywhere)</div>
@@ -278,14 +290,13 @@ body.presenting.show-bar .pbar{opacity:1}
 <h2 data-i18n="k159">Claude Cowork &amp; Code through Claude Teams</h2>
 <p class="sub" data-i18n="k160">One shared workspace for coordination, strong project habits, and agentic tools — funded for every participant during the course</p>
 <div class="grid g3">
-<div class="card"><h3 data-i18n="k161">Coordination &amp; Organization</h3><p data-i18n="k162">Accept your invite and install the Claude desktop app. You get access to Chat/Cowork and Code plus a dedicated Project where files, instructions, and country-pair context stay organized. We will go over Chat/Cowork vs Code in the next session.</p></div>
-<div class="card"><h3 data-i18n="k163">Free for Your Outside Work</h3><p data-i18n="k164">Your chats are private by default unless placed in a shared project. Use Claude freely for your everyday Ministry work during the course — briefs, translations, or aggregate data checks.</p></div>
+<div class="card"><h3 data-i18n="k161">Coordination &amp; Organization</h3><p data-i18n="k162">Accept your invite and install the Claude desktop app. You get access to Chat/Cowork and Code plus a dedicated Project where your files, instructions, and project context stay organized. We will go over Chat/Cowork vs Code in the next session.</p></div>
+<div class="card"><h3 data-i18n="k163">Use It for Your Everyday Work Too</h3><p data-i18n="k164">Your chats are private by default unless placed in a shared project. Use Claude freely for your everyday Ministry work during the course — briefs, translations, or aggregate data checks.</p></div>
 <div class="card"><h3 data-i18n="k165">End-of-Course Export Plan</h3><p data-i18n="k166">At the end of the 4-month course, your AMPLIFY Teams account will be cancelled. Before that happens, we will walk everyone step-by-step through exporting your data, prompts, skills, and code.</p></div>
 </div>
-<div class="banner red mt-auto" style="display:flex;gap:2cqw;align-items:end"><div><div class="k" data-i18n="k167" style="color:var(--red-ink)">Non-negotiable red lines — never paste into any AI tool</div><span data-i18n="k168">Patient names, phone numbers, or identifiable registers (PII) · Passwords or API keys · Unpublished confidential drafts</span></div><span data-i18n="k169" style="margin-left:auto;white-space:nowrap;color:var(--green-ink)">Safe: WHO ESPEN &amp; aggregate de-identified data</span></div>
 </div>
 <div class="foot"><span></span><span>08</span></div></div>
-<div class="notes" data-i18n="k170"><b>Notes</b>Explain Claude Cowork/Code through Claude Teams: coordination &amp; organization via Projects, free to use for outside Ministry work during the course, and full export walkthrough before accounts cancel at the end of the 4 months.</div></div>
+<div class="notes" data-i18n="k170"><b>Notes</b>Explain Claude Cowork/Code through Claude Teams: coordination and organization through Projects, use it for everyday Ministry work too during the course, and a full export walkthrough before accounts close at the end of the 4 months. The red lines come in Part 2, so don’t cover them here.</div></div>
 <!-- 7 -->
 <div class="wrap" id="s7"><div class="label"><span>Slide 9 · Today's outline</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k171">Today’s outline</span></div>
@@ -294,56 +305,55 @@ body.presenting.show-bar .pbar{opacity:1}
 <p class="sub" data-i18n="k173">Every session protects slack time at the end so nobody leaves with a broken setup or an unanswered question</p>
 <div class="grid g5" style="flex:1">
 <div class="card"><span class="k" data-i18n="k174">00–22 min</span><h3 data-i18n="k175">1 · Welcome &amp; Tools</h3><p data-i18n="k176">Meet the cohort &amp; peer mentors, Slack rules of the road, and Claude Cowork/Code via Claude Teams (plus export plan).</p><span class="big mt-auto" data-i18n="k177">22 min</span></div>
-<div class="card"><span class="k" data-i18n="k178">22–40 min</span><h3 data-i18n="k179">2 · Course Overview</h3><p data-i18n="k180">Connecting NTD domain expertise with AI, putting your problem at the centre, and walking the 8-session roadmap.</p><span class="big mt-auto" data-i18n="k181">18 min</span></div>
+<div class="card"><span class="k" data-i18n="k178">22–40 min</span><h3 data-i18n="k179">2 · Course Overview</h3><p data-i18n="k180">Connecting NTD domain expertise with AI, putting your project at the centre, and walking the 8-session roadmap.</p><span class="big mt-auto" data-i18n="k181">18 min</span></div>
 <div class="card"><span class="k" data-i18n="k182">40–55 min</span><h3 data-i18n="k183">3 · Good Prompts</h3><p data-i18n="k184">Why prompting is the foundation, the P-T-C-F-I anatomy, and a worked before/after example.</p><span class="big mt-auto" data-i18n="k185">15 min</span></div>
-<div class="card"><span class="k" data-i18n="k186">55–80 min</span><h3 data-i18n="k187">4 · Breakout Lab</h3><p data-i18n="k188">Diagnose field prompts, build &amp; test your first NTD prompt in Claude, and start your problem statement.</p><span class="big mt-auto" data-i18n="k189">25 min</span></div>
+<div class="card"><span class="k" data-i18n="k186">55–80 min</span><h3 data-i18n="k187">4 · Breakout Lab</h3><p data-i18n="k188">Diagnose field prompts, build &amp; test your first NTD prompt in Claude, and write your project statement.</p><span class="big mt-auto" data-i18n="k189">25 min</span></div>
 <div class="card" style="background:var(--gold-soft)"><span class="k" data-i18n="k190" style="color:var(--gold-ink)">80–90 min</span><h3 data-i18n="k191">Slack Time &amp; Wrap</h3><p data-i18n="k192">Open Q&amp;A, live login/project troubleshooting, and confirming Week 1 homework on Slack.</p><span class="big mt-auto" data-i18n="k193">+10 min</span></div>
 </div>
 </div>
 <div class="foot"><span></span><span>09</span></div></div>
 <div class="notes" data-i18n="k194"><b>Notes</b>80 minutes of planned content + 10 minutes of dedicated slack buffer so we never rush setup help or Q&amp;A.</div></div>
 <!-- 8 -->
-<div class="wrap" id="s8"><div class="label"><span>Slide 10 · Your problem</span></div>
-<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k195">Part 2 · Problem-Centred Learning</span></div>
+<div class="wrap" id="s8"><div class="label"><span>Slide 10 · Your project</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k195">Part 2 · Project-Centred Learning</span></div>
 <div class="in">
-<h2 data-i18n="k196">The core of this class is your problem</h2>
-<p data-i18n="k197" style="font-size:1.5cqw;font-style:italic;border-left:.35cqw solid var(--gold);padding-left:1cqw">“A problem well stated is a problem half solved.” <span style="font-style:normal;font-size:1.05cqw;color:var(--ink-2);margin-left:.6cqw">— attributed to Charles Kettering</span></p>
-<p class="sub" data-i18n="k198">Throughout the course you will refine your problem and build tools to address it so you can walk out in 4 months with a working product</p>
-<div class="grid g4">
-<div class="card"><span class="k" data-i18n="k199">01 · Working product</span><h3 data-i18n="k200">Built by you</h3><p data-i18n="k201">A real, functioning workflow, dashboard, or AI-assisted tool tackling a recurring bottleneck in your NTD programme.</p></div>
-<div class="card"><span class="k" data-i18n="k202">02 · Ownership</span><h3 data-i18n="k203">Explain it clearly</h3><p data-i18n="k204">Know every data source, prompt, rule, and limitation under the hood so you can defend it to managers and partners.</p></div>
-<div class="card"><span class="k" data-i18n="k205">03 · Sustainability</span><h3 data-i18n="k206">Maintain it yourself</h3><p data-i18n="k207">Keep it running next year when district templates change or funding shifts — without waiting on an external vendor.</p></div>
-<div class="card"><span class="k" data-i18n="k208">04 · Evolution</span><h3 data-i18n="k209">Iterate from user UX</h3><p data-i18n="k210">Put it in front of colleagues, observe where they get stuck, and refine the tool based on real user experience.</p></div>
+<h2 data-i18n="k196">The core of this course is your project</h2>
+<p class="sub" data-i18n="k198">Bring one real output you need to deliver, such as a report, training deck or dashboard. You build it with AI during the course and deliver it between 18 February and 27 May 2027.</p>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border);padding:2cqw;margin:1cqw 0"><span class="k" data-i18n="k479">Your project statement</span><p data-i18n="k480" style="font-family:var(--mono);font-size:1.6cqw;line-height:1.5;color:var(--ink)">I need to deliver <b>[the output]</b> for <b>[who it is for]</b> by <b>[date]</b>. The hard part is <b>[what slows you down today]</b>.</p></div>
+<div class="grid g3">
+<div class="card"><span class="k" data-i18n="k199">01 · The real output</span><h3 data-i18n="k200">Delivered, not just drafted</h3><p data-i18n="k201">The report, deck, dashboard or tool your programme actually needs, finished and in use.</p></div>
+<div class="card"><span class="k" data-i18n="k202">02 · Reusable skills &amp; prompts</span><h3 data-i18n="k203">Ready for next time</h3><p data-i18n="k204">The prompts, skills and project set-up behind your output, saved so you or a colleague can do it again.</p></div>
+<div class="card"><span class="k" data-i18n="k205">03 · Before-and-after evidence</span><h3 data-i18n="k206">Proof it helped</h3><p data-i18n="k207">What the work took before, what it takes now, and how you checked what the AI produced.</p></div>
 </div>
-<div class="banner mt-auto" data-i18n="k211" style="font-weight:500;font-size:1.1cqw"><b>You don’t need to know everything about your problem yet.</b> Today’s class and the interactive session show you how to use AI to work towards a clear problem statement. Over the course, with support from your instructors, you’ll keep refining it. By Session 6 (15 April) you should have a clear understanding of your problem and how to use AI to help solve it.</div>
+<div class="banner mt-auto" data-i18n="k211" style="font-weight:500;font-size:1.1cqw"><b>You don’t need every detail yet.</b> Today’s activity helps you write a first project statement. Aim for a clear project statement by Session 2 (4 March), then keep refining it with your instructors as you build.</div>
 </div>
 <div class="foot"><span data-i18n="k212">Start honest today and sharpen every two weeks</span><span>10</span></div></div>
-<div class="notes" data-i18n="k213"><b>Notes</b>The core of this class is your problem. In 4 months you walk out with a working product you built — with the knowledge to explain it, maintain it, and iterate it based on user experience.</div></div>
+<div class="notes" data-i18n="k213"><b>Notes</b>The core of this course is your project: one real output each participant needs to deliver between 18 February and 27 May 2027. Read the project statement template aloud and give one example, such as “I need to deliver the annual LF progress report for the national review by 30 April. The hard part is cleaning and merging district coverage files.” Then walk through the three things everyone finishes with: the output itself, the reusable skills and prompts behind it, and before-and-after evidence. Ask everyone to have a clear statement by Session 2.</div></div>
 <!-- 9 -->
-<div class="wrap" id="s9"><div class="label"><span>Slide 11 · How course-1 helps you find your problem</span></div>
-<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k214">Part 2 · Framing Your Problem</span><span class="pill" data-i18n="k215">amplify-course.com/course-1</span></div>
+<div class="wrap" id="s9"><div class="label"><span>Slide 11 · How course-1 helps you define your project</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k214">Part 2 · Naming Your Project</span><span class="pill" data-i18n="k215">amplify-course.com/course-1</span></div>
 <div class="in">
-<h2 data-i18n="k216">The interactive session uses AI prompting to help you find your problem</h2>
+<h2 data-i18n="k216">The interactive session uses AI prompting to help you define your project</h2>
 <p class="sub" data-i18n="k217">Three prompts, run in order in the same Claude chat. Each one uses a prompting technique</p>
 <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:2cqw;flex:1;min-height:0">
 <table class="sched tech">
 <thead><tr><th data-i18n="k218">Technique</th><th data-i18n="k219">In the course-1 prompts</th><th data-i18n="k220">Why it helps</th></tr></thead>
 <tbody>
-<tr><td data-i18n="k221"><b>Socratic interview</b></td><td data-i18n="k222">“Interview me… one question at a time about my normal working week”</td><td data-i18n="k223">Gets your real work out of your head before anyone jumps to a solution</td></tr>
+<tr><td data-i18n="k221"><b>Socratic interview</b></td><td data-i18n="k222">“Interview me… one question at a time about what I have to produce in the coming months”</td><td data-i18n="k223">Gets your real work out of your head before anyone jumps to a solution</td></tr>
 <tr><td data-i18n="k224"><b>Context up front</b></td><td data-i18n="k225">Your role, programme and country go straight into the prompt</td><td data-i18n="k226">Claude asks about <i>your</i> programme, not generic public health</td></tr>
-<tr><td data-i18n="k227"><b>Constraints</b></td><td data-i18n="k228">“Don't suggest solutions or AI tools” · “Two sentences, first person”</td><td data-i18n="k229">Keeps the focus on the problem, not the technology, in plain language</td></tr>
-<tr><td data-i18n="k230"><b>Prompt chaining</b></td><td data-i18n="k231">Interview → 3 options → problem statement, in one chat</td><td data-i18n="k232">Breaks a hard task into small steps; each builds on the last</td></tr>
+<tr><td data-i18n="k227"><b>Constraints</b></td><td data-i18n="k228">“Don’t suggest AI tools yet” · “Two sentences, first person”</td><td data-i18n="k229">Keeps the focus on your work, not the technology, in plain language</td></tr>
+<tr><td data-i18n="k230"><b>Prompt chaining</b></td><td data-i18n="k231">Interview → 3 project sizes, modest to ambitious → project statement, in one chat</td><td data-i18n="k232">Breaks a hard task into small steps; each builds on the last</td></tr>
 <tr><td data-i18n="k233"><b>You stay in the loop</b></td><td data-i18n="k234">“Ask me which one feels most real” · “Ask me if it sounds like my work”</td><td data-i18n="k235">AI proposes, you decide. The statement has to match your reality</td></tr>
 </tbody>
 </table>
-<div style="min-height:0;overflow:hidden;position:relative"><img alt="course-1 problem statement activity" class="shot" src="img/s09_Picture_9.png"/></div>
+<div style="min-height:0;overflow:hidden;position:relative"><img alt="course-1 project statement activity" class="shot" src="img/s09_Picture_9.png"/></div>
 </div>
 </div>
-<div class="foot"><span data-i18n="k236">You'll download your problem file at the end and post it on Slack</span><span>11</span></div></div>
+<div class="foot"><span data-i18n="k236">You’ll download your project file at the end and post it on Slack</span><span>11</span></div></div>
 <div class="notes" data-i18n="k237"><b>Notes</b>Explain that the course-1 activity is itself a demonstration of today's prompting techniques. Walk the five rows: the interview, the context you type in, the constraints, the chain of three prompts, and the moments where Claude has to hand the decision back to them.</div></div>
 <!-- 10 -->
 <div class="wrap" id="s10"><div class="label"><span>Slide 12 · 18 terms</span></div>
-<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k238">Part 2 · Framing Your Problem</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k238">Part 2 · Foundations</span></div>
 <div class="in">
 <h2 data-i18n="k239">Before we get started: 18 terms</h2>
 <p class="sub" data-i18n="k240">Plain-language definitions. You'll meet every one of these again in later sessions.</p>
@@ -391,7 +401,7 @@ body.presenting.show-bar .pbar{opacity:1}
 <div class="notes" data-i18n="k294"><b>Notes</b>Give the room 60 seconds to vote in the chat before revealing. Most people get A, C and D right. B is the one to slow down on: aggregate data still needs enough people in each cell, and in a low-prevalence setting 3 TT cases in one village can point to a specific person. Ask: how would you make B safe? (Aggregate to district level, or suppress small counts.)</div></div>
 <!-- 11 -->
 <div class="wrap" id="s11"><div class="label"><span>Slide 14 · Red lines</span></div>
-<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k295">Part 2 · Framing Your Problem</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k295">Part 2 · Foundations</span></div>
 <div class="in">
 <h2 data-i18n="k296">Before we get started: Red lines</h2>
 <p class="sub" data-i18n="k297">The red lines apply on every tier, every tool, every time</p>
@@ -421,11 +431,11 @@ body.presenting.show-bar .pbar{opacity:1}
 <p data-i18n="k322"><b>Dummy data.</b> Build and test with made-up rows that have the same columns</p>
 <p data-i18n="k323"><b>Aggregate first.</b> Share district totals, not names, with no tiny counts</p>
 <p data-i18n="k324"><b>Ask for code.</b> Have AI write a script, then run it on your own computer</p>
-<p data-i18n="k325"><b>Run a local AI.</b> The data never leaves your machine. Optional workshop, 11 March</p>
+<p data-i18n="k325"><b>Run a local AI.</b> The data never leaves your machine. Optional workshop, 25 March</p>
 </div></div>
 </div>
 <div class="foot"><span></span><span>14</span></div></div>
-<div class="notes" data-i18n="k326"><b>Notes</b>Open with the three questions and let people answer before revealing each column. The grey-zone point (small numbers re-identifying people) surprises most NTD teams: aggregate data still needs enough people in each cell. Before class, check the current Anthropic, OpenAI and Google data/training terms, because consumer-plan settings change often. End on the green strip: red lines don't mean “no AI”. Dummy data, aggregation and asking for code to run locally all keep the sensitive data off the provider's servers. Alex's optional workshop on 11 March covers running a local AI.</div></div>
+<div class="notes" data-i18n="k326"><b>Notes</b>Open with the three questions and let people answer before revealing each column. The grey-zone point (small numbers re-identifying people) surprises most NTD teams: aggregate data still needs enough people in each cell. Before class, check the current Anthropic, OpenAI and Google data/training terms, because consumer-plan settings change often. End on the green strip: red lines don't mean “no AI”. Dummy data, aggregation and asking for code to run locally all keep the sensitive data off the provider's servers. Alex's optional workshop on 25 March covers running a local AI.</div></div>
 <!-- 12 -->
 <div class="wrap" id="s12"><div class="label"><span>Slide 15 · Section divider</span></div>
 <div class="slide night"><div class="top" style="color:#fff"><b style="font-size:1.3cqw;letter-spacing:.08em">AMPLIFY</b><span data-i18n="k346">Part 3 · Prompting Foundations</span></div>
@@ -465,12 +475,12 @@ body.presenting.show-bar .pbar{opacity:1}
 <div class="card"><div class="letter">P</div><h3 data-i18n="k365">Persona</h3><b data-i18n="k366">Sets the tone</b><p data-i18n="k367">Tell the AI who it is writing as, so the vocabulary, tone and level of detail fit your audience.</p><div class="quote mt-auto" data-i18n="k368">“You are an NTD M&amp;E officer…”</div></div>
 <div class="card"><div class="letter">T</div><h3 data-i18n="k369">Task</h3><b data-i18n="k370">What is the exact action?</b><p data-i18n="k371">State clearly what must be done: summarize, compare, draft, flag.</p><div class="quote mt-auto" data-i18n="k372">“Summarize 2025 MDA coverage &amp; flag &lt;65%.”</div></div>
 <div class="card"><div class="letter">C</div><h3 data-i18n="k373">Context</h3><b data-i18n="k374">Why &amp; for whom?</b><p data-i18n="k375">Audience, decision purpose, constraints, and what data you have.</p><div class="quote mt-auto" data-i18n="k376">“For the national review; aggregate workbook.”</div></div>
-<div class="card"><div class="letter">F</div><h3 data-i18n="k377">Format</h3><b data-i18n="k378">Output</b><p data-i18n="k379">Specify structure, columns, length, language, and tone.</p><div class="quote mt-auto" data-i18n="k380">“1 table + 3 bullets, formal French.”</div></div>
+<div class="card"><div class="letter">F</div><h3 data-i18n="k377">Format</h3><b data-i18n="k378">Shape of the answer</b><p data-i18n="k379">Specify structure, columns, length, language, and tone.</p><div class="quote mt-auto" data-i18n="k380">“1 table + 3 bullets, formal French.”</div></div>
 <div class="card"><div class="letter">I</div><h3 data-i18n="k381">Iterate</h3><b data-i18n="k382">Validate</b><p data-i18n="k383">Build verification checks in, then evaluate and refine in a loop.</p><div class="quote mt-auto" data-i18n="k384">“Flag &gt;100% vs 2024; ask before finalizing.”</div></div>
 </div>
 </div>
 <div class="foot"><span></span><span>17</span></div></div>
-<div class="notes" data-i18n="k385"><b>Notes</b>Walk through each letter of P-T-C-F-I.</div></div>
+<div class="notes" data-i18n="k385"><b>Notes</b>Walk through each letter of P-T-C-F-I using the quote at the bottom of each card. Persona sets the voice and level of detail. Task is one exact action verb. Context says who it is for and what data you have. Format is the shape of the answer: table, bullets, length, language. Iterate builds the checks in, so Claude flags problems instead of hiding them. Ask the room which letter they usually leave out; most people skip Context and Iterate.</div></div>
 <!-- 15 -->
 <div class="wrap" id="s15"><div class="label"><span>Slide 18 · Worked LF prompt</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k386">Part 3 · Worked NTD Prompt</span></div>
@@ -498,7 +508,7 @@ body.presenting.show-bar .pbar{opacity:1}
 <div class="card" style="background:var(--red-bg);border-color:var(--red-border)"><span class="k" data-i18n="k403" style="color:var(--red-ink)">Vague prompt (0 / 5 elements)</span><div class="quote" data-i18n="k404" style="font-size:1.4cqw">“Was coverage good?”</div><p data-i18n="k405">This might still work, or it might produce something that you don’t want or can’t verify.</p></div>
 <div class="card" style="background:var(--green-bg);border-color:#BFE3CF"><span class="k" data-i18n="k406" style="color:var(--green-ink)">Structured P–T–C–F–I prompt (5 / 5 elements)</span>
 <div class="quote" data-i18n="k407"><b>[P]</b> You are an NTD M&amp;E officer<br/><b>[T]</b> Summarize 2025 MDA coverage by min, median, max overall and by district<br/><b>[C]</b> The attached files are the treatment reports by endemic sub-IU<br/><b>[F]</b> Present the results as a narrative summary and then show the data in tables grouped by IU with the coverage analysis<br/><b>[I]</b> Flag coverage &gt;100% or IUs that are endemic but have no coverage data</div>
-<ul><li data-i18n="k408">Ready-to-use district table with &lt;65% flags</li><li data-i18n="k409">Catches a 112% coverage district against 2024 before a partner sees it</li></ul>
+<ul><li data-i18n="k408">Ready-to-use coverage tables by IU, with a narrative summary</li><li data-i18n="k409">Catches a district reporting 112% coverage before a partner sees it</li></ul>
 <b data-i18n="k410">Three Thinking-Partner Phrases:</b>
 <ol style="padding-left:1.4cqw;font-size:1.1cqw;color:var(--ink-2)"><li data-i18n="k411">“Think through this with me step by step.”</li><li data-i18n="k412">“Make it specific to my context: […].”</li><li data-i18n="k413">“Ask me questions to surface assumptions — don't decide for me.”</li></ol>
 <div class="banner" data-i18n="k414" style="font-size:1.05cqw;margin-top:auto"><b>Tip:</b> paste an example of what good looks like. It's the fastest way to get the format and tone you want.</div>
@@ -506,7 +516,7 @@ body.presenting.show-bar .pbar{opacity:1}
 </div>
 </div>
 <div class="foot"><span></span><span>19</span></div></div>
-<div class="notes" data-i18n="k415"><b>Notes</b>Compare vague vs structured prompt outputs side by side.</div></div>
+<div class="notes" data-i18n="k415"><b>Notes</b>Read the vague prompt aloud and ask what Claude would have to guess: which year, which disease, which districts, good compared with what? Then walk the structured prompt one letter at a time and point to what each part buys you: the min/median/max summary comes from the Task, the narrative and tables from the Format, and the &gt;100% and missing-data checks from Iterate. Finish with the three thinking-partner phrases and the tip about pasting an example of what good looks like.</div></div>
 <!-- 18 -->
 <div class="wrap" id="s18"><div class="label"><span>Slide 20 · Breakout warm-up</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k416">Part 4 · Breakout Activity</span></div>
@@ -520,69 +530,66 @@ body.presenting.show-bar .pbar{opacity:1}
 </div>
 </div>
 <div class="foot"><span></span><span>20</span></div></div>
-<div class="notes" data-i18n="k428"><b>Notes</b>8-minute small-group warm-up: diagnose 3 real field prompts on course-1 before writing from scratch.</div></div>
+<div class="notes" data-i18n="k428"><b>Notes</b>8-minute small-group warm-up before anyone writes from scratch. Each group takes all three cases. Suggested answers: Case 01 is missing almost everything, especially Context (what data, what “clean” means) and Format. Case 02 has a Persona and Context but no Task: what should Claude do with the files? Case 03 is close; it lacks Iterate, so add a check such as “flag districts over 100% and ask before finalizing.” Take one fix from each group.</div></div>
 <!-- 19 -->
 <div class="wrap" id="s19"><div class="label"><span>Slide 21 · Open Claude</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k429">Hands on: Open Claude on your desktop</span></div>
-<div class="in" style="padding-top:5cqw;align-items:center">
-<img alt="Claude desktop app screenshot" class="shot" src="img/s19_Picture_34.png" style="flex:1;min-height:0"/>
+<div class="in" style="flex-direction:row;gap:3cqw;align-items:center">
+<div style="flex:1;display:flex;flex-direction:column;gap:2cqw">
+<h2 data-i18n="k481">Open Claude in three steps</h2>
+<div class="flow" style="gap:1.4cqw">
+<div class="st"><span class="dot">1</span><div><b data-i18n="k482" style="font-size:1.5cqw">Open the Claude desktop app</b></div></div>
+<div class="st"><span class="dot">2</span><div><b data-i18n="k483" style="font-size:1.5cqw">Open your AMPLIFY project</b></div></div>
+<div class="st"><span class="dot">3</span><div><b data-i18n="k484" style="font-size:1.5cqw">Start a new chat in that project</b></div></div>
+</div>
+</div>
+<div style="flex:1.6;min-height:0;height:100%;display:flex;align-items:center"><img alt="Claude desktop app screenshot" class="shot" src="img/s19_Picture_34.png"/></div>
 </div>
 <div class="foot"><span></span><span>21</span></div></div>
-</div>
+<div class="notes" data-i18n="k485"><b>Notes</b>Everyone opens Claude now, on a computer. Check that people are inside their AMPLIFY project, not a general chat, so their files and instructions apply. If someone can’t sign in, they can follow Round 1 on the shared screen, and we fix the login during the slack time at the end.</div></div>
 <!-- 20 -->
 <div class="wrap" id="s20"><div class="label"><span>Slide 22 · Round 1</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k431">Part 4 · Breakout Activity</span></div>
 <div class="in">
 <h2 data-i18n="k432">Round 1: Try both, which produced better results? Can you improve it?</h2>
 <div class="grid g2" style="flex:1;align-items:start">
-<div class="card"><h3 data-i18n="k433">Prompt A</h3><div class="quote" data-i18n="k434">"Write a flyer encouraging villagers to take their deworming pills."</div></div>
+<div class="card"><h3 data-i18n="k433">Prompt A</h3><div class="quote" data-i18n="k434">"Write a radio script encouraging villagers to take their deworming pills."</div></div>
 <div class="card"><h3 data-i18n="k435">Prompt B</h3><div class="quote" data-i18n="k436">"You are a public health communications specialist working in rural East Africa. Draft a 150-word radio script in plain, respectful language for community health workers to address a common barrier to mass drug administration (MDA) for schistosomiasis: why people without symptoms still need praziquantel. Avoid medical jargon and end with a clear call to action for the upcoming clinic day."</div></div>
 </div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border)"><span class="k" data-i18n="k486">How to run it · 10 minutes</span><p data-i18n="k487" style="color:var(--ink)"><b>5 min:</b> run each prompt in its own new chat. Compare the two scripts: is it the right length to read on air? Is the language plain and respectful? Does it explain why people without symptoms still need treatment? Would a health worker read it out as it is?<br/><b>5 min:</b> take the better prompt, improve one P–T–C–F–I element, and run it again. Be ready to share what changed.</p></div>
 </div>
 <div class="foot"><span></span><span>22</span></div></div>
-</div>
-<!-- 21 -->
-<div class="wrap" id="s21"><div class="label"><span>Slide 23 · Outside of class practice</span></div>
-<div class="slide"><div class="top"><b style="font-size:1.3cqw;letter-spacing:.08em;color:var(--ink)">AMPLIFY</b></div>
-<div class="in" style="flex-direction:row;gap:3cqw">
-<div style="flex:1;display:flex;flex-direction:column;gap:1.6cqw">
-<h2 data-i18n="k438">Outside of class practice</h2>
-<p data-i18n="k439" style="font-size:1.4cqw;color:var(--ink-2)">Each class will have an assignment that you will complete outside of class time to ensure you are able to apply the concepts we are covering. These activities are under the session on the amplify-course.com website.</p>
-<p data-i18n="k440" style="font-size:1.4cqw;color:var(--ink-2)">Following each session, please complete the activity and submit it on Slack. Your instructor mentor will review your work and provide feedback.</p>
-<div class="banner sky mt-auto" style="display:flex;align-items:center;gap:1cqw"><img alt="" src="img/s21_Picture_29.png" style="height:3cqw"/><span data-i18n="k441">See you on #all-amplify and in two weeks for Session 2!</span></div>
-</div>
-<div style="flex:1;min-height:0"><img alt="Session hub on amplify-course.com" class="shot" src="img/s21_Picture_23.png"/></div>
-</div>
-<div class="foot"><span data-i18n="k442">amplify-course.com · Next Live Class: Session 2 — Chat vs agents &amp; prompts to skills</span><span>23</span></div></div>
-<div class="notes" data-i18n="k443"><b>Notes</b>10 minutes of slack buffer for open Q&amp;A and live Slack / Claude Teams onboarding support.</div></div>
+<div class="notes" data-i18n="k488"><b>Notes</b>Both prompts now ask for the same thing, a radio script, so any difference comes from the prompt, not the task. Give 5 minutes to run and compare, then 5 minutes to improve and rerun. Prompt B should win on length, tone and the key message; ask what Prompt A had to guess. Collect two or three improvements and name the element each one changed.</div></div>
 <!-- 22 -->
-<div class="wrap" id="s22"><div class="label"><span>Slide 24 · Homework</span></div>
+<div class="wrap" id="s22"><div class="label"><span>Slide 23 · Homework</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k444">Before Session 2 · Homework</span><span class="pill" data-i18n="k445">Due Before Session 2 · All on Slack</span></div>
 <div class="in">
-<h2 data-i18n="k446">Three steps before Session 2</h2>
-<p class="sub" data-i18n="k447">Next class: Chat vs agents &amp; prompts to skills</p>
-<div class="grid" style="grid-template-columns:1fr 1fr 1.4fr;flex:1;align-items:start">
-<div class="card"><div class="letter">1</div><h3 data-i18n="k448">Introduce yourself on #all-amplify</h3><p data-i18n="k449">Post your name, role, country, and one sentence on what you hope to build during AMPLIFY.</p></div>
-<div class="card"><div class="letter">2</div><h3 data-i18n="k450">Reply to at least 2 classmates</h3><p data-i18n="k451">On #all-amplify, share one thing that resonates about their problem and ask one clarifying question.</p></div>
-<div class="card"><div class="letter">3</div><h3 data-i18n="k452">Complete &amp; post your problem</h3><p data-i18n="k453">Complete this activity: https://amplify-course.com/course-1/</p><img alt="Download your problem file" class="shot" src="img/s22_Picture_7.png"/></div>
+<h2 data-i18n="k446">Four steps before Session 2</h2>
+<p class="sub" data-i18n="k447">Every session has an activity on amplify-course.com. Do it, submit it on Slack, and your instructor replies with feedback.</p>
+<div class="grid g4" style="flex:1;align-items:start">
+<div class="card"><div class="letter">1</div><h3 data-i18n="k448">Introduce yourself on #all-amplify</h3><p data-i18n="k449">Your name, role, country, and the output you’re building and when it’s due.</p></div>
+<div class="card"><div class="letter">2</div><h3 data-i18n="k452">Post your project statement</h3><p data-i18n="k453">Complete the activity at amplify-course.com/course-1 and post the file it gives you.</p><img alt="Download your project file" class="shot" src="img/s22_Picture_7.png"/></div>
+<div class="card"><div class="letter">3</div><h3 data-i18n="k450">Reply to two classmates</h3><p data-i18n="k451">One thing you find interesting about their project, and one question back.</p></div>
+<div class="card"><div class="letter">4</div><h3 data-i18n="k489">Run the prompt builder on a real task</h3><p data-i18n="k490">Pick something you did this week. Build the prompt, run it in Claude inside your AMPLIFY project, and note what changed.</p></div>
 </div>
+<div class="banner sky" style="display:flex;align-items:center;gap:1cqw"><img alt="" src="img/s21_Picture_29.png" style="height:3cqw"/><span data-i18n="k491">Submit in your private channel as <b>FirstNameLastName_Assignment1</b>. See you on #all-amplify, and in two weeks for Session 2!</span></div>
 </div>
-<div class="foot"><span></span><span>24</span></div></div>
-<div class="notes" data-i18n="k454"><b>Notes</b>Four concrete homework steps before Session 2 — all on Slack.</div></div>
+<div class="foot"><span data-i18n="k442">amplify-course.com · Next live class: Session 2 — Chat vs agents &amp; prompts to skills</span><span>23</span></div></div>
+<div class="notes" data-i18n="k454"><b>Notes</b>Four homework steps before Session 2, all on Slack, matching the Homework section of the course-1 page. Point out the file name for step 2’s submission, FirstNameLastName_Assignment1. Then use the remaining 10 minutes as slack time: open Q&amp;A and live help with Slack and Claude Teams sign-in.</div></div>
 <!-- 23 thank you -->
-<div class="wrap" id="s23"><div class="label"><span>Slide 25 · Thank you</span></div>
+<div class="wrap" id="s23"><div class="label"><span>Slide 24 · Thank you</span></div>
 <div class="slide night"><div class="top" style="color:#fff"><img alt="" src="img/logo.png" style="filter:brightness(0) invert(1)"/><span data-i18n="k455">Cohort 2 · 2027</span><span class="pill" data-i18n="k456">Session 1 of 8</span></div>
 <div class="in" style="justify-content:center;gap:2cqw">
 <h2 data-i18n="k457" style="font-size:6cqw">Thank you</h2>
-<p class="sub" data-i18n="k458" style="font-size:1.8cqw;max-width:60%">Welcome to AMPLIFY Cohort 2. Bring your questions and your problem to Slack</p>
+<p class="sub" data-i18n="k458" style="font-size:1.8cqw;max-width:60%">Welcome to AMPLIFY Cohort 2. Bring your questions and your project to Slack</p>
 <div class="grid g3" style="max-width:80%;margin-top:1cqw">
-<div class="card"><span class="k" data-i18n="k459">Next session</span><h3 data-i18n="k460">Thursday 18 February</h3><p data-i18n="k461">Session 2 · Chat vs agents &amp; prompts to skills</p></div>
+<div class="card"><span class="k" data-i18n="k459">Next session</span><h3 data-i18n="k460">Thursday 4 March</h3><p data-i18n="k461">Session 2 · Chat vs agents &amp; prompts to skills</p></div>
 <div class="card"><span class="k" data-i18n="k462">Questions</span><h3 data-i18n="k463">#all-amplify</h3><p data-i18n="k464">Instructors and mentors read EN &amp; FR</p></div>
 <div class="card"><span class="k" data-i18n="k465">Course companion</span><h3 data-i18n="k466">amplify-course.com/course-1</h3><p data-i18n="k467">Today's activity and homework</p></div>
 </div>
 </div>
-<div class="foot"><span data-i18n="k468">amplify-course.com · Supported by the Gates Foundation &amp; Sightsavers · In collaboration with WHO ESPEN</span><span>25</span></div></div>
-<div class="notes" data-i18n="k469"><b>Notes</b>Thank everyone for joining. Remind them the homework is due before Session 2 on Thursday 18 February, and that all questions go to Slack, not email or WhatsApp.</div></div>
+<div class="foot"><span data-i18n="k468">amplify-course.com · Supported by the Gates Foundation &amp; Sightsavers · In collaboration with WHO ESPEN</span><span>24</span></div></div>
+<div class="notes" data-i18n="k469"><b>Notes</b>Thank everyone for joining. Remind them the homework is due before Session 2 on Thursday 4 March, and that all questions go to Slack, not email or WhatsApp.</div></div>
 <script src="slides-fr.js"></script>
 <script>
 /* EN/FR switch, same behaviour as the homepage: ?lang= in the URL, then the saved choice, then the browser language. */

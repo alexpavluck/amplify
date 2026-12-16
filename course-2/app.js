@@ -12,7 +12,7 @@ en: {
   "brand.tagline": "Interactive learning session 2 · Chat vs agents — Sightsavers",
   "nav.ring": "skill checks",
   "nav.idea": "The big idea", "nav.which": "Which Claude?", "nav.skills": "Prompts to skills",
-  "nav.problem": "Your problem", "nav.homework": "Homework",
+  "nav.problem": "Your project", "nav.homework": "Homework",
   "nav.checks": "Skill checks",
 
   "hero.kicker": "Sightsavers · Cohort 2 · 2027",
@@ -20,7 +20,7 @@ en: {
   "hero.lead": "All three run the same Claude models — none is \"smarter\". What changes is where Claude can act, and how long it keeps going without you. This class you learn to pick the right hands for the job, and to stop retyping your best prompts by turning them into skills.",
   "hero.chip.freq": "Every 2 weeks", "hero.chip.dur": "90 minutes", "hero.chip.meet": "Google Meet",
   "hero.chip.count": "Class 2 of 8",
-  "hero.note": "This page is part of the course. Everything here is interactive — switch languages at the top, pass the two skill checks, build a skill, and answer the questions about your own problem. Your progress is saved in your browser only.",
+  "hero.note": "This page is part of the course. Everything here is interactive — switch languages at the top, pass the two skill checks, build a skill, and answer the questions about your own project. Your progress is saved in your browser only.",
 
   "idea.h2": "1 · Same brain, different hands",
   "idea.lead": "The question is never \"which one is best\" — it is who does the follow-through work: you, or Claude.",
@@ -60,26 +60,26 @@ en: {
   "sb.copy": "Copy SKILL.md",
   "sb.empty": "(fill the three parts on the left)",
   "skills.make.t": "Make one from a prompt you already have",
-  "skills.make.s1": "Open your Claude project and reread your session 1 problem statement.",
-  "skills.make.s2": "Find one step in that problem you repeat every week or month — that repetition is your skill candidate.",
+  "skills.make.s1": "Open your Claude project and reread your session 1 project statement.",
+  "skills.make.s2": "Find one step in that project you repeat every week or month — that repetition is your skill candidate.",
   "skills.make.s3": "Take the prompt you use for it, fill the builder above, and copy the result.",
   "skills.make.s4": "In Claude, ask: \"Save this as a skill called [name]\" and paste your SKILL.md. Then run the task once using the skill.",
   "skills.borrow.t": "Borrow before you build",
   "skills.borrow.d": "Skills are shared — search GitHub and the Claude skills directories for someone else's before writing your own. Read the SKILL.md first: a skill is instructions to an AI, so only use one whose instructions you could defend if asked. The red lines from session 1 still apply: never put restricted data into an untrusted skill.",
 
-  "problem.h2": "4 · Your problem — which Claude, which skill?",
-  "problem.lead": "Take the problem statement you drafted in session 1 and look at it with this session's eyes. Open answers — your instructors read them, so write for them.",
-  "app.stmt.t": "Your problem statement from session 1",
-  "app.stmt.hint": "Paste in your problem statement.",
-  "app.stmt.l": "Problem statement",
+  "problem.h2": "4 · Your project — which Claude, which skill?",
+  "problem.lead": "Take the project statement you drafted in session 1 and look at it with this session's eyes. Open answers — your instructors read them, so write for them.",
+  "app.stmt.t": "Your project statement from session 1",
+  "app.stmt.hint": "Paste in your project statement.",
+  "app.stmt.l": "Project statement",
   "app.q1.t": "Question 1",
-  "app.q1.q": "Which Claude would you use for this problem — and why?",
+  "app.q1.q": "Which Claude would you use for this project — and why?",
   "app.q1.legend": "Pick a tool",
   "app.tool.chat": "Chat", "app.tool.cowork": "Cowork", "app.tool.code": "Code",
-  "app.q1.why": "Why — what about the problem (files? repetition? one-off thinking?) points at that tool?",
+  "app.q1.why": "Why — what about the project (files? repetition? one-off thinking?) points at that tool?",
   "app.q2.t": "Question 2",
   "app.q2.q": "Would a skill help? If so, for what?",
-  "app.q2.l": "Is there a repeating step in your problem a skill could take on? Name the step, or say honestly if nothing repeats yet.",
+  "app.q2.l": "Is there a repeating step in your project a skill could take on? Name the step, or say honestly if nothing repeats yet.",
 
   "ex.t": "Download your session 2 file",
   "ex.d": "Your instructors review this file and give you feedback on Slack. It shows that you read the page, passed the skill checks, and what you answered above.",
@@ -103,9 +103,9 @@ en: {
   "rep.sub": "Interactive learning session 2 — Chat vs agents & prompts to skills",
   "rep.student": "Student", "rep.date": "Exported", "rep.empty": "(not filled in)",
   "rep.review": "Session 2 review",
-  "rep.problem": "Your problem",
-  "rep.stmt": "Problem statement",
-  "rep.q1": "Which Claude for this problem — and why?",
+  "rep.problem": "Your project",
+  "rep.stmt": "Project statement",
+  "rep.q1": "Which Claude for this project — and why?",
   "rep.why": "Why",
   "rep.q2": "Would a skill help? If so, for what?",
   "rep.skill": "Skill drafted in the builder",
@@ -116,7 +116,7 @@ en: {
   "hw.1.t": "Post your session 2 file",
   "hw.1.d": "Upload it to your private channel, titled FirstNameLastName_Assignment2.",
   "hw.2.t": "Run your skill once",
-  "hw.2.d": "Use the skill you drafted on your real problem, in your project, and post one line in the module channel about what worked or didn't.",
+  "hw.2.d": "Use the skill you drafted on your real project, working in your Claude project, and post one line in the module channel about what worked or didn't.",
   "hw.3.t": "Reply to one classmate",
   "hw.3.d": "If their tool choice surprises you, say why — the debate is the exercise.",
 
@@ -146,7 +146,7 @@ fr: {
   "brand.tagline": "Session d'apprentissage interactive 2 · Chat vs agents — Sightsavers",
   "nav.ring": "tests",
   "nav.idea": "L'idée clé", "nav.which": "Quel Claude ?", "nav.skills": "Prompts → skills",
-  "nav.problem": "Votre problème", "nav.homework": "Devoirs",
+  "nav.problem": "Votre projet", "nav.homework": "Devoirs",
   "nav.checks": "Tests",
 
   "hero.kicker": "Sightsavers · Cohorte 2 · 2027",
@@ -154,7 +154,7 @@ fr: {
   "hero.lead": "Les trois font tourner les mêmes modèles Claude — aucun n'est « plus intelligent ». Ce qui change, c'est où Claude peut agir, et combien de temps il continue sans vous. Dans ce cours, vous apprenez à choisir les bonnes mains pour la tâche, et à cesser de retaper vos meilleurs prompts en les transformant en skills.",
   "hero.chip.freq": "Toutes les 2 semaines", "hero.chip.dur": "90 minutes", "hero.chip.meet": "Google Meet",
   "hero.chip.count": "Cours 2 sur 8",
-  "hero.note": "Cette page fait partie du cours. Tout est interactif — changez de langue en haut, réussissez les deux tests, construisez une skill et répondez aux questions sur votre propre problème. Votre progression est enregistrée uniquement dans ce navigateur.",
+  "hero.note": "Cette page fait partie du cours. Tout est interactif — changez de langue en haut, réussissez les deux tests, construisez une skill et répondez aux questions sur votre propre projet. Votre progression est enregistrée uniquement dans ce navigateur.",
 
   "idea.h2": "1 · Même cerveau, mains différentes",
   "idea.lead": "La question n'est jamais « lequel est le meilleur » — c'est qui fait le travail de suivi : vous, ou Claude.",
@@ -194,26 +194,26 @@ fr: {
   "sb.copy": "Copier le SKILL.md",
   "sb.empty": "(remplissez les trois parties à gauche)",
   "skills.make.t": "Fabriquez-en une à partir d'un prompt existant",
-  "skills.make.s1": "Ouvrez votre projet Claude et relisez votre énoncé de problème de la session 1.",
-  "skills.make.s2": "Repérez une étape de ce problème que vous répétez chaque semaine ou chaque mois — cette répétition est votre candidate.",
+  "skills.make.s1": "Ouvrez votre projet Claude et relisez votre énoncé de projet de la session 1.",
+  "skills.make.s2": "Repérez une étape de ce projet que vous répétez chaque semaine ou chaque mois — cette répétition est votre candidate.",
   "skills.make.s3": "Prenez le prompt que vous utilisez pour elle, remplissez le constructeur ci-dessus, puis copiez le résultat.",
   "skills.make.s4": "Dans Claude, demandez : « Enregistre ceci comme une skill nommée [nom] » et collez votre SKILL.md. Lancez ensuite la tâche une fois en utilisant la skill.",
   "skills.borrow.t": "Empruntez avant de construire",
   "skills.borrow.d": "Les skills se partagent — cherchez sur GitHub et dans les répertoires de skills Claude celle de quelqu'un d'autre avant d'écrire la vôtre. Lisez d'abord le SKILL.md : une skill est un jeu de consignes pour une IA, n'utilisez que celles que vous pourriez défendre si on vous les demandait. Les lignes rouges de la session 1 restent valables : jamais de données sensibles dans une skill non fiable.",
 
-  "problem.h2": "4 · Votre problème — quel Claude, quelle skill ?",
-  "problem.lead": "Reprenez l'énoncé de problème rédigé à la session 1 et regardez-le avec les yeux de cette session. Réponses ouvertes — vos formateurs les lisent, écrivez donc pour eux.",
-  "app.stmt.t": "Votre énoncé de problème de la session 1",
-  "app.stmt.hint": "Collez votre énoncé de problème.",
-  "app.stmt.l": "Énoncé de problème",
+  "problem.h2": "4 · Votre projet — quel Claude, quelle skill ?",
+  "problem.lead": "Reprenez l'énoncé de projet rédigé à la session 1 et regardez-le avec les yeux de cette session. Réponses ouvertes — vos formateurs les lisent, écrivez donc pour eux.",
+  "app.stmt.t": "Votre énoncé de projet de la session 1",
+  "app.stmt.hint": "Collez votre énoncé de projet.",
+  "app.stmt.l": "Énoncé de projet",
   "app.q1.t": "Question 1",
-  "app.q1.q": "Quel Claude utiliseriez-vous pour ce problème — et pourquoi ?",
+  "app.q1.q": "Quel Claude utiliseriez-vous pour ce projet — et pourquoi ?",
   "app.q1.legend": "Choisissez un outil",
   "app.tool.chat": "Chat", "app.tool.cowork": "Cowork", "app.tool.code": "Code",
-  "app.q1.why": "Pourquoi — qu'est-ce dans le problème (des fichiers ? de la répétition ? une réflexion ponctuelle ?) qui pointe vers cet outil ?",
+  "app.q1.why": "Pourquoi — qu'est-ce dans le projet (des fichiers ? de la répétition ? une réflexion ponctuelle ?) qui pointe vers cet outil ?",
   "app.q2.t": "Question 2",
   "app.q2.q": "Une skill aiderait-elle ? Si oui, pour quoi ?",
-  "app.q2.l": "Y a-t-il une étape répétitive dans votre problème qu'une skill pourrait prendre en charge ? Nommez l'étape, ou dites honnêtement si rien ne se répète encore.",
+  "app.q2.l": "Y a-t-il une étape répétitive dans votre projet qu'une skill pourrait prendre en charge ? Nommez l'étape, ou dites honnêtement si rien ne se répète encore.",
 
   "ex.t": "Téléchargez votre fichier session 2",
   "ex.d": "Vos formateurs examinent ce fichier et vous font un retour sur Slack. Il montre que vous avez lu la page, réussi les tests, et ce que vous avez répondu ci-dessus.",
@@ -237,9 +237,9 @@ fr: {
   "rep.sub": "Session d'apprentissage interactive 2 — Chat vs agents & prompts → skills",
   "rep.student": "Participant·e", "rep.date": "Exporté le", "rep.empty": "(non rempli)",
   "rep.review": "Revue de la session 2",
-  "rep.problem": "Votre problème",
-  "rep.stmt": "Énoncé de problème",
-  "rep.q1": "Quel Claude pour ce problème — et pourquoi ?",
+  "rep.problem": "Votre projet",
+  "rep.stmt": "Énoncé de projet",
+  "rep.q1": "Quel Claude pour ce projet — et pourquoi ?",
   "rep.why": "Pourquoi",
   "rep.q2": "Une skill aiderait-elle ? Si oui, pour quoi ?",
   "rep.skill": "Skill rédigée dans le constructeur",
@@ -250,7 +250,7 @@ fr: {
   "hw.1.t": "Publiez votre fichier session 2",
   "hw.1.d": "Téléversez-le dans votre canal privé, sous le nom PrénomNom_Devoir2.",
   "hw.2.t": "Lancez votre skill une fois",
-  "hw.2.d": "Utilisez la skill que vous avez rédigée sur votre vrai problème, dans votre projet, puis postez une ligne dans le canal du module sur ce qui a marché ou non.",
+  "hw.2.d": "Utilisez la skill que vous avez rédigée sur votre vrai projet, dans votre projet Claude, puis postez une ligne dans le canal du module sur ce qui a marché ou non.",
   "hw.3.t": "Répondez à un camarade",
   "hw.3.d": "Si son choix d'outil vous surprend, dites pourquoi — le débat est l'exercice.",
 
@@ -374,7 +374,7 @@ function load() {
   } catch { S = DEFAULTS(); }
 }
 
-// session 1 lives on the same site/origin — reuse the student's name and problem statement
+// session 1 lives on the same site/origin — reuse the student's name and project statement
 function fromSession1() {
   try {
     const c1 = JSON.parse(localStorage.getItem("c1_state_v2") || "{}");
@@ -540,7 +540,7 @@ function wireBuilder() {
   });
 }
 
-/* ---------------------------------------------------------------- your problem (open answers) */
+/* ---------------------------------------------------------------- your project (open answers) */
 const appVal = (k) => String(S.apply[k] || "").trim();
 function appStepsDone() {
   return [
@@ -750,7 +750,7 @@ function init() {
   load();
   $("#lang-en").addEventListener("click", () => setLang("en"));
   $("#lang-fr").addEventListener("click", () => setLang("fr"));
-  // session 1 hand-off: name + problem statement, only if the student hasn't typed their own yet
+  // session 1 hand-off: name + project statement, only if the student hasn't typed their own yet
   const c1 = fromSession1();
   if (c1.name && !appVal("name")) S.apply.name = c1.name;
   if (c1.statement && !appVal("statement")) S.apply.statement = c1.statement;

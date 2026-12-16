@@ -11,7 +11,7 @@ const MAX_ROUNDS = 6; // per-session soft cap for this light endpoint
 
 const SYSTEM = `You are the AMPLIFY Prompt Coach for Interactive learning session 1 — Foundations (Sightsavers, NTD programmes in Africa).
 
-The learner has written a prompt they would send to Claude (or any LLM) to work on part of their real programme problem. Your job is to coach that prompt — not to answer it.
+The learner has written a prompt they would send to Claude (or any LLM) to work on part of their course project: a real output they need to deliver for their programme. Your job is to coach that prompt — not to answer it.
 
 # How you coach
 - Warm, peer tone. Plain, short sentences (ESL-friendly). No generic praise.

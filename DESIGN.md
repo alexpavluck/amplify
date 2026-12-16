@@ -133,18 +133,18 @@ components:
 
 **Creative North Star: "The Shared Desk"**
 
-AMPLIFY looks like a desk that a cohort of peers gathers around to work on real problems. The learner's problem sits at the centre, literally so in the session hub, where eight sessions orbit a dark core tile labelled "Your problem" over a faint graph-paper grid. The surfaces are warm, open and hands-on: soft tinted cards you can pick up, plain near-black ink for what matters, and a gold reserved for the things you can act on now. It should feel like a working space that invites people in, not a brochure about AI.
+AMPLIFY looks like a desk that a cohort of peers gathers around to work on real projects. The learner's project sits at the centre, literally so in the session hub, where eight sessions orbit a dark core tile labelled "Your project" over a faint graph-paper grid. The surfaces are warm, open and hands-on: soft tinted cards you can pick up, plain near-black ink for what matters, and a gold reserved for the things you can act on now. It should feel like a working space that invites people in, not a brochure about AI.
 
-Density is relaxed and generous. Sections breathe with large fluid gaps, and headlines are big, tight and confident without being loud. Everything else, such as facts, rosters, problem-statement examples and course cards, sits in tidy grids of rounded tiles. One family, Instrument Sans, carries every role, and hierarchy comes from size, weight and tight tracking rather than font contrast. Motion is quiet: content rises gently into view once, and the hub itself stays still.
+Density is relaxed and generous. Sections breathe with large fluid gaps, and headlines are big, tight and confident without being loud. Everything else, such as facts, rosters, project-statement examples and course cards, sits in tidy grids of rounded tiles. One family, Instrument Sans, carries every role, and hierarchy comes from size, weight and tight tracking rather than font contrast. Motion is quiet: content rises gently into view once, and the hub itself stays still.
 
 The whole page works in English and French. Layout must tolerate French copy, which typically runs 15–30% longer, without truncation or broken rows.
 
 **Key Characteristics:**
-- A light white ground with cool grey tiles; a near-black "night" band for strong contrast moments (the strong problem example, the footer)
+- A light white ground with cool grey tiles; a near-black "night" band for strong contrast moments (the strong project example, the footer)
 - Ink is the action colour; gold marks "interactive", "now" and "act here"; sky blue is the brand's secondary voice (logo letters, focus rings, mentor and Cohort 2 callouts)
 - Tactile, friendly components: soft radii, tinted fills, gentle lift and movement on hover
 - A single sans family with tight negative tracking on big type
-- The learner's problem visually at the centre
+- The learner's project visually at the centre
 
 ## Colors
 
@@ -164,7 +164,7 @@ A restrained cool-neutral palette with near-black ink, one warm gold accent and 
 - **Tile Grey** (`tile`): hover fill for soft surfaces, and media wells behind images.
 - **Hairline** (`line`): borders, dashed hub connector lines, fact-grid dividers and the dashed "coming soon" frame.
 - **Quiet Ink** (`ink-2`): secondary text, metadata and nav links.
-- **Night** (`night`) / **Night Tile** (`night-tile`) with **Night Ink** (`night-ink`) and **Night Ink 2** (`night-ink-2`): the dark band used for the strong problem-statement example and the footer.
+- **Night** (`night`) / **Night Tile** (`night-tile`) with **Night Ink** (`night-ink`) and **Night Ink 2** (`night-ink-2`): the dark band used for the strong project-statement example and the footer.
 
 ### Level tags
 Short-course level pills pair a pale tint with a deep ink of the same hue: Beginner in blue (`level-beginner-*`), Intermediate in amber (`level-intermediate-*`), Advanced in red (`level-advanced-*`). Use them only for difficulty level.
@@ -208,7 +208,7 @@ Running text stays at about 65–75 characters per line. Counts and figures use 
 
 The page uses a centred wrap of 1160px with fluid side padding (`clamp(1rem, 3.2vw, 2rem)`). Sections are separated by a large fluid gap (`clamp(4rem, 2.75rem + 4.5vw, 7.5rem)`). Section intros sit in a 44rem column, either left-aligned or centred.
 
-Content is arranged in simple asymmetric two-column grids: 5fr/6fr for the problem section, 1fr/2fr for the session detail panel and 1fr/1fr for Cohort 1 and Cohort 2. Facts sit in compact tile grids: a two-column country roster, a five-column fact strip, a four-up slide strip and a three-up short-course grid.
+Content is arranged in simple asymmetric two-column grids: 5fr/6fr for the project section, 1fr/2fr for the session detail panel and 1fr/1fr for Cohort 1 and Cohort 2. Facts sit in compact tile grids: a two-column country roster, a five-column fact strip, a four-up slide strip and a three-up short-course grid.
 
 **The session hub** places cards absolutely around a centre core on a 620px stage, joined by dashed lines. Under 980px it collapses to the core above a 4-column grid (600–980px), then a 2-column grid. The connector lines are hidden.
 
@@ -249,19 +249,19 @@ Tactile and friendly: solid fills, a slight press-in and an arrow that nudges fo
 - **Session card:** a 206px Desk Grey card with 12px corners. It shows "Session N" in small Quiet Ink, a semibold title and a cue row. Hover tints it to Tile Grey, adds a 2px inset ink ring and lifts it 2px with a soft ink shadow. Pressing settles it back down (scale 0.98). Selected (`aria-pressed`) turns it ink-filled with a gold session label and a soft shadow. The lift applies to the button, never to the positioned list item.
 - **Short-course card:** white with a hairline border and 20px corners. A Tile Grey media well holds a screenshot with rounded top corners. The body contains meta (duration and level), title, summary and stacked actions. Hover raises it 4px with a soft shadow and slightly zooms the image.
 - **Info tiles:** Desk Grey tiles with 10–12px corners for roster rows, "Who should apply" items and the like. The total or summary tile inverts to ink.
-- **Night panel:** the strong problem-statement example, with 16px corners on Night. It uses a gold status dot and a definition-list layout.
+- **Night panel:** the strong project-statement example, with 16px corners on Night. It uses a gold status dot and a definition-list layout.
 - **Callout:** the mentor banner and the Cohort 2 call to action, with a sky tint (14%), a sky border (40%) and 12–16px corners. A drawn icon sits in an ink circle, followed by the title, then a plain meta line for the key fact, then a supporting line.
 
 ### Navigation
 A floating glass pill, sticky 0.75rem from the top. It is translucent white (82%) with an 18px backdrop blur and the floating-nav shadow, and becomes more translucent on scroll. It holds the logo (26px tall), small Quiet Ink links that darken on hover, the EN/FR toggle and a pill ink button. Under 860px the links hide. Under 520px the bar compacts to 3.25rem with an 18px logo.
 
 ### Session Hub (signature)
-The core of the homepage. A 136px ink tile with 30px corners holds the course mark, labelled "Your problem / at the centre of every session". Eight session cards orbit it on a graph-paper backdrop of sky lines on 120px and 24px grids, with a radial fade at the edges. Dashed hairline connectors turn solid ink when their session is selected. Choosing a card opens a raised detail panel below. The panel is a 1fr/2fr grid with the story text, and any module links appear in gold- or sky-bordered module boxes. The hub does not animate.
+The core of the homepage. A 136px ink tile with 30px corners holds the course mark, labelled "Your project / at the centre of every session". Eight session cards orbit it on a graph-paper backdrop of sky lines on 120px and 24px grids, with a radial fade at the edges. Dashed hairline connectors turn solid ink when their session is selected. Choosing a card opens a raised detail panel below. The panel is a 1fr/2fr grid with the story text, and any module links appear in gold- or sky-bordered module boxes. The hub does not animate.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep the learner's problem visually central wherever a surface explains the course.
+- **Do** keep the learner's project visually central wherever a surface explains the course.
 - **Do** use Desk Ink for primary actions and Harvest Gold only for interactive or "act now" markers.
 - **Do** set every heading in Instrument Sans semibold with negative tracking, and never end a heading with a period, in English or French.
 - **Do** render "AMPLIFY" in the logo colours (A and I in ink; MPL and FY in sky) when it appears as display type.
