@@ -1,5 +1,5 @@
 /* AMPLIFY 2027 · Interactive learning session 1 — Foundations.
-   Static page logic: EN/FR i18n, setup checklist, three skill-check quizzes,
+   Static page logic: EN/FR i18n, setup checklist, two skill-check quizzes,
    Claude UI hotspots, project-statement self-check, prompt builder. No backend. */
 "use strict";
 
@@ -17,7 +17,7 @@ en: {
   "hero.lead": "Welcome to AMPLIFY. Over four months you will take one real output you need to deliver — a report, a training deck, a dashboard — and build it with AI, together with the reusable skills and prompts behind it, ending with a group presentation. This first class gets you set up on the tools, shows you how the course runs, and teaches the habit everything else is built on: writing prompts that get you what you actually want.",
   "hero.chip.freq": "Every 2 weeks", "hero.chip.dur": "90 minutes",
   "hero.chip.meet": "Google Meet", "hero.chip.count": "Class 1 of 8",
-  "hero.note": "This page is part of the course. Everything here is interactive — switch languages at the top, tick the setup checklist, pass the three skill checks, and build your first prompt. Your progress is saved in your browser only.",
+  "hero.note": "This page is part of the course. Everything here is interactive — switch languages at the top, tick the setup checklist, pass the two skill checks, and build your first prompt. Your progress is saved in your browser only.",
 
   "setup.h2": "1 · How the course runs",
   "pre.t": "Before Class 1: complete your project starter",
@@ -47,31 +47,8 @@ en: {
   "chk.login": "I can log in to Claude with my Teams account",
   "chk.project": "I opened the Projects link and found my project",
 
-  "slack.h2": "2 · Slack — where the course lives",
-  "slack.lead": "Slack does three jobs in this course: support, community, and homework. Learn your way around and you will never wait for an email reply.",
-  "slack.support.t": "Support",
-  "slack.support.d": "Stuck on homework, a prompt, or an install? Ask on Slack — instructors answer there first, and a classmate may beat them to it.",
-  "slack.community.t": "The AMPLIFY community",
-  "slack.community.d": "Your cohort, your instructors, and the wider AMPLIFY network. Share what you try, what breaks, and what works — in English or French.",
-  "slack.homework.t": "Homework — in, out, and back",
-  "slack.homework.d": "You get each assignment, submit your work, and receive instructor feedback — all in Slack, all findable later.",
-  "slack.channels.t": "Your map of the workspace",
-  "slack.channels.h1": "Channel", "slack.channels.h2": "What it is", "slack.channels.h3": "Use it for",
-  "chan.all.what": "The whole cohort and instructors",
-  "chan.all.when": "Introductions, questions that help everyone, wins, articles — and your Week 1 homework post",
-  "chan.mod.what": "One channel per class",
-  "chan.mod.when": "Slides, homework templates, and recordings for that class",
-  "chan.priv.name": "your-name (private channel)",
-  "chan.priv.what": "Only you and the instructors",
-  "chan.priv.when": "Homework submissions, feedback, and anything personal or sensitive",
-  "slack.etiquette.t": "House rules: post publicly by default (your question helps a colleague), reply in threads, both languages are welcome everywhere, and @mention only when you need someone specific.",
-  "slack.flow.t": "How homework flows",
-  "slack.flow.s1t": "Get it", "slack.flow.s1d": "The assignment is posted in the module channel after class.",
-  "slack.flow.s2t": "Do it", "slack.flow.s2d": "Work on it in your Claude project, applied to the output you are building.",
-  "slack.flow.s3t": "Submit it", "slack.flow.s3d": "Upload the file to your private channel, titled FirstNameLastName_Assignment1.",
-  "slack.flow.s4t": "Get feedback", "slack.flow.s4d": "Instructors reply in a thread — feedback stays attached to your work, not lost in a chat.",
 
-  "claude.h2": "3 · Claude — your AI teammate",
+  "claude.h2": "2 · Claude — your AI teammate",
   "claude.lead": "Every student gets a Claude Teams account. Today you only need three things: install, log in, and find Projects. In Class 2 we compare Chat, Cowork, and Code (the CLI) — the right tool for the job.",
   "claude.s1.t": "Accept the Teams invite",
   "claude.s1.d": "Your instructor sent you an invite to the AMPLIFY Claude Teams plan. Accept it with the email you gave us — that account is your course login.",
@@ -113,7 +90,7 @@ en: {
   "mock.chat.bot": "Here is a district-level coverage table. Two districts show coverage above 100%…",
   "mock.hint": "(Illustration — the real app looks a little different, but the parts are these.)",
 
-  "problem.h2": "5 · Your project — a starting draft",
+  "problem.h2": "4 · Your project — a starting draft",
   "problem.lead": "You don't need a perfect project statement to start. You need something real enough to try today's prompting on — and honest enough to improve. Your project is one real output you need to deliver between 18 February and 27 May 2027 — a report, a training deck, a dashboard — built with AI, plus the reusable skills and prompts behind it. Every class in AMPLIFY sharpens the same project, so today's draft is the raw material, not the final answer.",
   "problem.sharpen.t": "It sharpens every class — you don't have to get it all now",
   "problem.sharpen.d": "Class 1 you name it. Class 2 you learn to prompt it. Classes 3–4 you connect it to your real data. Classes 5–7 you build the output, the checks, and the pitch. Class 8 you present. Each layer reveals what you were missing — so we keep the project statement draft and revisit it. Perfection now would just hide the next lesson.",
@@ -183,7 +160,7 @@ en: {
   "seed.rep.q3": "What did Claude say? Paste its reply.",
   "seed.rep.statement": "Project statement",
 
-  "prompt.h2": "4 · The art of the perfect prompt — the core skill of the course",
+  "prompt.h2": "3 · The art of the perfect prompt — the core skill of the course",
   "prompt.lead": "Before any tool matters, this matters. AI does not read your mind — vague in, vague out. Think of Claude as a brilliant new colleague who has never seen your programme: it needs direction, context, and a clear definition of \"done\". This section is the meat of Class 1. Take your time here.",
   "prompt.why.t": "Why prompting is the whole game",
   "prompt.why.p1": "A large language model doesn't “know” your districts, your template versions, or your deadline. It predicts the most plausible next words given what you gave it. When you leave a gap — no audience, no format, no check — it fills it with a confident guess. That's where hallucinations and generic waffle come from.",
@@ -324,7 +301,7 @@ fr: {
   "hero.lead": "Bienvenue à AMPLIFY. Pendant quatre mois, vous prendrez un livrable réel que vous devez produire — un rapport, un support de formation, un tableau de bord — et vous le construirez avec l'IA, avec les skills et les prompts réutilisables qui le sous-tendent — jusqu'à la présentation de groupe. Ce premier cours vous installe sur les outils, vous montre comment le cours fonctionne, et vous transmet l'habitude sur laquelle tout le reste repose : écrire des prompts qui vous donnent ce que vous voulez vraiment.",
   "hero.chip.freq": "Toutes les 2 semaines", "hero.chip.dur": "90 minutes",
   "hero.chip.meet": "Google Meet", "hero.chip.count": "Cours 1 sur 8",
-  "hero.note": "Cette page fait partie du cours. Tout y est interactif — changez de langue en haut, cochez la liste d'installation, réussissez les trois tests de compétences, et construisez votre premier prompt. Votre progression est enregistrée uniquement dans votre navigateur.",
+  "hero.note": "Cette page fait partie du cours. Tout y est interactif — changez de langue en haut, cochez la liste d'installation, réussissez les deux tests de compétences, et construisez votre premier prompt. Votre progression est enregistrée uniquement dans votre navigateur.",
 
   "setup.h2": "1 · Comment fonctionne le cours",
   "pre.t": "Avant le cours 1 : remplissez votre fiche de démarrage de projet",
@@ -354,31 +331,8 @@ fr: {
   "chk.login": "Je peux me connecter à Claude avec mon compte Teams",
   "chk.project": "J'ai ouvert le lien Projects (Projets) et trouvé mon projet",
 
-  "slack.h2": "2 · Slack — là où vit le cours",
-  "slack.lead": "Slack a trois rôles dans ce cours : le soutien, la communauté et les devoirs. Apprenez à vous y repérer et vous n'attendrez jamais une réponse par e-mail.",
-  "slack.support.t": "Soutien",
-  "slack.support.d": "Bloqué·e sur un devoir, un prompt ou une installation ? Demandez sur Slack — les instructeurs y répondent en premier, et un·e camarade peut même les devancer.",
-  "slack.community.t": "La communauté AMPLIFY",
-  "slack.community.d": "Votre cohorte, vos instructeurs et le réseau AMPLIFY au sens large. Partagez ce que vous essayez, ce qui casse et ce qui marche — en anglais ou en français.",
-  "slack.homework.t": "Devoirs — de l'assignation au retour",
-  "slack.homework.d": "Vous recevez chaque devoir, vous remettez votre travail, et vous recevez les retours des instructeurs — tout sur Slack, tout retrouvable plus tard.",
-  "slack.channels.t": "Votre carte de l'espace de travail",
-  "slack.channels.h1": "Canal", "slack.channels.h2": "Ce que c'est", "slack.channels.h3": "Sert à",
-  "chan.all.what": "Toute la cohorte et les instructeurs",
-  "chan.all.when": "Présentations, questions utiles à tout le monde, réussites, articles — et votre publication de la semaine 1",
-  "chan.mod.what": "Un canal par cours",
-  "chan.mod.when": "Diapositives, modèles de devoirs et enregistrements de ce cours",
-  "chan.priv.name": "votre-nom (canal privé)",
-  "chan.priv.what": "Vous seul·e et les instructeurs",
-  "chan.priv.when": "Remise des devoirs, retours, et tout ce qui est personnel ou sensible",
-  "slack.etiquette.t": "Règles de la maison : publiez publiquement par défaut (votre question aide un·e collègue), répondez dans les fils, les deux langues sont bienvenues partout, et @mentionnez seulement quand vous avez besoin de quelqu'un en particulier.",
-  "slack.flow.t": "Comment circulent les devoirs",
-  "slack.flow.s1t": "Recevez", "slack.flow.s1d": "Le devoir est publié dans le canal du module après le cours.",
-  "slack.flow.s2t": "Faites-le", "slack.flow.s2d": "Travaillez-y dans votre projet Claude, appliqué au livrable que vous construisez.",
-  "slack.flow.s3t": "Rendez-le", "slack.flow.s3d": "Déposez le fichier dans votre canal privé, avec le titre PrenomNom_Devoir1.",
-  "slack.flow.s4t": "Recevez le retour", "slack.flow.s4d": "Les instructeurs répondent dans un fil — le retour reste attaché à votre travail, pas perdu dans une messagerie.",
 
-  "claude.h2": "3 · Claude — votre coéquipier IA",
+  "claude.h2": "2 · Claude — votre coéquipier IA",
   "claude.lead": "Chaque étudiant·e reçoit un compte Claude Teams. Aujourd'hui, trois choses suffisent : installer, se connecter, trouver Projects. Au cours 2, nous comparerons Chat, Cowork et Code (la CLI) — le bon outil pour la bonne tâche.",
   "claude.s1.t": "Acceptez l'invitation Teams",
   "claude.s1.d": "Votre instructeur vous a envoyé une invitation au plan Claude Teams d'AMPLIFY. Acceptez-la avec l'e-mail que vous nous avez donné — ce compte est votre identifiant pour le cours.",
@@ -421,7 +375,7 @@ fr: {
   "mock.chat.bot": "Voici un tableau de couverture par district. Deux districts dépassent 100 % de couverture…",
   "mock.hint": "(Illustration — la vraie application est un peu différente, mais les éléments sont ceux-là.)",
 
-  "problem.h2": "5 · Votre projet — un premier brouillon",
+  "problem.h2": "4 · Votre projet — un premier brouillon",
   "problem.lead": "Vous n'avez pas besoin d'un énoncé de projet parfait pour commencer. Il vous faut quelque chose d'assez réel pour tester le prompting d'aujourd'hui — et d'assez honnête pour l'améliorer. Votre projet, c'est un livrable réel que vous devez remettre entre le 18 février et le 27 mai 2027 — un rapport, un support de formation, un tableau de bord — construit avec l'IA, avec les skills et les prompts réutilisables qui le sous-tendent. Chaque cours d'AMPLIFY affine le même projet ; le brouillon d'aujourd'hui est la matière première, pas la réponse finale.",
   "problem.sharpen.t": "Il s'affine à chaque cours — pas besoin de tout avoir maintenant",
   "problem.sharpen.d": "Cours 1 vous le nommez. Cours 2 vous apprenez à le prompter. Cours 3–4 vous le reliez à vos vraies données. Cours 5–7 vous construisez le livrable, les contrôles et l'argumentaire. Cours 8 vous présentez. Chaque couche révèle ce qui manquait — nous gardons donc le brouillon de l'énoncé de projet et y revenons. Vouloir la perfection maintenant cacherait la prochaine leçon.",
@@ -491,7 +445,7 @@ fr: {
   "seed.rep.q3": "Qu'a dit Claude ? Collez sa réponse.",
   "seed.rep.statement": "Énoncé de projet",
 
-  "prompt.h2": "4 · L'art du prompt parfait — la compétence clé du cours",
+  "prompt.h2": "3 · L'art du prompt parfait — la compétence clé du cours",
   "prompt.lead": "Avant qu'un outil ne compte, ceci compte. L'IA ne lit pas dans votre tête — vague en entrée, vague en sortie. Considérez Claude comme un·e collègue brillant·e qui n'a jamais vu votre programme : il lui faut une direction, du contexte et une définition claire de « terminé ». Cette section est le cœur du cours 1. Prenez-y le temps.",
   "prompt.why.t": "Pourquoi le prompting est tout le jeu",
   "prompt.why.p1": "Un grand modèle de langue ne « connaît » pas vos districts, vos versions de modèles ou votre date limite. Il prédit les prochains mots les plus plausibles vu ce que vous lui avez donné. Quand vous laissez un vide — pas de public, pas de format, pas de vérification — il le remplit avec une supposition confiante. C'est là que naissent les hallucinations et les discours génériques.",
@@ -901,7 +855,7 @@ function updateRings() {
 }
 
 /* ---------------------------------------------------------------- nav skill-checks chip */
-const QUIZ_IDS = ["channel", "redline", "missing"];
+const QUIZ_IDS = ["redline", "missing"];
 function quizPassed(id) {
   return QUIZZES[id].questions.every((_, i) => S.quizzes[id][i]);
 }

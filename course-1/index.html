@@ -44,15 +44,14 @@
 
   <ol>
     <li><a href="#setup"><span class="n">01</span> <span data-i18n="nav.setup">Course setup</span></a></li>
-    <li><a href="#slack"><span class="n">02</span> <span data-i18n="nav.slack">Slack</span></a></li>
-    <li><a href="#claude"><span class="n">03</span> <span data-i18n="nav.claude">Claude</span></a></li>
-    <li><a href="#prompt"><span class="n">04</span> <span data-i18n="nav.prompt">Perfect prompt</span></a></li>
-    <li><a href="#problem"><span class="n">05</span> <span data-i18n="nav.problem">Your project</span></a></li>
-    <li><a href="#homework"><span class="n">06</span> <span data-i18n="nav.homework">Homework</span></a></li>
+    <li><a href="#claude"><span class="n">02</span> <span data-i18n="nav.claude">Claude</span></a></li>
+    <li><a href="#prompt"><span class="n">03</span> <span data-i18n="nav.prompt">Perfect prompt</span></a></li>
+    <li><a href="#problem"><span class="n">04</span> <span data-i18n="nav.problem">Your project</span></a></li>
+    <li><a href="#homework"><span class="n">05</span> <span data-i18n="nav.homework">Homework</span></a></li>
   </ol>
 
   <div class="map-foot">
-    <span class="nav-checks" id="nav-checks">Skill checks 0/3</span>
+    <span class="nav-checks" id="nav-checks">Skill checks 0/2</span>
     <span><a href="../">← amplify-course.com</a></span>
   </div>
 </nav>
@@ -70,7 +69,7 @@
     <span class="chip" data-i18n="hero.chip.meet">Google Meet</span>
     <span class="chip chip-accent" data-i18n="hero.chip.count">Class 1 of 8</span>
   </div>
-  <p class="hero-note" data-i18n="hero.note">This page is part of the course. Everything here is interactive — switch languages at the top, tick the setup checklist, pass the three skill checks, and build your first prompt. Your progress is saved in your browser only.</p>
+  <p class="hero-note" data-i18n="hero.note">This page is part of the course. Everything here is interactive — switch languages at the top, tick the setup checklist, pass the two skill checks, and build your first prompt. Your progress is saved in your browser only.</p>
 </section>
 
 <!-- ============================ 1 · SETUP ============================ -->
@@ -140,69 +139,9 @@
   </div>
 </section>
 
-<!-- ============================ 2 · SLACK ============================ -->
-<section id="slack" class="section">
-  <h2 data-i18n="slack.h2">2 · Slack — where the course lives</h2>
-  <p class="section-lead" data-i18n="slack.lead">Slack does three jobs in this course: support, community, and homework. Learn your way around and you will never wait for an email reply.</p>
-
-  <div class="grid3">
-    <div class="card card-icon"><span class="ic" aria-hidden="true"><svg class="i" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg></span>
-      <h3 data-i18n="slack.support.t">Support</h3>
-      <p data-i18n="slack.support.d">Stuck on homework, a prompt, or an install? Ask on Slack — instructors answer there first, and a classmate may beat them to it.</p>
-    </div>
-    <div class="card card-icon"><span class="ic" aria-hidden="true"><svg class="i" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
-      <h3 data-i18n="slack.community.t">The AMPLIFY community</h3>
-      <p data-i18n="slack.community.d">Your cohort, your instructors, and the wider AMPLIFY network. Share what you try, what breaks, and what works — in English or French.</p>
-    </div>
-    <div class="card card-icon"><span class="ic" aria-hidden="true"><svg class="i" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></span>
-      <h3 data-i18n="slack.homework.t">Homework — in, out, and back</h3>
-      <p data-i18n="slack.homework.d">You get each assignment, submit your work, and receive instructor feedback — all in Slack, all findable later.</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <h3 data-i18n="slack.channels.t">Your map of the workspace</h3>
-    <div class="chan-table" role="table">
-      <div class="chan-row chan-head" role="row">
-        <span role="columnheader" data-i18n="slack.channels.h1">Channel</span>
-        <span role="columnheader" data-i18n="slack.channels.h2">What it is</span>
-        <span role="columnheader" data-i18n="slack.channels.h3">Use it for</span>
-      </div>
-      <div class="chan-row" role="row">
-        <span class="chan-name" role="rowheader">#all-amplify</span>
-        <span role="cell" data-i18n="chan.all.what">The whole cohort and instructors</span>
-        <span role="cell" data-i18n="chan.all.when">Introductions, questions that help everyone, wins, articles — and your Week 1 homework post</span>
-      </div>
-      <div class="chan-row" role="row">
-        <span class="chan-name" role="rowheader">#module-1 … #module-8</span>
-        <span role="cell" data-i18n="chan.mod.what">One channel per class</span>
-        <span role="cell" data-i18n="chan.mod.when">Slides, homework templates, and recordings for that class</span>
-      </div>
-      <div class="chan-row" role="row">
-        <span class="chan-name" role="rowheader" data-i18n="chan.priv.name">your-name (private channel)</span>
-        <span role="cell" data-i18n="chan.priv.what">Only you and the instructors</span>
-        <span role="cell" data-i18n="chan.priv.when">Homework submissions, feedback, and anything personal or sensitive</span>
-      </div>
-    </div>
-    <p class="hint" data-i18n="slack.etiquette.t">House rules: post publicly by default (your question helps a colleague), reply in threads, both languages are welcome everywhere, and @mention only when you need someone specific.</p>
-  </div>
-
-  <div class="card">
-    <h3 data-i18n="slack.flow.t">How homework flows</h3>
-    <ol class="flow">
-      <li><strong data-i18n="slack.flow.s1t">Get it</strong><span data-i18n="slack.flow.s1d">The assignment is posted in the module channel after class.</span></li>
-      <li><strong data-i18n="slack.flow.s2t">Do it</strong><span data-i18n="slack.flow.s2d">Work on it in your Claude project, applied to the output you are building.</span></li>
-      <li><strong data-i18n="slack.flow.s3t">Submit it</strong><span data-i18n="slack.flow.s3d">Upload the file to your private channel, titled FirstNameLastName_Assignment1.</span></li>
-      <li><strong data-i18n="slack.flow.s4t">Get feedback</strong><span data-i18n="slack.flow.s4d">Instructors reply in a thread — feedback stays attached to your work, not lost in a chat.</span></li>
-    </ol>
-  </div>
-
-  <div class="quiz" id="quiz-channel" data-quiz="channel"></div>
-</section>
-
-<!-- ============================ 3 · CLAUDE ============================ -->
+<!-- ============================ 2 · CLAUDE ============================ -->
 <section id="claude" class="section">
-  <h2 data-i18n="claude.h2">3 · Claude — your AI teammate</h2>
+  <h2 data-i18n="claude.h2">2 · Claude — your AI teammate</h2>
   <p class="section-lead" data-i18n="claude.lead">Every student gets a Claude Teams account. Today you only need three things: install, log in, and find Projects. In Class 2 we compare Chat, Cowork, and Code (the CLI) — the right tool for the job.</p>
 
   <div class="grid3">
@@ -291,9 +230,9 @@
   <div class="quiz" id="quiz-redline" data-quiz="redline"></div>
 </section>
 
-<!-- ============================ 4 · PROMPT ============================ -->
+<!-- ============================ 3 · PROMPT ============================ -->
 <section id="prompt" class="section">
-  <h2 data-i18n="prompt.h2">4 · The art of the perfect prompt</h2>
+  <h2 data-i18n="prompt.h2">3 · The art of the perfect prompt</h2>
   <p class="section-lead" data-i18n="prompt.lead">Before any tool matters, this matters. AI does not read your mind — vague in, vague out. Think of Claude as a brilliant new colleague who has never seen your programme: it needs direction, context, and a clear definition of "done".</p>
 
   <div class="card card-why">
@@ -499,9 +438,9 @@
   </div>
 </section>
 
-<!-- ============================ 5 · PROJECT (starting draft) ============================ -->
+<!-- ============================ 4 · PROJECT (starting draft) ============================ -->
 <section id="problem" class="section">
-  <h2 data-i18n="problem.h2">5 · Your project — a starting draft</h2>
+  <h2 data-i18n="problem.h2">4 · Your project — a starting draft</h2>
   <p class="section-lead" data-i18n="problem.lead">You don't need a perfect project statement to start. You need something real enough to try today's prompting on — and honest enough to improve. Your project is one real output you need to deliver between 18 February and 27 May 2027 — a report, a training deck, a dashboard — built with AI, plus the reusable skills and prompts behind it. Every class in AMPLIFY sharpens the same project, so today's draft is the raw material, not the final answer.</p>
 
   <div class="callout callout-accent">
@@ -568,7 +507,7 @@
   </div>
 </section>
 
-<!-- ============================ 6 · HOMEWORK ============================ -->
+<!-- ============================ 5 · HOMEWORK ============================ -->
 <section id="homework" class="section">
   <h2 data-i18n="homework.h2">Homework — due before Class 2</h2>
   <p class="section-lead" data-i18n="homework.sub">Four steps, all on Slack. Class 2 opens with one of you presenting.</p>
