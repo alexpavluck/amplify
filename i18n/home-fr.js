@@ -36,7 +36,7 @@ window.AMPLIFY_FR = {
   "hub.th1": "Date",
   "hub.th2": "Thème",
   "hub.th3": "Intervenant invité",
-  "hub.ws": "<b>Atelier facultatif · jeudi 25 mars :</b> Alex anime une session sur la mise en place d’un système RAG d’IA en local.",
+  "hub.ws": "<b>Atelier facultatif · jeudi 8 avril :</b> Alex anime une session sur la mise en place d’un système RAG d’IA en local.",
   "nav.skip": "Aller au contenu",
   "nav.sessions": "Sessions",
   "nav.problem": "Votre projet",
