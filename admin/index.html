@@ -25,7 +25,6 @@ body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.55 
 .tag{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--muted);padding:.3rem .6rem;border-radius:999px;color:var(--ink-2)}
 h1{font-size:clamp(2rem,1.25rem + 2.5vw,3.25rem);line-height:1.04;letter-spacing:-.035em;font-weight:600;margin:0 0 .75rem}
 .lead{font-size:clamp(1.05rem,1rem + .3vw,1.25rem);line-height:1.45;color:var(--ink-2);max-width:40em;margin:0 0 1.75rem}
-.bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.75rem}
 button,.btn{font:600 .9375rem/1 var(--font);border:0;border-radius:6px;padding:.7rem 1rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;transition:background .15s}
 .primary{background:var(--ink);color:var(--ground)}.primary:hover{background:var(--ink-hover)}
 .soft{background:var(--muted);color:var(--ink)}.soft:hover{background:var(--tile)}
@@ -40,8 +39,6 @@ li{background:var(--muted);border-radius:12px;padding:1rem 1.15rem;display:grid;
 .acts{display:flex;gap:.4rem;grid-row:span 2}
 .acts .btn,.acts button{padding:.55rem .8rem;font-size:.875rem}
 li .acts button.soft{background:var(--ground)}li .acts button.soft:hover{background:var(--tile)}
-.toast{position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,1rem);background:var(--ink);color:var(--ground);padding:.65rem 1rem;border-radius:999px;font-size:.9375rem;opacity:0;transition:.2s;pointer-events:none}
-.toast.on{opacity:1;transform:translate(-50%,0)}
 @media (max-width:560px){li{grid-template-columns:1fr}.acts{grid-row:auto}}
 </style>
 </head>
@@ -55,16 +52,12 @@ li .acts button.soft{background:var(--ground)}li .acts button.soft:hover{backgro
   <h1>Unpublished pages</h1>
   <p class="lead">Pages that are live on amplify-course.com but not linked from the site.</p>
 
-  <div class="bar">
-    <button class="primary" data-copy-group="all">Copy all links</button>
-  </div>
 
   <h2>Instructor preview</h2>
   <p class="hint">These ask for the instructor password. Whoever you share them with needs the password too.</p>
   <ul id="locked"></ul>
 
 </main>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 // Keep this list up to date when a page is added, published or retired.
@@ -90,25 +83,6 @@ for (const g of ["locked"]) {
     </li>`).join("");
 }
 
-const toast = document.getElementById("toast");
-let timer;
-function say(msg) {
-  toast.textContent = msg; toast.classList.add("on");
-  clearTimeout(timer); timer = setTimeout(() => toast.classList.remove("on"), 1800);
-}
-async function copy(text, msg) {
-  try { await navigator.clipboard.writeText(text); say(msg); }
-  catch { prompt("Copy this:", text); }
-}
-
-document.addEventListener("click", e => {
-  const grp = e.target.closest("[data-copy-group]");
-  if (!grp) return;
-  const g = grp.dataset.copyGroup;
-  const list = PAGES.filter(p => g === "all" || p.group === g);
-  const text = list.map(p => `${p.title}${p.group === "locked" ? " (instructor password)" : ""}\n${url(p)}`).join("\n\n");
-  copy(text, `${list.length} links copied`);
-});
 </script>
 </body>
 </html>
