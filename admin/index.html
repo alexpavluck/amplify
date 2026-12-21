@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Unpublished pages · AMPLIFY admin</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#FFFFFF;--muted:#F4F4F6;--tile:#EBECF0;--ink:#0B0F1A;--ink-2:#4B5163;--ink-hover:#262C3B;
+  --line:#BFC3CD;--gold:#EFBF29;--sky:#5EA4DA;--sky-deep:#2568A0;
+  --font:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.55 var(--font);-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:clamp(2rem,5vw,4rem) clamp(1rem,3.2vw,2rem) 5rem}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:2.5rem}
+.logo{font-weight:700;letter-spacing:-.02em;text-decoration:none;color:var(--ink);font-size:1.15rem}
+.logo .s{color:var(--sky)}
+.tag{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--muted);padding:.3rem .6rem;border-radius:999px;color:var(--ink-2)}
+h1{font-size:clamp(2rem,1.25rem + 2.5vw,3.25rem);line-height:1.04;letter-spacing:-.035em;font-weight:600;margin:0 0 .75rem}
+.lead{font-size:clamp(1.05rem,1rem + .3vw,1.25rem);line-height:1.45;color:var(--ink-2);max-width:40em;margin:0 0 1.75rem}
+.bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.75rem}
+button,.btn{font:600 .9375rem/1 var(--font);border:0;border-radius:6px;padding:.7rem 1rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;transition:background .15s}
+.primary{background:var(--ink);color:var(--ground)}.primary:hover{background:var(--ink-hover)}
+.soft{background:var(--muted);color:var(--ink)}.soft:hover{background:var(--tile)}
+button:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+h2{font-size:1.25rem;letter-spacing:-.015em;font-weight:600;margin:2.5rem 0 .35rem}
+.hint{font-size:.9375rem;color:var(--ink-2);margin:0 0 1rem;max-width:44em}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+li{background:var(--muted);border-radius:12px;padding:1rem 1.15rem;display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;align-items:center}
+.t{font-weight:600;letter-spacing:-.01em}
+.u{font-size:.875rem;color:var(--ink-2);word-break:break-all}
+.note{grid-column:1/-1;font-size:.875rem;color:#8A6400;background:#FBF0C8;border-radius:6px;padding:.4rem .6rem}
+.acts{display:flex;gap:.4rem;grid-row:span 2}
+.acts .btn,.acts button{padding:.55rem .8rem;font-size:.875rem}
+li .acts button.soft{background:var(--ground)}li .acts button.soft:hover{background:var(--tile)}
+.toast{position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,1rem);background:var(--ink);color:var(--ground);padding:.65rem 1rem;border-radius:999px;font-size:.9375rem;opacity:0;transition:.2s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:560px){li{grid-template-columns:1fr}.acts{grid-row:auto}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">
+    <a class="logo" href="/">A<span class="s">MPL</span>I<span class="s">FY</span></a>
+    <span class="tag">Admin</span>
+  </div>
+
+  <h1>Unpublished pages</h1>
+  <p class="lead">Pages that are live on amplify-course.com but not linked from the site. Copy a link to share it, or copy them all at once.</p>
+
+  <div class="bar">
+    <button class="primary" data-copy-group="all">Copy all links</button>
+    <button class="soft" data-copy-group="locked">Copy instructor links</button>
+    <button class="soft" data-copy-group="open">Copy unlisted links</button>
+  </div>
+
+  <h2>Instructor preview</h2>
+  <p class="hint">These ask for the instructor password. Whoever you share them with needs the password too: any username works.</p>
+  <ul id="locked"></ul>
+
+  <h2>Unlisted</h2>
+  <p class="hint">Anyone with the link can open these. Nothing on the site points to them.</p>
+  <ul id="open"></ul>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+// Keep this list up to date when a page is added, published or retired.
+// group: "locked" = behind the instructor password (middleware.js); "open" = public but unlinked.
+const PAGES = [
+  { group: "locked", title: "Session 2 · Chat vs agents and prompts to skills", path: "/course-2/",
+    note: "Right now this address sends visitors to the homepage (redirect in vercel.json). Share the slides below instead until it's ready." },
+  { group: "locked", title: "Session 2 slides", path: "/course-2/slides/" },
+  { group: "locked", title: "Session 2 slides · PDF (English)", path: "/course-2/slides/session-2-slides-en.pdf" },
+  { group: "locked", title: "Session 2 slides · PDF (French)", path: "/course-2/slides/session-2-slides-fr.pdf" },
+  { group: "open", title: "Africa country selection tool", path: "/country-selection/" },
+  { group: "open", title: "Programme Data Academy (ESPEN MCP)", path: "/shortcourses/choose-visual/full/espen-mcp-academy.html" },
+];
+
+const ORIGIN = "https://amplify-course.com";
+const url = p => ORIGIN + p.path;
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+for (const g of ["locked", "open"]) {
+  document.getElementById(g).innerHTML = PAGES.filter(p => p.group === g).map((p, i) => `
+    <li>
+      <span class="t">${esc(p.title)}</span>
+      <span class="acts">
+        <a class="btn soft" style="background:var(--ground)" href="${esc(p.path)}" target="_blank" rel="noopener">Open</a>
+        <button class="primary" data-copy="${esc(url(p))}">Copy link</button>
+      </span>
+      <span class="u">${esc(url(p))}</span>
+      ${p.note ? `<span class="note">${esc(p.note)}</span>` : ""}
+    </li>`).join("");
+}
+
+const toast = document.getElementById("toast");
+let timer;
+function say(msg) {
+  toast.textContent = msg; toast.classList.add("on");
+  clearTimeout(timer); timer = setTimeout(() => toast.classList.remove("on"), 1800);
+}
+async function copy(text, msg) {
+  try { await navigator.clipboard.writeText(text); say(msg); }
+  catch { prompt("Copy this:", text); }
+}
+
+document.addEventListener("click", e => {
+  const one = e.target.closest("[data-copy]");
+  if (one) return copy(one.dataset.copy, "Link copied");
+  const grp = e.target.closest("[data-copy-group]");
+  if (!grp) return;
+  const g = grp.dataset.copyGroup;
+  const list = PAGES.filter(p => g === "all" || p.group === g);
+  const text = list.map(p => `${p.title}${p.group === "locked" ? " (instructor password)" : ""}\n${url(p)}`).join("\n\n");
+  copy(text, `${list.length} links copied`);
+});
+</script>
+</body>
+</html>
