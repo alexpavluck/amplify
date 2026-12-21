@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>Session 2 slides · AMPLIFY</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --ground:#fff;--muted:#F4F4F6;--tile:#EBECF0;--ink:#0B0F1A;--ink-2:#4B5163;--line:#BFC3CD;--line-soft:#E2E5EC;
+  --night:#0B0F1A;--night-tile:#171C29;--night-line:#273046;--night-ink-2:#B4B9C6;
+  --gold:#EFBF29;--gold-soft:#FBF0C8;--gold-ink:#705100;--sky:#5EA4DA;--sky-soft:#EBF4FC;--sky-border:#B8D9F2;--sky-deep:#2568A0;
+  --red-bg:#FCEAEA;--red-border:#EDA8A8;--red-ink:#8B1A1A;--green-bg:#E7F5EE;--green-ink:#14633A;
+  --font:'Instrument Sans',ui-sans-serif,system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#E9EAEE;font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased;padding:32px 16px 80px}
+header.doc{max-width:1200px;margin:0 auto 24px}
+header.doc{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header.doc h1{font-size:22px;flex:1}
+header.doc .back{color:var(--ink-2);font-size:14px;text-decoration:none}
+.lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang-btn{font:600 13px var(--font);padding:6px 14px;border:0;background:#fff;color:var(--ink-2);cursor:pointer}
+.lang-btn[aria-pressed="true"]{background:var(--ink);color:#fff}
+.wrap{max-width:1200px;margin:0 auto 40px}
+.label{font:600 12px var(--mono);color:var(--ink-2);margin-bottom:6px;display:flex;justify-content:space-between}
+/* slide: fixed 16:9, everything sized in cqw so it scales */
+.slide{container-type:inline-size;aspect-ratio:16/9;background:var(--ground);border-radius:6px;box-shadow:0 8px 30px rgba(11,15,26,.12);overflow:hidden;position:relative}
+.in{position:absolute;inset:0;padding:5.5cqw 5cqw 5cqw;display:flex;flex-direction:column;gap:1.4cqw;font-size:1.25cqw;line-height:1.4}
+.slide.muted{background:var(--muted)}
+.slide.night{background:var(--night);color:#fff}
+.top{position:absolute;top:2.4cqw;left:5cqw;right:5cqw;display:flex;align-items:center;gap:1.2cqw;font:600 .95cqw var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--ink-2)}
+.top img{height:2cqw}
+.top .pill{margin-left:auto;background:var(--gold-soft);color:var(--gold-ink);padding:.3cqw .9cqw;border-radius:99px;text-transform:none}
+.night .top{color:var(--night-ink-2)}
+.foot{position:absolute;bottom:1.6cqw;left:5cqw;right:5cqw;border-top:1px solid var(--line-soft);padding-top:.6cqw;display:flex;justify-content:space-between;font:500 .85cqw var(--mono);color:var(--ink-2)}
+.night .foot{border-color:var(--night-line);color:var(--night-ink-2)}
+h2{font-size:2.6cqw;line-height:1.12;letter-spacing:-.02em;font-weight:700}
+.sub{font-size:1.35cqw;color:var(--ink-2);max-width:80%}
+.night .sub{color:var(--night-ink-2)}
+.grid{display:grid;gap:1.2cqw}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.card{background:var(--muted);border:1px solid var(--line-soft);border-radius:.9cqw;padding:1.2cqw 1.3cqw;display:flex;flex-direction:column;gap:.5cqw}
+.muted .card{background:#fff}
+.night .card{background:var(--night-tile);border-color:var(--night-line)}
+.k{font:600 .85cqw var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--sky-deep)}
+.night .k{color:var(--gold)}
+.card h3{font-size:1.45cqw;line-height:1.2}
+.card p,.card li{font-size:1.1cqw;color:var(--ink-2)}
+.card ul[style*="color:#fff"] li{color:#fff;font-size:inherit}
+.night .card p{color:var(--night-ink-2)}
+.card ul{padding-left:1.1cqw;display:flex;flex-direction:column;gap:.3cqw}
+.big{font-size:2cqw;font-weight:700}
+.quote{font-family:var(--mono);font-size:1cqw;background:#fff;border:1px solid var(--line-soft);border-radius:.6cqw;padding:.8cqw 1cqw;color:var(--ink)}
+.banner{border-radius:.9cqw;padding:1cqw 1.4cqw;font-size:1.2cqw;background:var(--gold-soft);color:var(--gold-ink);font-weight:600}
+.banner.red{background:var(--red-bg);color:var(--red-ink);border:1px solid var(--red-border)}
+.banner.sky{background:var(--sky-soft);color:var(--sky-deep);border:1px solid var(--sky-border)}
+.mt-auto{margin-top:auto}
+.dl dt{font-weight:700;font-size:1.05cqw;margin-top:.35cqw}
+.dl dd{font-size:.98cqw;color:var(--ink-2)}
+.shot{border-radius:.6cqw;border:1px solid var(--line-soft);max-width:100%;max-height:100%;object-fit:contain;object-position:top}
+.sched{width:100%;border-collapse:collapse;font-size:1.05cqw}
+.sched th{text-align:left;font:600 .85cqw var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);padding:.5cqw .9cqw;border-bottom:2px solid var(--ink)}
+.sched td{padding:.45cqw .9cqw;border-bottom:1px solid var(--line-soft);vertical-align:top}
+.sched td:nth-child(1){font-family:var(--mono);font-weight:600;width:9cqw;white-space:nowrap}
+.sched td:nth-child(2){font-family:var(--mono);width:10cqw;white-space:nowrap}
+.sched td:nth-child(4){width:22cqw}
+.sched td b{display:block;font-size:1.15cqw}
+.sched td span{color:var(--ink-2);font-size:.95cqw}
+.sched tr.today td{background:var(--gold-soft)}
+.sched.tech td{font-size:1cqw}.sched.tech td:nth-child(1){font-family:var(--font);width:auto;white-space:normal}.sched.tech td:nth-child(2){font-family:var(--mono);font-size:.92cqw;width:auto;white-space:normal}.sched.tech td:nth-child(4){width:auto}
+.sched .tbd{color:var(--ink-2)}
+.flow{display:flex;flex-direction:column;gap:.55cqw}
+.flow .st{display:grid;grid-template-columns:2.2cqw 1fr;gap:.8cqw;align-items:start;position:relative}
+.flow .st:not(:last-child)::after{content:"";position:absolute;left:calc(1.1cqw - 1px);top:2.2cqw;bottom:-.55cqw;width:2px;background:var(--sky-border)}
+.flow .dot{width:2.2cqw;height:2.2cqw;border-radius:50%;background:var(--sky-soft);border:2px solid var(--sky);color:var(--sky-deep);display:grid;place-items:center;font:600 .9cqw var(--mono)}
+.flow b{font-size:1.05cqw;display:block;line-height:1.25}
+.flow p{font-size:.92cqw!important}
+.flow .end .dot{background:var(--red-bg);border-color:var(--red-ink);color:var(--red-ink)}
+.flow .end b{color:var(--red-ink)}
+.quiz .card{cursor:pointer}
+.quiz .ans{display:none;margin-top:auto;border-radius:.6cqw;padding:.7cqw .9cqw;font-size:1.05cqw;font-weight:600}
+.quiz .card.shown .ans{display:block}
+.quiz .ans.no{background:var(--red-bg);color:var(--red-ink)}
+.quiz .ans.ok{background:var(--green-bg);color:var(--green-ink)}
+.quiz .ans span{display:block;font-weight:400;font-size:.95cqw;margin-top:.2cqw}
+.quiz .ex{font-size:1.5cqw;font-weight:700;line-height:1.25}
+.stack{display:flex;flex-direction:column;gap:.5cqw}
+.stack div{display:flex;justify-content:space-between;align-items:center;background:var(--muted);border:1px solid var(--line-soft);border-radius:.6cqw;padding:.9cqw 1.3cqw;font-size:1.3cqw}
+.stack span{font:500 .95cqw var(--mono);color:var(--ink-2)}
+.stack .base{background:var(--ink);color:#fff;border:none;padding:1.4cqw 1.3cqw;font-size:1.7cqw}
+.stack .base span{color:var(--gold)}
+.avatar{width:5cqw;height:5cqw;border-radius:50%;background:var(--tile);border:1px dashed var(--line);display:grid;place-items:center;font-size:2cqw;font-weight:700;color:var(--ink-2);margin-bottom:.4cqw}
+.lang{align-self:flex-start;margin-top:auto;font:600 .85cqw var(--mono);text-transform:uppercase;letter-spacing:.05em;background:var(--sky-soft);color:var(--sky-deep);border-radius:99px;padding:.25cqw .8cqw}
+.card a{color:var(--sky-deep)}
+.notes{background:#fff;border:1px dashed var(--line);border-radius:6px;margin-top:8px;padding:10px 14px;font-size:13px;color:var(--ink-2)}
+.notes b{color:var(--ink);font-family:var(--mono);font-size:11px;text-transform:uppercase;margin-right:6px}
+.letter{width:3cqw;height:3cqw;border-radius:.6cqw;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:1.7cqw;font-weight:700}
+.row{display:grid;grid-template-columns:13cqw 1fr;align-items:center;gap:1cqw;background:var(--muted);border-radius:.7cqw;padding:.6cqw 1cqw;border-left:.35cqw solid var(--sky)}
+.row .k{font-size:.95cqw}
+.row p{font-family:var(--mono);font-size:1cqw}
+.pdf-link{font:600 13px var(--font);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:#fff}
+.pdf-link:hover{border-color:var(--ink)}
+.present-btn{font:600 13px var(--font);color:#fff;background:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+/* Present mode: one slide at a time, scaled to fit the screen */
+body.presenting{background:#000;padding:0;overflow:hidden}
+body.presenting header.doc,body.presenting .label,body.presenting .notes{display:none}
+body.presenting .wrap{display:none}
+body.presenting .wrap.current{display:grid;place-items:center;position:fixed;inset:0;max-width:none;margin:0}
+body.presenting .wrap.current .slide{width:min(100vw,177.78vh);border-radius:0;box-shadow:none}
+.pbar{display:none}
+body.presenting .pbar{display:flex;position:fixed;right:16px;bottom:16px;z-index:10;gap:6px;align-items:center;background:rgba(11,15,26,.82);color:#fff;border-radius:999px;padding:4px 6px 4px 14px;font:500 13px var(--mono);opacity:0;transition:opacity .2s}
+body.presenting.show-bar .pbar{opacity:1}
+.pbar button{font:600 14px var(--font);background:transparent;color:#fff;border:0;border-radius:999px;width:30px;height:30px;cursor:pointer}
+.pbar button:hover{background:rgba(255,255,255,.15)}
+@media (prefers-reduced-motion:reduce){body.presenting .pbar{transition:none}}
+/* PDF export: one slide per 16:9 page, no page chrome or speaker notes, quiz answers revealed */
+@page{size:13.333in 7.5in;margin:0}
+@media print{
+  html,body{background:#fff;padding:0}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  header.doc,.label,.notes,.screen-only{display:none!important}
+  .wrap{max-width:none;margin:0;break-after:page;page-break-after:always}
+  .wrap:last-of-type{break-after:auto;page-break-after:auto}
+  .slide{width:13.333in;height:7.5in;aspect-ratio:auto;border-radius:0;box-shadow:none}
+  .quiz .ans{display:block}
+}
+/* Session 2 additions */
+#s4 .sched td{padding:.4cqw .9cqw;line-height:1.3}#s4 .sched td:nth-child(4){width:26cqw}
+.hint{font-size:1.05cqw!important;font-style:italic;color:var(--ink-2)}
+.pipe{display:flex;align-items:center;gap:.6cqw;flex-wrap:wrap;font:600 1.05cqw var(--font)}
+.pipe span{background:#fff;border:1px solid var(--line-soft);border-radius:99px;padding:.35cqw .9cqw}
+.pipe span.you{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pipe i{font-style:normal;color:var(--ink-2)}
+.sched.cmp{font-size:1.1cqw}.sched.cmp td{padding:.6cqw .9cqw}
+.sched.cmp td:nth-child(1){font-family:var(--font);font-weight:700;width:16cqw;white-space:normal}
+.sched.cmp td:nth-child(2){font-family:var(--font);width:auto;white-space:normal;color:var(--ink-2)}
+.sched.cmp td:nth-child(3){background:var(--sky-soft);width:auto}
+.menu{background:#fff;border:1px solid var(--line);border-radius:.9cqw;box-shadow:0 .6cqw 2cqw rgba(11,15,26,.1);padding:.5cqw;display:flex;flex-direction:column}
+.mi{display:flex;flex-direction:column;padding:.7cqw 1cqw;border-radius:.6cqw}
+.mi b{font:600 1.15cqw var(--mono)}.mi span{font-size:.95cqw;color:var(--ink-2)}
+.mi.on{background:var(--sky-soft)}.mi.on b{color:var(--sky-deep)}
+.msgbox{border:1.5px solid var(--ink);border-radius:1cqw;background:#fff;padding:1.1cqw 1.3cqw;display:flex;gap:.8cqw;font-size:1.2cqw}
+.msgbox .cur{font-family:var(--mono);font-weight:600}.msgbox .ph{color:var(--ink-2)}
+.code{background:var(--night);color:#E6E8EE;font:500 .98cqw/1.5 var(--mono);border-radius:.9cqw;padding:1.4cqw 1.8cqw;white-space:pre-wrap;overflow:hidden}
+.lg .k{font-size:1cqw}
+.lg .card h3{font-size:1.85cqw}
+.lg .card p,.lg .card li{font-size:1.4cqw;line-height:1.45}
+.lg .card ul{gap:.8cqw;padding-left:1.4cqw}
+.lg .card{gap:.8cqw}
+.lg .letter{width:3.4cqw;height:3.4cqw;font-size:1.9cqw}
+.lg .flow b{font-size:1.6cqw}.lg .flow p{font-size:1.3cqw!important;line-height:1.4}
+.lg .flow .st{grid-template-columns:2.8cqw 1fr;gap:1cqw}
+.lg .flow .dot{width:2.8cqw;height:2.8cqw;font-size:1.2cqw}
+.lg .flow .st:not(:last-child)::after{left:calc(1.4cqw - 1px);top:2.8cqw}
+.lg .pipe{font-size:1.15cqw}
+#s20 .card h3{font-size:1.6cqw}#s20 .card p{font-size:1.25cqw}#s20 .quote{font-size:1.1cqw}
+#s21 .row{grid-template-columns:8cqw 1fr}
+.lg .row{grid-template-columns:16cqw 1fr;padding:1cqw 1.2cqw}.lg .row .k{font-size:1.05cqw}.lg .row p{font-size:1.3cqw}
+.lg .sched.cmp{font-size:1.45cqw}.lg .sched.cmp th{font-size:1cqw}.lg .sched.cmp td{padding:.85cqw 1cqw}
+.lg .quote{font-size:1.25cqw}
+.lg .hint{font-size:1.3cqw!important}
+.lg .banner{font-size:1.35cqw}
+.lg .code{font-size:1.2cqw}
+.lg .mi b{font-size:1.4cqw}.lg .mi span{font-size:1.15cqw}.lg .msgbox{font-size:1.4cqw}
+.quiz .ex{color:var(--ink)}
+.quiz .ans.chat{background:var(--sky-soft);color:var(--sky-deep)}
+.code .c{color:var(--gold)}.code .d{display:inline-block;color:var(--night-ink-2);font-size:.85cqw;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.4cqw}
+</style>
+</head>
+<body>
+<header class="doc">
+<a class="back" data-i18n="k001" href="../../">← AMPLIFY</a>
+<h1 data-i18n="k002">Session 2 slides · Chat vs agents and prompts to skills</h1>
+<div aria-label="Language / Langue" class="lang-toggle" role="group">
+<button aria-pressed="true" class="lang-btn" data-lang="en" type="button">EN</button>
+<button aria-pressed="false" class="lang-btn" data-lang="fr" lang="fr" type="button">FR</button>
+</div>
+<button class="present-btn" type="button">Present</button>
+<a class="pdf-link" download="" href="session-2-slides-en.pdf">Download PDF</a>
+</header>
+<div aria-label="Slide controls" class="pbar" role="toolbar"><span class="pcount" aria-live="polite"></span><button aria-label="Previous slide" class="pprev" type="button">←</button><button aria-label="Next slide" class="pnext" type="button">→</button><button aria-label="Exit presentation" class="pexit" type="button">✕</button></div>
+
+<!-- title -->
+<div class="wrap" id="s1"><div class="label"><span>Slide 1 · Title</span></div>
+<div class="slide"><div class="top"><img alt="AMPLIFY" src="img/logo.png"/><span data-i18n="k003">Cohort 2 · 2027</span><span class="pill" data-i18n="k004">Session 2 of 8</span></div>
+<div class="in" style="flex-direction:row;gap:3cqw;padding-top:8cqw">
+<div style="flex:1.4;display:flex;flex-direction:column;gap:1.6cqw">
+<h2 data-i18n="k005" style="font-size:4.4cqw">Chat vs agents, and prompts to skills</h2>
+<p class="sub" data-i18n="k006" style="max-width:none">Most AI use so far has been chat: one question, one answer. Today you hand a whole task to an agent, then turn the prompts that already work into skills Claude follows without being re-taught.</p>
+<div class="grid g4 mt-auto" style="margin-bottom:2cqw">
+<div class="card"><span class="k" data-i18n="k007">Planned run</span><span class="big">80 min</span><p data-i18n="k008">+ 10 min slack buffer</p></div>
+<div class="card"><span class="k" data-i18n="k009">Part 1</span><span class="big" data-i18n="k010">Chat vs agents</span><p data-i18n="k011">in the Claude desktop app</p></div>
+<div class="card"><span class="k" data-i18n="k012">Part 2</span><span class="big">Skills</span><p data-i18n="k013">/ commands, borrowed, your own</p></div>
+<div class="card"><span class="k" data-i18n="k014">Companion</span><span class="big">course-2</span><p>amplify-course.com</p></div>
+</div>
+</div>
+<div class="card" style="flex:1;background:var(--night);color:#fff;border:none;padding:2cqw;justify-content:center;margin-bottom:2cqw">
+<p data-i18n="k015" style="color:var(--night-ink-2)">AMPLIFY 2027 · Making AI work for NTD professionals</p>
+<span class="k" data-i18n="k016" style="color:var(--gold);margin-top:1cqw">Before we dive in</span>
+<ul style="color:#fff;font-size:1.25cqw;gap:.8cqw">
+<li data-i18n="k017">Sign in to Google Meet so live EN &amp; FR interpretation works</li>
+<li data-i18n="k018">Open the Claude desktop app, not the browser: today’s agent work needs it</li>
+<li data-i18n="k019">Have your project statement from Slack to hand</li>
+</ul>
+</div>
+</div>
+<div class="foot"><span data-i18n="k020">amplify-course.com · Supported by the Gates Foundation &amp; Sightsavers · In collaboration with WHO ESPEN</span><span>01</span></div></div>
+<div class="notes" data-i18n="k021"><b>Notes</b>Welcome everyone back to Session 2. Remind participants to sign in to Google Meet for interpretation, and to open the Claude desktop app rather than claude.ai in a browser: the agent part of today runs in the desktop app. Open amplify-course.com/course-2 alongside these slides.</div></div>
+
+<!-- recap -->
+<div class="wrap" id="s2"><div class="label"><span>Slide 2 · Since Session 1</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k022">Part 1 · Welcome back</span></div>
+<div class="in lg">
+<h2 data-i18n="k023">Since Session 1: your projects are on Slack</h2>
+<p class="sub" data-i18n="k024">You posted a project statement and a prompt that worked. Today we build on both</p>
+<div class="grid g4" style="flex:1;align-items:start">
+<div class="card"><div class="letter">1</div><h3 data-i18n="k025">Introduced yourself</h3><p data-i18n="k026">Name, role, country and the output you are building.</p></div>
+<div class="card"><div class="letter">2</div><h3 data-i18n="k027">Posted your project statement</h3><p data-i18n="k028">Version 1. Today you use AI to question it until it is sharper.</p></div>
+<div class="card"><div class="letter">3</div><h3 data-i18n="k029">Replied to two classmates</h3><p data-i18n="k030">The questions they asked you are a good start for today’s breakout.</p></div>
+<div class="card"><div class="letter">4</div><h3 data-i18n="k031">Ran the prompt builder</h3><p data-i18n="k032">That prompt, refined, is the raw material for your first skill.</p></div>
+</div>
+<div class="banner sky" data-i18n="k033"><b>Show of hands in Meet:</b> who ran the prompt builder on a real task this fortnight? What changed in the answer?</div>
+</div>
+<div class="foot"><span></span><span>02</span></div></div>
+<div class="notes" data-i18n="k034"><b>Notes</b>Two minutes. Celebrate what was posted on Slack, and name one or two strong project statements if their authors agree. Ask who used the prompt builder on real work and take one quick example. Point out that the prompt they refined is what they will turn into a skill later today.</div></div>
+
+<!-- guest -->
+<div class="wrap" id="s3"><div class="label"><span>Slide 3 · Guest speaker</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k035">Part 1 · Guest Speaker</span></div>
+<div class="in">
+<h2 data-i18n="k036">Serme Mamadou (Cohort 1 participant)</h2>
+<p class="sub" data-i18n="k037">Built AI skills for a protocol review tool</p>
+</div>
+<div class="foot"><span></span><span>03</span></div></div>
+<div class="notes" data-i18n="k038"><b>Notes</b>Introduce Serme Mamadou, a Cohort 1 participant who built AI skills for a protocol review tool. It is a good bridge into Part 2: ask Serme which steps of the review repeat every time, and which they still do by hand. Afterwards, take one or two questions, in English or French.</div></div>
+
+<!-- roadmap -->
+<div class="wrap" id="s4"><div class="label"><span>Slide 4 · Course roadmap</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k039">Part 1 · Course Roadmap</span></div>
+<div class="in">
+<h2 data-i18n="k040">Session 2 of 8: from asking to handing over</h2>
+<table class="sched">
+<thead><tr><th data-i18n="k041">Session</th><th data-i18n="k042">Date</th><th data-i18n="k043">Topic</th><th data-i18n="k044">Guest speaker</th></tr></thead>
+<tbody>
+<tr><td>1</td><td data-i18n="k045">Thu 18 Feb</td><td data-i18n="k046"><b>Introduction &amp; prompting</b><span>Workspace setup, naming your project &amp; P-T-C-F-I prompting</span></td><td data-i18n="k047"><b>Dieu merci Dwe (Cohort 1 participant)</b><span>Advice to the new students</span></td></tr>
+<tr class="today"><td data-i18n="k048">2 · Today</td><td data-i18n="k049">Thu 4 Mar</td><td data-i18n="k050"><b>Chat vs agents &amp; prompts to skills</b><span>Handing a task to an agent, / commands, borrowed skills &amp; building your own</span></td><td data-i18n="k051"><b>Serme Mamadou (Cohort 1 participant)</b><span>Built AI skills for a protocol review tool</span></td></tr>
+<tr><td>3</td><td data-i18n="k052">Thu 18 Mar</td><td data-i18n="k053"><b>Knowledge management: notebooks &amp; RAG</b><span>Organization for code, Gemini Notebook &amp; retrieval-augmented generation</span></td><td data-i18n="k054"><b>ESPEN &amp; Sightsavers</b><span>Building chatbots</span></td></tr>
+<tr><td>4</td><td data-i18n="k055">Thu 1 Apr</td><td data-i18n="k056"><b>Connectors: built-in &amp; custom</b><span>Connecting Claude to Slack, Drive, email &amp; WHO ESPEN data, and posting updates to Slack from Claude</span></td><td data-i18n="k057"><b>Standard Co</b><span>An MCP that turns NTDeliver shipments into reports</span></td></tr>
+<tr><td>5</td><td data-i18n="k058">Thu 15 Apr</td><td data-i18n="k059"><b>AI for data analysis &amp; visualisations</b><span>Cleaning programme datasets, interactive dashboards &amp; NTD maps</span></td><td data-i18n="k060"><b>Manta Ray Media</b><span>Design principles for maps with your own look</span></td></tr>
+<tr><td>6</td><td data-i18n="k061">Thu 29 Apr</td><td data-i18n="k062"><b>AI for office documents &amp; presentations</b><span>Reports, Word/Excel workflows, slide design &amp; pitching your project</span></td><td data-i18n="k063"><b>Elia Muhima Adrien (Cohort 1 participant)</b><span>Using Asana and Claude to build reports</span></td></tr>
+<tr><td>7</td><td data-i18n="k064">Thu 13 May</td><td data-i18n="k065"><b>Group presentations &amp; AI for decision-making</b><span>Project presentations and data-to-action frameworks</span></td><td data-i18n="k066"><b>Task Force for Global Health</b><span>An AI tool for national coverage survey analysis</span></td></tr>
+<tr><td>8</td><td data-i18n="k067">Thu 27 May</td><td data-i18n="k068"><b>Group presentations &amp; taking your memory and chats with you</b><span>Project presentations and exporting your chats, projects and skills</span></td><td data-i18n="k069"><b>Dickson Kioko</b><span>Kenya’s NTD team: AI to monitor LMIS drug supply</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="foot" style="border-top:0"><span></span><span>04</span></div></div>
+<div class="notes" data-i18n="k070"><b>Notes</b>Thirty seconds. Session 1 was about asking well. Today is about handing over: first a whole task to an agent, then a whole prompt to a skill. Sessions 4 to 6 build on both.</div></div>
+
+<!-- outline -->
+<div class="wrap" id="s5"><div class="label"><span>Slide 5 · Today's outline</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k071">Today’s outline</span></div>
+<div class="in lg">
+<h2 data-i18n="k072">80 minutes of hands-on work, 10 minutes of breathing room</h2>
+<p class="sub" data-i18n="k073">Two parts, each with something you do in Claude, then a breakout on your own project</p>
+<div class="grid g5" style="flex:1">
+<div class="card"><span class="k">00–15 min</span><h3 data-i18n="k074">Welcome &amp; guest</h3><p data-i18n="k075">What you posted on Slack, and Serme Mamadou on building skills for protocol review.</p><span class="big mt-auto">15 min</span></div>
+<div class="card"><span class="k">15–40 min</span><h3 data-i18n="k076">1 · Chat vs agents</h3><p data-i18n="k077">How an agent works, the same task done both ways, and when a chat reply is enough.</p><span class="big mt-auto">25 min</span></div>
+<div class="card"><span class="k">40–65 min</span><h3 data-i18n="k078">2 · Prompts to skills</h3><p data-i18n="k079">/ commands, borrowing skills other people made, and turning your own prompt into a skill.</p><span class="big mt-auto">25 min</span></div>
+<div class="card"><span class="k">65–80 min</span><h3 data-i18n="k080">3 · Breakout</h3><p data-i18n="k081">Use AI to question your project statement, then split your task into what repeats and what you do once.</p><span class="big mt-auto">15 min</span></div>
+<div class="card" style="background:var(--gold-soft)"><span class="k" style="color:var(--gold-ink)">80–90 min</span><h3 data-i18n="k082">Slack Time &amp; Wrap</h3><p data-i18n="k083">Open Q&amp;A, help with the desktop app and skills, and the homework.</p><span class="big mt-auto">+10 min</span></div>
+</div>
+</div>
+<div class="foot"><span></span><span>05</span></div></div>
+<div class="notes" data-i18n="k084"><b>Notes</b>80 minutes of planned content and 10 minutes of slack. If the guest runs long, shorten the quiz in Part 1 rather than the hands-on.</div></div>
+
+<!-- divider 1 -->
+<div class="wrap" id="s6"><div class="label"><span>Slide 6 · Section divider</span></div>
+<div class="slide night"><div class="top" style="color:#fff"><b style="font-size:1.3cqw;letter-spacing:.08em">AMPLIFY</b><span data-i18n="k085">Part 1 · Chat vs agents</span></div>
+<div class="in" style="justify-content:center">
+<span class="k" data-i18n="k086">Part 01 · Interactive Session 2</span>
+<h2 data-i18n="k087" style="font-size:5cqw">Ask a question, or hand over a goal?</h2>
+<p class="sub" data-i18n="k088" style="font-size:1.6cqw;max-width:65%">Chat answers you. An agent works for you: it plans the steps, carries them out and checks its own work. Knowing which one a task needs is the skill.</p>
+</div>
+<div class="foot"><span data-i18n="k089">When a chat reply is enough, and when to hand the task over</span><span>06</span></div></div>
+<div class="notes" data-i18n="k090"><b>Notes</b>Transition to Part 1. Both use the same Claude models: the difference is not intelligence, it is who does the follow-through work.</div></div>
+
+<!-- chat vs agent -->
+<div class="wrap" id="s7"><div class="label"><span>Slide 7 · Chat vs agent</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k091">Part 1 · Two ways of working</span></div>
+<div class="in lg">
+<h2 data-i18n="k092">Same Claude, two ways of working</h2>
+<div class="grid g2" style="flex:1">
+<div class="card" style="padding:2cqw;gap:1cqw"><span class="k" data-i18n="k093">Chat</span><h3 data-i18n="k094" style="font-size:2cqw">One question, one answer</h3>
+<div class="pipe"><span data-i18n="k095">You ask</span><i>→</i><span data-i18n="k096">Claude answers</span><i>→</i><span class="you" data-i18n="k097">You do the next step</span></div>
+<ul><li data-i18n="k098">Each reply waits for you</li><li data-i18n="k099">You carry the result to where the work lives: Excel, Word, email</li><li data-i18n="k100">Best for thinking, drafting, explaining and deciding</li></ul>
+<p class="hint" data-i18n="k101">Like calling a consultant: great advice, but you do the work.</p></div>
+<div class="card" style="padding:2cqw;gap:1cqw;background:var(--sky-soft);border-color:var(--sky-border)"><span class="k" data-i18n="k102">Agent</span><h3 data-i18n="k103" style="font-size:2cqw">One goal, many steps</h3>
+<div class="pipe"><span data-i18n="k104">You set a goal</span><i>→</i><span data-i18n="k105">Claude plans, acts, checks</span><i>→</i><span class="you" data-i18n="k106">You review the result</span></div>
+<ul><li data-i18n="k107">Keeps going step after step without waiting for you</li><li data-i18n="k108">Opens your files, makes new ones, saves them in the folder</li><li data-i18n="k109">Best for multi-step work with files and a finished output</li></ul>
+<p class="hint" data-i18n="k110">Like briefing an assistant: you check the work when it is done.</p></div>
+</div>
+</div>
+<div class="foot"><span></span><span>07</span></div></div>
+<div class="notes" data-i18n="k111"><b>Notes</b>The key line: in chat, you are the courier between each step. With an agent, Claude carries the work from step to step and you review at the end. Ask the room: in your last real AI chat, how many times did you copy something out of Claude and paste it somewhere else?</div></div>
+
+<!-- agent loop -->
+<div class="wrap" id="s8"><div class="label"><span>Slide 8 · How an agent works</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k112">Part 1 · How an agent works</span></div>
+<div class="in lg" style="flex-direction:row;gap:4cqw;align-items:center">
+<div style="flex:1;display:flex;flex-direction:column;gap:1.6cqw">
+<h2 data-i18n="k113" style="font-size:3.2cqw">An agent takes a goal and works through it, checking as it goes</h2>
+<p class="sub" data-i18n="k114" style="max-width:none;font-size:1.5cqw">You still write the brief, and P–T–C–F–I still applies. The difference is what happens after you press Enter.</p>
+<div class="banner" data-i18n="k115" style="font-size:1.15cqw">A vague goal gives a vague result, just faster and with more files</div>
+</div>
+<div class="flow" style="flex:1;gap:1.1cqw">
+<div class="st"><span class="dot">1</span><div><b data-i18n="k116">Goal · you</b><p data-i18n="k117">“Combine the 12 district coverage reports in this folder into one summary table and a one-page brief.”</p></div></div>
+<div class="st"><span class="dot">2</span><div><b data-i18n="k118">Plan · Claude</b><p data-i18n="k119">Breaks the goal into steps, and asks you anything it needs to know first.</p></div></div>
+<div class="st"><span class="dot">3</span><div><b data-i18n="k120">Act · Claude</b><p data-i18n="k121">Opens each file, builds the table, writes the brief, saves them in the folder.</p></div></div>
+<div class="st"><span class="dot">4</span><div><b data-i18n="k122">Check · Claude</b><p data-i18n="k123">Compares totals with the source files, fixes what does not match, and goes back to step 3 if needed.</p></div></div>
+<div class="st end"><span class="dot">5</span><div><b data-i18n="k124">Report · then you review</b><p data-i18n="k125">Tells you what it did and what it could not verify. You check before anything is used.</p></div></div>
+</div>
+</div>
+<div class="foot"><span></span><span>08</span></div></div>
+<div class="notes" data-i18n="k126"><b>Notes</b>Walk down the five steps. Stress step 2: a good agent asks questions before it starts, so answer them properly. And stress step 5: the agent checking its own work is useful, but it does not replace your review. Agents can be confidently wrong across many files at once.</div></div>
+
+<!-- desktop app -->
+<div class="wrap" id="s9"><div class="label"><span>Slide 9 · In the Claude desktop app</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k127">Part 1 · The Claude desktop app</span></div>
+<div class="in lg">
+<h2 data-i18n="k128">In the Claude desktop app, chat and agent sit side by side</h2>
+<p class="sub" data-i18n="k129">Same account, same models, same AMPLIFY project. Switch at the top of the app</p>
+<div class="grid g3" style="flex:1">
+<div class="card" style="padding:1.8cqw"><span class="k">Chat</span><h3 data-i18n="k130">Talks it through with you</h3><p data-i18n="k131">Questions, drafts, explanations, analysis of files you upload. The answer stays in the conversation until you copy it out.</p><span class="lang mt-auto" data-i18n="k132">What you used in Session 1</span></div>
+<div class="card" style="padding:1.8cqw;background:var(--sky-soft);border-color:var(--sky-border)"><span class="k">Cowork</span><h3 data-i18n="k133">The agent: works in your files</h3><p data-i18n="k134">You choose a folder and describe the goal. Claude plans, reads and writes documents, spreadsheets and slides there, and checks its work while you do something else.</p><span class="lang mt-auto" style="background:#fff" data-i18n="k135">Today’s focus</span></div>
+<div class="card" style="padding:1.8cqw"><span class="k">Code</span><h3 data-i18n="k136">Builds things that run again</h3><p data-i18n="k137">Writes and runs scripts, web pages and automations. Also an agent, for building tools. Awareness only for this course: no coding needed.</p><span class="lang mt-auto" data-i18n="k138">Later in the course</span></div>
+</div>
+<div class="banner red" data-i18n="k139"><b>Agents change files.</b> Practise on copies in a new folder, never on your only copy of real programme data.</div>
+</div>
+<div class="foot"><span></span><span>09</span></div></div>
+<div class="notes" data-i18n="k140"><b>Notes</b>Share your screen and show the desktop app: switch between Chat and Cowork at the top, and show where you pick a folder in Cowork. Menus move between app versions, so check the layout on the morning of the session. Cowork needs the desktop app; it does not run in a browser tab.</div></div>
+
+<!-- same task -->
+<div class="wrap" id="s10"><div class="label"><span>Slide 10 · Same task, two ways</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k141">Part 1 · Same Task, Two Ways</span></div>
+<div class="in lg">
+<h2 data-i18n="k142">One NTD task, done in chat and by an agent</h2>
+<div class="quote" data-i18n="k143" style="font-size:1.2cqw">“Combine these 12 district MDA reports into one coverage table, flag districts under 65% or over 100%, and write a one-page brief for the national review.”</div>
+<table class="sched cmp">
+<thead><tr><th></th><th data-i18n="k144">In chat</th><th data-i18n="k145">With an agent (Cowork)</th></tr></thead>
+<tbody>
+<tr><td data-i18n="k146">Getting the files in</td><td data-i18n="k147">You upload them, a few at a time</td><td data-i18n="k148">You point it at a folder of copies</td></tr>
+<tr><td data-i18n="k149">The table</td><td data-i18n="k150">Appears in the chat; you paste it into Excel and fix the formatting</td><td data-i18n="k151">Saved as a spreadsheet in the folder</td></tr>
+<tr><td data-i18n="k152">The brief</td><td data-i18n="k153">Another prompt, then copy into Word</td><td data-i18n="k154">Written and saved as a document</td></tr>
+<tr><td data-i18n="k155">Checking</td><td data-i18n="k156">You compare the totals yourself</td><td data-i18n="k157">It rechecks against the source files and lists what it could not read; you spot-check</td></tr>
+<tr><td data-i18n="k158">Your time</td><td data-i18n="k159">At the keyboard for every step</td><td data-i18n="k160">Brief it, do something else, review</td></tr>
+</tbody>
+</table>
+</div>
+<div class="foot"><span></span><span>10</span></div></div>
+<div class="notes" data-i18n="k161"><b>Notes</b>This is the comparison participants will run themselves next. Neither column is wrong: chat gives you more control at each step, the agent saves you the courier work. Point out that the agent’s self-check is a list of what to look at, not a guarantee.</div></div>
+
+<!-- hands-on -->
+<div class="wrap" id="s11"><div class="label"><span>Slide 11 · Hands-on: both ways</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k162">Hands on · Chat, then agent</span></div>
+<div class="in lg">
+<h2 data-i18n="k163">Try it: run the same task in chat, then in Cowork</h2>
+<p class="sub" data-i18n="k164">Download the practice files from amplify-course.com/course-2. They are made-up district reports, safe to use</p>
+<div class="grid g3" style="flex:1;align-items:start">
+<div class="card"><div class="letter">1</div><h3 data-i18n="k165">Set up · 2 min</h3><p data-i18n="k166">Unzip the practice files into a new folder on your desktop, for example <b>AMPLIFY-practice</b>.</p></div>
+<div class="card"><div class="letter">2</div><h3 data-i18n="k167">Chat · 4 min</h3><p data-i18n="k168">In a new chat in your AMPLIFY project, upload the files and paste the task. Note every time you have to copy, fix or ask again.</p></div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border)"><div class="letter">3</div><h3 data-i18n="k169">Cowork · 6 min</h3><p data-i18n="k170">Switch to Cowork, choose the practice folder, paste the same task. Answer its questions, read each permission request, then open the files it made.</p></div>
+</div>
+<div class="banner" data-i18n="k171"><b>Compare:</b> which result would you send to your programme manager? Which one did you trust more, and why? One district has a deliberate data problem: did either catch it?</div>
+</div>
+<div class="foot"><span></span><span>11</span></div></div>
+<div class="notes" data-i18n="k172"><b>Notes</b>12 minutes. Paste the task into the Meet chat. While Cowork runs, walk round the room virtually: most questions will be about where the folder picker is and what the permission prompts mean. Anyone without the desktop app can watch your shared screen. The practice set includes one district reporting more people treated than targeted (over 100%); ask who caught it, and how.</div></div>
+
+<!-- when enough -->
+<div class="wrap" id="s12"><div class="label"><span>Slide 12 · When is chat enough?</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k173">Part 1 · Choosing</span></div>
+<div class="in lg">
+<h2 data-i18n="k174">When a chat reply is enough, and when a task is worth handing over</h2>
+<div class="grid g2" style="flex:1">
+<div class="card" style="padding:1.8cqw"><span class="k" data-i18n="k175">Stay in chat when</span>
+<ul style="gap:.7cqw"><li data-i18n="k176">You need <b>one answer</b> you will read and judge now</li><li data-i18n="k177">You are <b>thinking, drafting or deciding</b>, and want to steer each step</li><li data-i18n="k178">The inputs fit in a message or a couple of files</li><li data-i18n="k179">You are still working out what the question is</li></ul></div>
+<div class="card" style="padding:1.8cqw;background:var(--sky-soft);border-color:var(--sky-border)"><span class="k" data-i18n="k180">Hand it to an agent when</span>
+<ul style="gap:.7cqw"><li data-i18n="k181">There are <b>many steps</b> or <b>many files</b></li><li data-i18n="k182">The result is <b>a file</b>: a spreadsheet, document or deck</li><li data-i18n="k183">You would otherwise be the courier, copying between steps</li><li data-i18n="k184">The work needs checking against the sources</li></ul></div>
+</div>
+<div class="banner sky" data-i18n="k185"><b>The trade-off:</b> agents take longer, use more of your plan’s usage, and act on your files. Give them a clear goal, and keep quick questions in chat.</div>
+</div>
+<div class="foot"><span></span><span>12</span></div></div>
+<div class="notes" data-i18n="k186"><b>Notes</b>Read the two columns, then ask participants to place the task they just ran. Most people will say “agent”. Then ask: what if it were only two districts? Chat might be quicker. The point is judgement, not a rule.</div></div>
+
+<!-- quiz -->
+<div class="wrap" id="s13"><div class="label"><span>Slide 13 · Quiz: chat or agent?</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k187">Part 1 · Quick Quiz</span><span class="pill screen-only" data-i18n="k188">Click a card to reveal</span></div>
+<div class="in">
+<h2 data-i18n="k189">Chat or agent? Vote in the Meet chat</h2>
+<div class="grid g3 quiz" style="flex:1">
+<div class="card"><span class="k">A</span><p class="ex" data-i18n="k190">Explain the difference between TAS1 and TAS2 to a new district officer</p><div class="ans chat" data-i18n="k191">Chat<span>One answer you read and adapt.</span></div></div>
+<div class="card"><span class="k">B</span><p class="ex" data-i18n="k192">Rename and sort 40 district report files into folders by region and year</p><div class="ans ok" data-i18n="k193">Agent<span>Many files, a clear rule, a result on disk.</span></div></div>
+<div class="card"><span class="k">C</span><p class="ex" data-i18n="k194">Draft three versions of a WhatsApp reminder for drug distributors before MDA</p><div class="ans chat" data-i18n="k195">Chat<span>Drafting, where you steer the tone.</span></div></div>
+<div class="card"><span class="k">D</span><p class="ex" data-i18n="k196">Read 15 supervision reports and list every stock-out, with the source file for each</p><div class="ans ok" data-i18n="k197">Agent<span>Many files, checked against sources.</span></div></div>
+<div class="card"><span class="k">E</span><p class="ex" data-i18n="k198">“Is my project statement clear? Ask me questions about it.”</p><div class="ans chat" data-i18n="k199">Chat<span>A conversation you need to be part of.</span></div></div>
+<div class="card"><span class="k">F</span><p class="ex" data-i18n="k200">Every month: merge the new district files and update the coverage table and brief</p><div class="ans ok" data-i18n="k201">Agent, and a skill<span>It repeats, so save the instructions. That is Part 2.</span></div></div>
+</div>
+</div>
+<div class="foot"><span></span><span>13</span></div></div>
+<div class="notes" data-i18n="k202"><b>Notes</b>Read each card and ask people to type “chat” or “agent” in the Meet chat before you click to reveal. Some are debatable, which is the point: B could be done in chat with a list of new names, but you would rename 40 files by hand. Use card F to bridge to Part 2.</div></div>
+
+<!-- safety -->
+<div class="wrap" id="s14"><div class="label"><span>Slide 14 · Working safely with agents</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k203">Part 1 · Working Safely</span></div>
+<div class="in lg">
+<h2 data-i18n="k204">An agent acts on your behalf, so set the boundaries</h2>
+<div class="grid g3" style="flex:1">
+<div class="card"><span class="k">01</span><h3 data-i18n="k205">Give it one folder</h3><p data-i18n="k206">A folder made for the task, holding copies. Not your Documents folder, not your whole drive.</p></div>
+<div class="card"><span class="k">02</span><h3 data-i18n="k207">Read every permission request</h3><p data-i18n="k208">Before you allow it, read the whole message: which file, which action. If you do not understand it, stop and ask.</p></div>
+<div class="card"><span class="k">03</span><h3 data-i18n="k209">The red lines still apply</h3><p data-i18n="k210">No patient-identifiable or personal data, and nothing your ministry has not cleared. An agent reads everything in the folder.</p></div>
+<div class="card"><span class="k">04</span><h3 data-i18n="k211">Watch, and stop it if needed</h3><p data-i18n="k212">You can follow each step as it works. If it heads the wrong way, stop it and correct the brief.</p></div>
+<div class="card"><span class="k">05</span><h3 data-i18n="k213">Its check is not your check</h3><p data-i18n="k214">Spot-check numbers against the source before anything leaves your desk.</p></div>
+<div class="card"><span class="k">06</span><h3 data-i18n="k215">Keep, retry or discard</h3><p data-i18n="k216">The habit from Session 1 holds: judge the result, then keep it, try a new idea or discard it.</p></div>
+</div>
+</div>
+<div class="foot"><span></span><span>14</span></div></div>
+<div class="notes" data-i18n="k217"><b>Notes</b>Two minutes. Agents raise the stakes because they change files rather than just showing you text. Point 03 matters most: anything in the folder may be read, so the folder is your data boundary.</div></div>
+
+<!-- divider 2 -->
+<div class="wrap" id="s15"><div class="label"><span>Slide 15 · Section divider</span></div>
+<div class="slide night"><div class="top" style="color:#fff"><b style="font-size:1.3cqw;letter-spacing:.08em">AMPLIFY</b><span data-i18n="k218">Part 2 · Prompts to Skills</span></div>
+<div class="in" style="justify-content:center">
+<span class="k" data-i18n="k219">Part 02 · Interactive Session 2</span>
+<h2 data-i18n="k220" style="font-size:5cqw">Stop retyping your best prompts</h2>
+<p class="sub" data-i18n="k221" style="font-size:1.6cqw;max-width:65%">A prompt you have refined until it reliably gives a good answer can become a skill that Claude follows without being re-taught. You can build one yourself, or borrow one from someone else.</p>
+</div>
+<div class="foot"><span data-i18n="k222">/ commands, borrowed skills, and your own</span><span>15</span></div></div>
+<div class="notes" data-i18n="k223"><b>Notes</b>Transition to Part 2. Link back to card F of the quiz: work that repeats deserves saved instructions.</div></div>
+
+<!-- what is a skill -->
+<div class="wrap" id="s16"><div class="label"><span>Slide 16 · What a skill is</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k224">Part 2 · What a Skill Is</span></div>
+<div class="in lg" style="flex-direction:row;gap:4cqw;align-items:center">
+<div style="flex:1;display:flex;flex-direction:column;gap:1.6cqw">
+<h2 data-i18n="k225" style="font-size:3.2cqw">A skill is your best prompt, saved so Claude never needs re-teaching</h2>
+<p class="sub" data-i18n="k226" style="max-width:none;font-size:1.5cqw">It is a small folder of instructions, with examples and templates if you want them. Claude reads its description and uses it whenever a task matches, in chat or in Cowork.</p>
+<div class="banner" data-i18n="k227" style="font-size:1.15cqw">In Session 1 you learned: a skill is a saved prompt. Today you save one</div>
+</div>
+<div class="stack" style="flex:1">
+<div data-i18n="k228"><b>Name</b><span>mda-coverage-summary</span></div>
+<div data-i18n="k229"><b>Description: when to use it</b><span>Claude reads this</span></div>
+<div data-i18n="k230"><b>Instructions</b><span>your P–T–C–F–I</span></div>
+<div data-i18n="k231"><b>Examples &amp; templates</b><span>optional</span></div>
+<div class="base" data-i18n="k232"><b>A prompt that already works</b><span>where it starts</span></div>
+</div>
+</div>
+<div class="foot"><span></span><span>16</span></div></div>
+<div class="notes" data-i18n="k233"><b>Notes</b>Build the stack from the bottom: it always starts with a prompt that already works. The description matters more than people expect, because it is how Claude decides when to use the skill. Skills work in Chat and in Cowork, so the same skill helps whichever way you work.</div></div>
+
+<!-- three ways -->
+<div class="wrap" id="s17"><div class="label"><span>Slide 17 · Three ways to use skills</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k234">Part 2 · Three Ways In</span></div>
+<div class="in lg">
+<h2 data-i18n="k235">Three ways to put skills to work</h2>
+<p class="sub" data-i18n="k236">Start by running one, then borrow, then build your own</p>
+<div class="grid g3" style="flex:1">
+<div class="card" style="padding:1.8cqw"><div class="letter">/</div><h3 data-i18n="k237">Run one with a / command</h3><p data-i18n="k238">Type / in the message box to see the skills and commands you have, and pick one. Claude also uses skills on its own when your request matches.</p></div>
+<div class="card" style="padding:1.8cqw"><div class="letter">↓</div><h3 data-i18n="k239">Borrow one someone else made</h3><p data-i18n="k240">Built-in skills for Word, Excel, PowerPoint and PDF; skills shared in the AMPLIFY workspace; public skill libraries. Read before you install.</p></div>
+<div class="card" style="padding:1.8cqw;background:var(--sky-soft);border-color:var(--sky-border)"><div class="letter">+</div><h3 data-i18n="k241">Build your own</h3><p data-i18n="k242">Take the prompt you refined since Session 1 and ask Claude to turn it into a skill. It interviews you, writes it, and you test it.</p></div>
+</div>
+</div>
+<div class="foot"><span></span><span>17</span></div></div>
+<div class="notes" data-i18n="k243"><b>Notes</b>Overview slide: the next three slides take each way in turn. Most participants will use all three before Session 3.</div></div>
+
+<!-- slash -->
+<div class="wrap" id="s18"><div class="label"><span>Slide 18 · / commands</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k244">Part 2 · / Commands</span></div>
+<div class="in lg" style="flex-direction:row;gap:4cqw;align-items:center">
+<div style="flex:1;display:flex;flex-direction:column;gap:1.6cqw">
+<h2 data-i18n="k245" style="font-size:3.2cqw">Type / to see what Claude already knows how to do</h2>
+<div class="flow" style="gap:1.2cqw">
+<div class="st"><span class="dot">1</span><div><b data-i18n="k246">Type / at the start of the message box</b><p data-i18n="k247">A menu lists your skills and commands. Keep typing to filter it.</p></div></div>
+<div class="st"><span class="dot">2</span><div><b data-i18n="k248">Pick one, then add your input</b><p data-i18n="k249">Attach the files or say what to work on, as you would in any prompt.</p></div></div>
+<div class="st"><span class="dot">3</span><div><b data-i18n="k250">Send, and check which skill it used</b><p data-i18n="k251">Claude shows when it is using a skill. If it picked the wrong one, say so.</p></div></div>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:.8cqw">
+<div class="menu"><div class="mi on"><b>/mda-coverage-summary</b><span data-i18n="k252">Coverage table and brief from district reports</span></div><div class="mi"><b>/xlsx</b><span data-i18n="k253">Create and edit spreadsheets</span></div><div class="mi"><b>/pptx</b><span data-i18n="k254">Create and edit slide decks</span></div></div>
+<div class="msgbox"><span class="cur">/mda</span><span class="ph" data-i18n="k255">Attach the reports in the practice folder…</span></div>
+<p class="hint" data-i18n="k256" style="font-size:1cqw">Illustration: the names you see depend on the skills you have turned on.</p>
+</div>
+</div>
+<div class="foot"><span></span><span>18</span></div></div>
+<div class="notes" data-i18n="k257"><b>Notes</b>Demonstrate live: type / in the Chat message box and then in Cowork, and show the list. The exact menu differs by app version and plan, so try it on the morning of the session. Stress that / is the explicit way in; Claude will also pick up a skill by itself when the request matches its description.</div></div>
+
+<!-- borrow -->
+<div class="wrap" id="s19"><div class="label"><span>Slide 19 · Borrowing skills</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k258">Part 2 · Borrowing Skills</span></div>
+<div class="in lg">
+<h2 data-i18n="k259">Borrow skills other people made, but read them first</h2>
+<div class="grid" style="grid-template-columns:1.2fr 1fr;flex:1">
+<div style="display:flex;flex-direction:column;gap:.8cqw">
+<div class="row"><span class="k" data-i18n="k260">Built in</span><p data-i18n="k261">Anthropic’s Word, Excel, PowerPoint and PDF skills. Already there: just ask for the file.</p></div>
+<div class="row"><span class="k" data-i18n="k262">AMPLIFY workspace</span><p data-i18n="k263">Skills your instructors and classmates share with the cohort. We will share some on Slack.</p></div>
+<div class="row"><span class="k" data-i18n="k264">Public libraries</span><p data-i18n="k265">Skills published online, for example github.com/anthropics/skills. Download the folder as a ZIP.</p></div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border)"><span class="k" data-i18n="k266">To add one</span><p data-i18n="k267" style="color:var(--ink)">In the desktop app, open <b>Customize → Skills</b>, then <b>+</b> and upload the ZIP. Turn it on. Skills you upload stay private to you until you share them.</p></div>
+</div>
+<div class="card" style="background:var(--red-bg);border-color:var(--red-border);padding:1.6cqw"><span class="k" data-i18n="k268" style="color:var(--red-ink)">Before you install a skill</span>
+<ul style="gap:.7cqw"><li data-i18n="k269"><b>Who made it?</b> Prefer sources you trust.</li><li data-i18n="k270"><b>Read the SKILL.md.</b> It is plain text: you can see every instruction Claude will follow.</li><li data-i18n="k271"><b>Does it run scripts or reach the internet?</b> Ask Claude to explain what they do.</li><li data-i18n="k272"><b>Test it on copies</b> before using it on real work.</li></ul></div>
+</div>
+</div>
+<div class="foot"><span></span><span>19</span></div></div>
+<div class="notes" data-i18n="k273"><b>Notes</b>Show the Skills settings in the desktop app and the built-in skills already switched on. The menu path can change between versions; if it has moved, search the app’s settings for “Skills”. A skill is instructions Claude will follow, so a borrowed skill deserves the same care as any software you install.</div></div>
+
+<!-- build -->
+<div class="wrap" id="s20"><div class="label"><span>Slide 20 · Build your own</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k274">Part 2 · Build Your Own</span></div>
+<div class="in lg">
+<h2 data-i18n="k275">Turn a prompt that works into a skill in five steps</h2>
+<div class="grid g5" style="flex:1">
+<div class="card"><div class="letter">1</div><h3 data-i18n="k276">Pick a prompt that works</h3><p data-i18n="k277">One you have refined until it reliably gives a good answer, on a task you do again and again.</p></div>
+<div class="card"><div class="letter">2</div><h3 data-i18n="k278">Ask Claude to make it a skill</h3><p data-i18n="k279">In the chat where it worked, ask it to turn the prompt into a skill and to ask you what it needs.</p><div class="quote mt-auto" data-i18n="k280">“Turn what we just did into a skill. Ask me what you need.”</div></div>
+<div class="card"><div class="letter">3</div><h3 data-i18n="k281">Sharpen the description</h3><p data-i18n="k282">Say when it should be used, in the words you would use to ask.</p></div>
+<div class="card"><div class="letter">4</div><h3 data-i18n="k283">Add an example</h3><p data-i18n="k284">An example of good output or a template is the fastest way to fix format and tone.</p></div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border)"><div class="letter">5</div><h3 data-i18n="k285">Test on a new case</h3><p data-i18n="k286">New chat, new data. Fix what it gets wrong, then save it and share it with your team.</p></div>
+</div>
+<div class="banner sky" data-i18n="k287"><b>Try the skill builder</b> at amplify-course.com/course-2: paste your prompt and it drafts the SKILL.md for you to check and upload.</div>
+</div>
+<div class="foot"><span></span><span>20</span></div></div>
+<div class="notes" data-i18n="k288"><b>Notes</b>Demonstrate steps 2 to 5 live with the coverage prompt from Session 1. Claude has a built-in skill for creating skills, so it will interview you and produce the file; in Chat it can save the skill straight to your account. Step 5 is the one people skip: a skill that has only seen one example has not been tested.</div></div>
+
+<!-- worked skill -->
+<div class="wrap" id="s21"><div class="label"><span>Slide 21 · A worked skill</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k289">Part 2 · Worked NTD Skill</span></div>
+<div class="in lg" style="flex-direction:row;gap:3cqw">
+<div style="flex:1;display:flex;flex-direction:column;gap:1.4cqw">
+<h2 data-i18n="k290" style="font-size:3cqw">The Session 1 coverage prompt, saved as a skill</h2>
+<p class="sub" data-i18n="k291" style="max-width:none">Every part of P–T–C–F–I has a home in the file</p>
+<div style="display:flex;flex-direction:column;gap:.6cqw">
+<div class="row"><span class="k" data-i18n="k292">Description</span><p data-i18n="k293">When to use it: the trigger</p></div>
+<div class="row"><span class="k" data-i18n="k294">P · C</span><p data-i18n="k295">Who Claude is, and for whom</p></div>
+<div class="row"><span class="k" data-i18n="k296">T · F</span><p data-i18n="k297">The numbered steps and the output</p></div>
+<div class="row"><span class="k" data-i18n="k298">I</span><p data-i18n="k299">The checks it must always run</p></div>
+</div>
+</div>
+<div class="code" style="flex:1.35" data-i18n="k300"><span class="d">SKILL.md</span>
+<span class="c">---
+name: mda-coverage-summary
+description: Use when the user shares district MDA
+  treatment reports and wants a coverage summary
+  for a programme review.
+---</span>
+# MDA coverage summary
+You are an NTD M&amp;E officer preparing figures for a
+national review committee.
+
+1. Read every district report. List any you cannot read.
+2. Build one table: district, IU, people targeted,
+   people treated, coverage %.
+3. Flag coverage under 65% and over 100%.
+4. Write three bullet points summarising the results,
+   in the language of the request.
+5. Before finishing, recheck the totals against the
+   source files and say what you could not verify.</div>
+</div>
+<div class="foot"><span></span><span>21</span></div></div>
+<div class="notes" data-i18n="k301"><b>Notes</b>This is the prompt from Session 1, slide 19, reorganised as a file. Point out that nothing here is new: it is P–T–C–F–I with a description on top. The description is written in the words a colleague would use to ask for the task, so Claude can recognise the request. Run it live on the practice files with /mda-coverage-summary if you have set it up.</div></div>
+
+<!-- repeat vs once -->
+<div class="wrap" id="s22"><div class="label"><span>Slide 22 · Repeat or once?</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k302">Part 2 · What Repeats?</span></div>
+<div class="in lg">
+<h2 data-i18n="k303">Separate the steps that repeat from the ones you do once</h2>
+<p class="sub" data-i18n="k304">Example: an annual LF coverage report for the national committee</p>
+<div class="grid g2" style="flex:1">
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border);padding:1.8cqw"><span class="k" data-i18n="k305">Repeats · a skill can take it on</span>
+<ul style="gap:.7cqw"><li data-i18n="k306">Cleaning each district file the same way</li><li data-i18n="k307">Building the coverage table and the 65% / 100% flags</li><li data-i18n="k308">Writing the summary in your programme’s house style</li><li data-i18n="k309">Producing the French and English versions</li></ul></div>
+<div class="card" style="padding:1.8cqw"><span class="k" data-i18n="k310">Done once · you, with chat or an agent</span>
+<ul style="gap:.7cqw"><li data-i18n="k311">Deciding what the report must help the committee decide</li><li data-i18n="k312">Agreeing thresholds and definitions with colleagues</li><li data-i18n="k313">Choosing the structure and the audience</li><li data-i18n="k314">Final judgement and sign-off</li></ul></div>
+</div>
+<div class="banner" data-i18n="k315"><b>Rule of thumb:</b> if you have given Claude the same instructions twice, the third time should be a skill.</div>
+</div>
+<div class="foot"><span></span><span>22</span></div></div>
+<div class="notes" data-i18n="k316"><b>Notes</b>This is the bridge to the breakout. The right-hand column is where your expertise lives and stays with you. The left-hand column is where a skill saves time every month. Ask one participant to name a step from their own project and place it.</div></div>
+
+<!-- breakout -->
+<div class="wrap" id="s23"><div class="label"><span>Slide 23 · Breakout</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k317">Part 3 · Breakout Activity</span></div>
+<div class="in lg">
+<h2 data-i18n="k318">Breakout: sharpen your project, then find what repeats</h2>
+<div class="grid g3" style="flex:1;align-items:start">
+<div class="card"><div class="letter">1</div><h3 data-i18n="k319">Let AI question it · 7 min</h3><p data-i18n="k320">In your AMPLIFY project, paste your project statement with this prompt and answer honestly.</p><div class="quote" data-i18n="k321">“Here is my project statement. Ask me hard questions about it, one at a time, until the output, audience, decision and measure of success are specific. Then rewrite it.”</div></div>
+<div class="card"><div class="letter">2</div><h3 data-i18n="k322">Split the task · 5 min</h3><p data-i18n="k323">List the steps it takes to produce your output. Mark each one <b>R</b> if it repeats, or <b>O</b> if you do it once.</p></div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border)"><div class="letter">3</div><h3 data-i18n="k324">Choose one · 3 min</h3><p data-i18n="k325">Circle one R step. That is your first skill, and your homework. Share it with your group.</p></div>
+</div>
+<div class="banner sky" data-i18n="k326">The course-2 page has this prompt ready to copy, and a sorter for your steps that saves the result for Slack.</div>
+</div>
+<div class="foot"><span></span><span>23</span></div></div>
+<div class="notes" data-i18n="k327"><b>Notes</b>15 minutes in breakout rooms, one instructor per room where possible. In step 1, encourage people to push back on the AI’s questions rather than accept its rewrite: the aim is a statement sharper than the one on Slack, in their own words. In step 3, steer people towards a step that is small and repeats often; that makes a good first skill.</div></div>
+
+<!-- homework -->
+<div class="wrap" id="s24"><div class="label"><span>Slide 24 · Homework</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k328">Before Session 3 · Homework</span><span class="pill" data-i18n="k329">Due Before Session 3 · All on Slack</span></div>
+<div class="in lg">
+<h2 data-i18n="k330">Four steps before Session 3</h2>
+<p class="sub" data-i18n="k331">Do the activity on amplify-course.com/course-2, submit it on Slack, and your instructor replies with feedback</p>
+<div class="grid g4" style="flex:1;align-items:start">
+<div class="card"><div class="letter">1</div><h3 data-i18n="k332">Post version 2 of your statement</h3><p data-i18n="k333">The sharpened statement from today’s breakout, and one line on what changed from version 1.</p></div>
+<div class="card"><div class="letter">2</div><h3 data-i18n="k334">Build your first skill</h3><p data-i18n="k335">From the R step you chose. Test it on a new case and note what you had to fix.</p></div>
+<div class="card"><div class="letter">3</div><h3 data-i18n="k336">Hand one task to an agent</h3><p data-i18n="k337">A real multi-step task in Cowork, on copies. Note how long it took and what you checked.</p></div>
+<div class="card"><div class="letter">4</div><h3 data-i18n="k338">Try a borrowed skill</h3><p data-i18n="k339">A built-in one, such as Excel or PowerPoint, or one shared on Slack, on something you need this fortnight.</p></div>
+</div>
+<div class="banner sky" data-i18n="k340">Submit in your private channel as <b>FirstNameLastName_Assignment2</b>, with the file from the course-2 page and your SKILL.md.</div>
+</div>
+<div class="foot"><span data-i18n="k341">amplify-course.com · Next live class: Session 3 — Knowledge management: notebooks &amp; RAG</span><span>24</span></div></div>
+<div class="notes" data-i18n="k342"><b>Notes</b>Four homework steps before Session 3, all on Slack, matching the Homework section of the course-2 page. Point out the file name, FirstNameLastName_Assignment2, and ask people to attach their SKILL.md so instructors can give feedback on it. Then use the remaining 10 minutes as slack time: help with the desktop app, Cowork permissions and uploading skills.</div></div>
+
+<!-- thanks -->
+<div class="wrap" id="s25"><div class="label"><span>Slide 25 · Thank you</span></div>
+<div class="slide night"><div class="top" style="color:#fff"><img alt="" src="img/logo.png" style="filter:brightness(0) invert(1)"/><span data-i18n="k343">Cohort 2 · 2027</span><span class="pill" data-i18n="k344">Session 2 of 8</span></div>
+<div class="in" style="justify-content:center;gap:2cqw">
+<h2 data-i18n="k345" style="font-size:6cqw">Thank you</h2>
+<p class="sub" data-i18n="k346" style="font-size:1.8cqw;max-width:60%">Bring your first skill to Slack. Next time, you give Claude your programme’s knowledge to work from</p>
+<div class="grid g3" style="max-width:92%;margin-top:1cqw">
+<div class="card"><span class="k" data-i18n="k347">Next session</span><h3 data-i18n="k348">Thursday 18 March</h3><p data-i18n="k349">Session 3 · Knowledge management: notebooks &amp; RAG</p></div>
+<div class="card"><span class="k" data-i18n="k350">Questions</span><h3>#all-amplify</h3><p data-i18n="k351">Instructors and mentors read EN &amp; FR</p></div>
+<div class="card"><span class="k" data-i18n="k352">Course companion</span><h3>amplify-course.com/course-2</h3><p data-i18n="k353">Today’s practice files, skill builder and homework</p></div>
+</div>
+</div>
+<div class="foot"><span data-i18n="k354">amplify-course.com · Supported by the Gates Foundation &amp; Sightsavers · In collaboration with WHO ESPEN</span><span>25</span></div></div>
+<div class="notes" data-i18n="k355"><b>Notes</b>Thank everyone. Homework is due before Session 3 on Thursday 18 March. Questions go to Slack, not email or WhatsApp.</div></div>
+<script src="slides-fr.js"></script>
+<script>
+/* EN/FR switch, same behaviour as the homepage: ?lang= in the URL, then the saved choice, then the browser language. */
+(function(){
+  var FR = window.SLIDES_FR || {}, KEY = 'amplify-lang', EN = {};
+  var els = [].slice.call(document.querySelectorAll('[data-i18n]'));
+  els.forEach(function(el){ EN[el.getAttribute('data-i18n')] = el.innerHTML; });
+  var btns = [].slice.call(document.querySelectorAll('.lang-btn'));
+  var titles = {en: document.title, fr: 'Diapositives de la session 2 · AMPLIFY'};
+  function apply(lang){
+    var fr = lang === 'fr';
+    els.forEach(function(el){ var k = el.getAttribute('data-i18n'), v = fr ? FR[k] : EN[k]; if (v != null) el.innerHTML = v; });
+    document.documentElement.lang = lang;
+    document.title = titles[lang];
+    var pdf = document.querySelector('.pdf-link');
+    if (pdf) { pdf.href = 'session-2-slides-' + lang + '.pdf'; pdf.textContent = fr ? 'Télécharger le PDF' : 'Download PDF'; pdf.lang = lang; }
+    var pb = document.querySelector('.present-btn');
+    if (pb) { pb.textContent = fr ? 'Présenter' : 'Present'; pb.lang = lang; }
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
+  }
+  var start = 'en';
+  try {
+    var q = new URLSearchParams(location.search).get('lang'), saved = localStorage.getItem(KEY);
+    if (q === 'fr' || q === 'en') start = q;
+    else if (saved === 'fr' || saved === 'en') start = saved;
+    else if (/^fr\b/i.test(navigator.language || '')) start = 'fr';
+  } catch (e) {}
+  apply(start);
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var lang = b.getAttribute('data-lang'); apply(lang);
+      try { localStorage.setItem(KEY, lang); } catch (e) {}
+      try { var u = new URL(location.href); if (lang === 'fr') u.searchParams.set('lang', 'fr'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); } catch (e) {}
+    });
+  });
+})();
+</script>
+<script>document.querySelectorAll(".quiz .card").forEach(c=>c.addEventListener("click",()=>c.classList.toggle("shown")));</script>
+<script>
+/* Present mode: one slide at a time. Arrows / Space / PageUp-PageDown (clickers) move, Home/End jump,
+   L switches EN/FR, Esc exits. Starts from the slide in view; #present in the URL opens straight into it. */
+(function(){
+  var body = document.body, slides = [].slice.call(document.querySelectorAll('.wrap'));
+  var count = document.querySelector('.pcount'), i = 0, hideTimer;
+  function show(n){
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach(function(s, k){ s.classList.toggle('current', k === i); });
+    count.textContent = (i + 1) + ' / ' + slides.length;
+    try { history.replaceState(null, '', location.pathname + location.search + '#' + slides[i].id); } catch (e) {}
+  }
+  function inView(){
+    var best = 0;
+    slides.forEach(function(s, k){ if (s.getBoundingClientRect().top < innerHeight / 2) best = k; });
+    return best;
+  }
+  function start(n){
+    body.classList.add('presenting'); show(n);
+    var el = document.documentElement;
+    if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen().catch(function(){});
+  }
+  function stop(){
+    if (!body.classList.contains('presenting')) return;
+    body.classList.remove('presenting', 'show-bar');
+    slides.forEach(function(s){ s.classList.remove('current'); });
+    if (document.fullscreenElement) document.exitFullscreen().catch(function(){});
+    slides[i].scrollIntoView();
+  }
+  document.querySelector('.present-btn').addEventListener('click', function(){ start(inView()); });
+  document.querySelector('.pprev').addEventListener('click', function(){ show(i - 1); });
+  document.querySelector('.pnext').addEventListener('click', function(){ show(i + 1); });
+  document.querySelector('.pexit').addEventListener('click', stop);
+  document.addEventListener('fullscreenchange', function(){ if (!document.fullscreenElement) stop(); });
+  document.addEventListener('keydown', function(e){
+    if (!body.classList.contains('presenting') || e.metaKey || e.ctrlKey || e.altKey) return;
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || k === ' ') { show(i + 1); }
+    else if (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp') { show(i - 1); }
+    else if (k === 'Home') { show(0); }
+    else if (k === 'End') { show(slides.length - 1); }
+    else if (k === 'Escape') { stop(); }
+    else if (k === 'l' || k === 'L') {
+      var other = document.documentElement.lang === 'fr' ? 'en' : 'fr';
+      var b = document.querySelector('.lang-btn[data-lang="' + other + '"]'); if (b) b.click();
+    } else return;
+    e.preventDefault();
+  });
+  document.addEventListener('mousemove', function(){
+    if (!body.classList.contains('presenting')) return;
+    body.classList.add('show-bar'); clearTimeout(hideTimer);
+    hideTimer = setTimeout(function(){ body.classList.remove('show-bar'); }, 2000);
+  });
+  if (location.hash === '#present') start(0);
+})();
+</script>
+</body>
+</html>
