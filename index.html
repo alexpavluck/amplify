@@ -110,6 +110,8 @@ button{font:inherit;color:inherit}
 .nav-links{display:flex;gap:1.75rem;margin-right:auto}
 .nav-links a{text-decoration:none;color:var(--ink-2);font-size:var(--fs-small);font-weight:500;transition:color .15s}
 .nav-links a:hover{color:var(--ink)}
+.nav-links a{white-space:nowrap}
+@media (max-width:1200px){.nav-links .nav-admin{display:none}}
 .nav .btn{padding:.7rem 1.05rem;font-size:var(--fs-small)}
 @media (max-width:860px){.nav-links{display:none}.nav-in{justify-content:space-between}}
 /* floating rounded nav */
@@ -675,6 +677,7 @@ dialog.slide-dialog::backdrop{background:rgba(11,15,26,.76);backdrop-filter:blur
       <a href="#problem" data-i18n="nav.problem">Your project</a>
       <a href="#pilot" data-i18n="nav.c1">Cohort 1</a>
       <a href="#cohort-2" data-i18n="nav.c2">Cohort 2</a>
+      <a class="nav-admin" href="/admin/" data-i18n="nav.admin">Instructor area</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="Language / Langue">
       <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>

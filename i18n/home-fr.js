@@ -108,6 +108,7 @@ window.AMPLIFY_FR = {
   "sc.t5": "S'abonner, louer ou faire tourner sa propre IA ?",
   "sc.s5": "Un abonnement de pointe, des modèles ouverts payés au token, ou un modèle gratuit sur votre ordinateur : ce que coûte chaque option, ce qu'elle sait faire et qui voit vos données. Répondez à trois questions pour obtenir une recommandation, puis comparez le coût mensuel pour votre propre charge de travail.",
   "sc.a5": "<a class=\"btn btn-ink\" href=\"shortcourses/ai-options/\">Ouvrir le cours <span class=\"arr\" aria-hidden=\"true\">→</span></a>",
+  "nav.admin": "Espace formateurs",
   "foot.admin": "Espace formateurs",
   "foot.line": "AMPLIFY · Mettre l’IA au service des responsables de programmes MTN · © 2026 AMPLIFY",
   "a.navmain": "Principal",
