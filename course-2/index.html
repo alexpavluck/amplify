@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AMPLIFY 2027 · Interactive learning session 2 — Chat, Cowork or Code?</title>
+<meta name="robots" content="noindex, nofollow">
+<title>AMPLIFY 2027 · Interactive learning session 2 — Chat vs agents and prompts to skills</title>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="AMPLIFY 2027 Interactive learning session 2: Chat vs Claude Cowork vs Claude Code, and turning your best prompts into reusable skills.">
+<meta name="description" content="AMPLIFY 2027 Interactive learning session 2: handing a task to an agent, / commands, borrowing skills and turning your own prompts into skills.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,11 +20,9 @@
     <div>
       <div class="brand" style="gap:8px">
         <div class="brand-mark" aria-hidden="true"><svg class="i" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.73 4a2 2 0 0 0-3.46 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" fill="currentColor"/></svg></div>
-        <div>
-          <b data-i18n="brand.title">AMPLIFY 2027</b>
-        </div>
+        <div><b data-i18n="brand.title">AMPLIFY 2027</b></div>
       </div>
-      <p class="tagline" data-i18n="brand.tagline">Interactive learning session 2 · Chat vs agents — Sightsavers</p>
+      <p class="tagline" data-i18n="brand.tagline">Interactive learning session 2 · Chat vs agents and prompts to skills — Sightsavers</p>
     </div>
     <div class="lang-toggle" role="group" aria-label="Language / Langue">
       <button id="lang-en" class="lang-btn active" type="button" aria-pressed="true">EN</button>
@@ -32,10 +31,10 @@
   </div>
 
   <div class="progress" aria-hidden="true">
-    <div class="row"><span id="ring-label">0/2</span><span data-i18n="nav.ring">skill checks</span></div>
+    <div class="row"><span id="ring-label">0/5</span><span data-i18n="nav.ring">activity</span></div>
     <div class="bar"><i id="map-bar" style="width:0"></i></div>
   </div>
-  <a class="ring-wrap" href="#which" id="ring-link" aria-label="Skill-check progress">
+  <a class="ring-wrap" href="#export" id="ring-link" aria-label="Activity progress">
     <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
       <circle class="ring-bg" cx="22" cy="22" r="17"></circle>
       <circle class="ring-fg" id="ring-fg" cx="22" cy="22" r="17"></circle>
@@ -43,16 +42,15 @@
   </a>
 
   <ol>
-    <li><a href="#idea"><span class="n">01</span> <span data-i18n="nav.idea">The big idea</span></a></li>
-    <li><a href="#which"><span class="n">02</span> <span data-i18n="nav.which">Which Claude?</span></a></li>
-    <li><a href="#skills"><span class="n">03</span> <span data-i18n="nav.skills">Prompts to skills</span></a></li>
-    <li><a href="#problem"><span class="n">04</span> <span data-i18n="nav.problem">Your project</span></a></li>
-    <li><a href="#homework"><span class="n">05</span> <span data-i18n="nav.homework">Homework</span></a></li>
+    <li><a href="#agents"><span class="n">01</span> <span data-i18n="nav.agents">Chat vs agents</span></a></li>
+    <li><a href="#skills"><span class="n">02</span> <span data-i18n="nav.skills">Prompts to skills</span></a></li>
+    <li><a href="#project"><span class="n">03</span> <span data-i18n="nav.project">Your project</span></a></li>
+    <li><a href="#homework"><span class="n">04</span> <span data-i18n="nav.homework">Homework</span></a></li>
   </ol>
 
   <div class="map-foot">
     <span class="nav-checks" id="nav-checks">Skill checks 0/2</span>
-    <span><a href="../">← amplify-course.com</a></span>
+    <span><a href="../" data-i18n="nav.back">← amplify-course.com</a></span>
   </div>
 </nav>
 
@@ -60,191 +58,410 @@
 
 <!-- ============================ HERO ============================ -->
 <section class="hero">
-  <h2 data-i18n="hero.title">Interactive learning session 2 — Chat, Cowork or Code?</h2>
+  <h1 data-i18n="hero.title">Interactive learning session 2 — Chat vs agents and prompts to skills</h1>
   <p class="hero-meta" data-i18n="hero.kicker">Sightsavers · Cohort 2 · 2027</p>
-  <p class="lead" data-i18n="hero.lead">All three run the same Claude models — none is "smarter". What changes is where Claude can act, and how long it keeps going without you. This class you learn to pick the right hands for the job, and to stop retyping your best prompts by turning them into skills.</p>
+  <p class="lead" data-i18n="hero.lead">Most AI use so far has been chat: one question, one answer. An agent works differently: it takes a goal, breaks it into steps and carries them out, checking its own work as it goes. Today you compare the two on the same task, so you can judge when a chat reply is enough and when a task is worth handing to an agent. Then you convert what already works: a prompt you have refined until it reliably gives a good answer can become a skill Claude follows without being re-taught.</p>
   <div class="chips">
     <span class="chip" data-i18n="hero.chip.freq">Every 2 weeks</span>
     <span class="chip" data-i18n="hero.chip.dur">90 minutes</span>
     <span class="chip" data-i18n="hero.chip.meet">Google Meet</span>
     <span class="chip chip-accent" data-i18n="hero.chip.count">Class 2 of 8</span>
   </div>
-  <p class="hero-note" data-i18n="hero.note">This page is part of the course. Everything here is interactive — switch languages at the top, pass the two skill checks, build a skill, and answer the questions about your own project. Your progress is saved in your browser only.</p>
+  <p class="hero-note" data-i18n="hero.note">This page is part of the course. Run the same task in chat and with an agent, pass the two skill checks, build your first skill, and sharpen your project. Your answers are saved in this browser only. At the end, download your session file for Slack.</p>
 </section>
 
-<!-- ============================ 1 · THE BIG IDEA ============================ -->
-<section id="idea" class="section">
-  <h2 data-i18n="idea.h2">1 · Same brain, different hands</h2>
-  <p class="section-lead" data-i18n="idea.lead">The question is never "which one is best" — it is who does the follow-through work: you, or Claude.</p>
+<!-- ============================ 1 · CHAT VS AGENTS ============================ -->
+<section id="agents" class="section">
+  <h2 data-i18n="agents.h2">1 · Chat vs agents</h2>
+  <p class="section-lead" data-i18n="agents.lead">Both use the same Claude models. The difference is not intelligence: it is who does the follow-through work, you or Claude.</p>
 
-  <div class="grid3 idea-grid">
+  <div class="grid2">
     <div class="card">
-      <h3><span class="tool-dot td-chat" aria-hidden="true"></span><span data-i18n="idea.chat.t">Chat — talks it through with you</span></h3>
-      <p data-i18n="idea.chat.d">Think, draft, explain, analyse uploaded files, make quick artifacts. Can use connectors (MCP). You carry the results back to where the work lives.</p>
-      <p class="hint" data-i18n="idea.chat.a">Like a consultant on the phone.</p>
+      <span class="tool-chip t-chat">Chat</span>
+      <h3 data-i18n="agents.chat.t">One question, one answer</h3>
+      <div class="pipe"><span data-i18n="agents.chat.p1">You ask</span><i aria-hidden="true">→</i><span data-i18n="agents.chat.p2">Claude answers</span><i aria-hidden="true">→</i><span class="you" data-i18n="agents.chat.p3">You do the next step</span></div>
+      <ul class="plain-list">
+        <li data-i18n="agents.chat.l1">Each reply waits for you</li>
+        <li data-i18n="agents.chat.l2">You carry the result to where the work lives: Excel, Word, email</li>
+        <li data-i18n="agents.chat.l3">Best for thinking, drafting, explaining and deciding</li>
+      </ul>
     </div>
-    <div class="card">
-      <h3><span class="tool-dot td-cowork" aria-hidden="true"></span><span data-i18n="idea.cowork.t">Cowork — works in your files</span></h3>
-      <p data-i18n="idea.cowork.d">Runs in the Claude desktop app. Reads, creates and reorganises files in a folder you choose, across documents, spreadsheets and slides. Plans, acts and checks while you do something else.</p>
-      <p class="hint" data-i18n="idea.cowork.a">Like an assistant at your desk.</p>
-    </div>
-    <div class="card">
-      <h3><span class="tool-dot td-code" aria-hidden="true"></span><span data-i18n="idea.code.t">Code — builds and runs things</span></h3>
-      <p data-i18n="idea.code.d">A tab in the desktop app, or the command line. Writes and runs scripts, builds web pages and automations that rerun next month without starting over. Awareness level for this course — no coding needed.</p>
-      <p class="hint" data-i18n="idea.code.a">Like an engineer with keys to the workshop.</p>
-    </div>
-  </div>
-
-  <div class="callout callout-accent">
-    <h3 data-i18n="idea.pole.t">Read it like an ivermectin dose pole</h3>
-    <p data-i18n="idea.pole.d">The medicine is the same, and the dose goes up with the size of the job. Chat makes you the courier. Cowork does the errand. Code builds a machine that runs the errand again.</p>
-  </div>
-
-  <div class="callout">
-    <h3 data-i18n="idea.mcp.t">One plug, three sockets</h3>
-    <p data-i18n="idea.mcp.d">Connectors (MCP) are shared plumbing: the same connector works in Chat, Cowork and Code. What differs is what the tool does with the data — an answer, a document on disk, or a pipeline that reruns. You will connect them yourself in session 4.</p>
-  </div>
-
-  <div class="callout callout-red">
-    <h3 data-i18n="idea.safe.t">A word of safety</h3>
-    <p data-i18n="idea.safe.d">Cowork and Code change files. Practise on copies, never on real programme data — and when either tool asks permission before acting, read the whole message before you allow it.</p>
-  </div>
-</section>
-
-<!-- ============================ 2 · WHICH CLAUDE ============================ -->
-<section id="which" class="section">
-  <h2 data-i18n="which.h2">2 · Which Claude for the job?</h2>
-  <p class="section-lead" data-i18n="which.lead">Two skill checks, straight from the live class. First: guess which tool produced each real output. Then: pick a tool for twelve programme scenarios — some have more than one defensible answer.</p>
-
-  <div class="quiz" id="quiz-guess" data-quiz="guess"></div>
-  <div class="quiz" id="quiz-pick" data-quiz="pick"></div>
-</section>
-
-<!-- ============================ 3 · PROMPTS TO SKILLS ============================ -->
-<section id="skills" class="section">
-  <h2 data-i18n="skills.h2">3 · Turn a prompt into a skill</h2>
-  <p class="section-lead" data-i18n="skills.lead">You already know the pattern from session 1: refine a prompt until it reliably gives you what you want. A skill is that refined prompt, saved with a name and a trigger so Claude can use it again — and again — without being re-taught.</p>
-
-  <div class="card card-strong">
-    <h3 data-i18n="skills.what.t">What a skill is</h3>
-    <p data-i18n="skills.what.d">A skill is a small folder with a SKILL.md file inside: a name, a one-line description of when to use it, and the instructions that follow. Claude loads it when <em>its</em> job matches the description, so good descriptions matter more than clever instructions.</p>
-  </div>
-
-  <div class="card builder-card">
-    <h3 data-i18n="sb.t">Skill builder — draft your first skill</h3>
-    <p class="hint" data-i18n="sb.hint">Fill the three parts and watch the SKILL.md file assemble. Three sentences of instructions beat three paragraphs.</p>
-    <div class="builder">
-      <div class="builder-form">
-        <label><span class="b-letter bl-P" data-i18n="sb.l1">N</span><span class="b-label" data-i18n="sb.name">Name</span>
-          <input type="text" id="sb-name" data-i18n-ph="sb.name.ph" placeholder="monthly-district-report"></label>
-        <label><span class="b-letter bl-T" data-i18n="sb.l2">W</span><span class="b-label" data-i18n="sb.when">When to use it</span>
-          <input type="text" id="sb-when" data-i18n-ph="sb.when.ph" placeholder="When I need to merge district reports into the national template…"></label>
-        <label class="sb-body-row"><span class="b-letter bl-I" data-i18n="sb.l3">I</span><span class="b-label" data-i18n="sb.body">Instructions</span>
-          <textarea id="sb-body" rows="4" data-i18n-ph="sb.body.ph" placeholder="1. Check every district is present and spelled as in the master list…"></textarea></label>
-      </div>
-      <div class="builder-out">
-        <pre id="builder-out"></pre>
-        <div class="builder-actions">
-          <button class="btn primary" id="builder-copy" type="button" data-i18n="sb.copy">Copy SKILL.md</button>
-        </div>
-      </div>
+    <div class="card card-agent">
+      <span class="tool-chip t-cowork" data-i18n="agents.agent.chip">Agent</span>
+      <h3 data-i18n="agents.agent.t">One goal, many steps</h3>
+      <div class="pipe"><span data-i18n="agents.agent.p1">You set a goal</span><i aria-hidden="true">→</i><span data-i18n="agents.agent.p2">Claude plans, acts, checks</span><i aria-hidden="true">→</i><span class="you" data-i18n="agents.agent.p3">You review the result</span></div>
+      <ul class="plain-list">
+        <li data-i18n="agents.agent.l1">Keeps going step after step without waiting for you</li>
+        <li data-i18n="agents.agent.l2">Opens your files, makes new ones, saves them in the folder</li>
+        <li data-i18n="agents.agent.l3">Best for multi-step work with files and a finished output</li>
+      </ul>
     </div>
   </div>
 
-  <div class="card card-step"><span class="step-n">1</span>
-    <h3 data-i18n="skills.make.t">Make one from a prompt you already have</h3>
-    <ol class="flow-list">
-      <li data-i18n="skills.make.s1">Open your Claude project and reread your session 1 project statement.</li>
-      <li data-i18n="skills.make.s2">Find one step in that project you repeat every week or month — that repetition is your skill candidate.</li>
-      <li data-i18n="skills.make.s3">Take the prompt you use for it, fill the builder above, and copy the result.</li>
-      <li data-i18n="skills.make.s4">In Claude, ask: "Save this as a skill called [name]" and paste your SKILL.md. Then run the task once using the skill.</li>
+  <div class="card">
+    <h3 data-i18n="loop.t">How an agent works</h3>
+    <p class="hint" data-i18n="loop.hint">You still write the brief, and P-T-C-F-I still applies. The difference is what happens after you press Enter. A vague goal gives a vague result, just faster and with more files.</p>
+    <ol class="flow flow-5">
+      <li><strong data-i18n="loop.1.t">Goal · you</strong><span data-i18n="loop.1.d">“Combine the 12 district coverage reports in this folder into one summary table and a one-page brief.”</span></li>
+      <li><strong data-i18n="loop.2.t">Plan · Claude</strong><span data-i18n="loop.2.d">Breaks the goal into steps, and asks you anything it needs to know first.</span></li>
+      <li><strong data-i18n="loop.3.t">Act · Claude</strong><span data-i18n="loop.3.d">Opens each file, builds the table, writes the brief, saves them in the folder.</span></li>
+      <li><strong data-i18n="loop.4.t">Check · Claude</strong><span data-i18n="loop.4.d">Compares totals with the source files, fixes what does not match, and goes back if needed.</span></li>
+      <li><strong data-i18n="loop.5.t">Report · then you review</strong><span data-i18n="loop.5.d">Tells you what it did and what it could not verify. You check before anything is used.</span></li>
     </ol>
   </div>
 
-  <div class="card card-step"><span class="step-n">2</span>
-    <h3 data-i18n="skills.borrow.t">Borrow before you build</h3>
-    <p data-i18n="skills.borrow.d">Skills are shared — search GitHub and the Claude skills directories for someone else's before writing your own. Read the SKILL.md first: a skill is instructions to an AI, so only use one whose instructions you could defend if asked. The red lines from session 1 still apply: never put restricted data into an untrusted skill.</p>
+  <h3 class="subhead" data-i18n="app.t">In the Claude desktop app</h3>
+  <div class="grid3">
+    <div class="card card-tool"><span class="tool-chip t-chat">Chat</span>
+      <h3 data-i18n="app.chat.t">Talks it through with you</h3>
+      <p data-i18n="app.chat.d">Questions, drafts, explanations, analysis of files you upload. The answer stays in the conversation until you copy it out. What you used in Session 1.</p>
+    </div>
+    <div class="card card-tool card-agent"><span class="tool-chip t-cowork">Cowork</span>
+      <h3 data-i18n="app.cowork.t">The agent: works in your files</h3>
+      <p data-i18n="app.cowork.d">You choose a folder and describe the goal. Claude plans, reads and writes documents, spreadsheets and slides there, and checks its work while you do something else. Today’s focus.</p>
+    </div>
+    <div class="card card-tool"><span class="tool-chip t-code">Code</span>
+      <h3 data-i18n="app.code.t">Builds things that run again</h3>
+      <p data-i18n="app.code.d">Writes and runs scripts, web pages and automations. Also an agent, for building tools. Awareness only for this course: no coding needed.</p>
+    </div>
+  </div>
+  <p class="hint" data-i18n="app.note">Cowork needs the Claude desktop app (claude.ai/download); it does not run in a browser tab. Menus can move between app versions: if something looks different, ask on Slack.</p>
+
+  <div class="callout callout-red">
+    <h3 data-i18n="safe1.t">Agents change files</h3>
+    <p data-i18n="safe1.d">Practise on copies in a new folder, never on your only copy of real programme data. The Session 1 red lines still apply.</p>
+  </div>
+
+  <!-- hands-on -->
+  <div class="card handson" id="handson">
+    <h3 data-i18n="ho.t">Hands-on: run the same task in chat, then in Cowork</h3>
+    <p class="hint" data-i18n="ho.hint">About 12 minutes. The practice files are 12 made-up district reports: every name and number is invented, so they are safe to use with any AI tool.</p>
+    <div class="ho-steps">
+      <div class="card-step ho-step"><span class="step-n">1</span>
+        <h4 data-i18n="ho.s1.t">Set up · 2 min</h4>
+        <p data-i18n="ho.s1.d">Download the practice files and unzip them into a new folder on your desktop.</p>
+        <a class="btn primary" id="practice-dl" href="practice/AMPLIFY-practice-files.zip" download data-i18n="ho.s1.btn">Download the practice files (.zip)</a>
+      </div>
+      <div class="card-step ho-step"><span class="step-n">2</span>
+        <h4 data-i18n="ho.s2.t">Chat · 4 min</h4>
+        <p data-i18n="ho.s2.d">In a new chat in your AMPLIFY project, upload the files and paste the task. Note every time you have to copy, fix or ask again.</p>
+      </div>
+      <div class="card-step ho-step"><span class="step-n">3</span>
+        <h4 data-i18n="ho.s3.t">Cowork · 6 min</h4>
+        <p data-i18n="ho.s3.d">Switch to Cowork, choose the practice folder and paste the same task. Answer its questions, read each permission request, then open the files it made.</p>
+      </div>
+    </div>
+    <p class="field-label" data-i18n="ho.task.l">The task (the same in both)</p>
+    <p class="seed-prompt" id="ho-task" data-i18n="ho.task">Combine these 12 district MDA reports into one coverage table, flag districts under 65% or over 100%, and write a one-page brief for the national review.</p>
+    <button class="btn small" type="button" id="ho-copy" data-i18n="copy">Copy prompt</button>
+
+    <div class="grid2 ho-notes">
+      <label class="seed-field"><span data-i18n="ho.r.chat">In chat: what did you have to copy, fix or ask again?</span><textarea rows="3" data-r="chat"></textarea></label>
+      <label class="seed-field"><span data-i18n="ho.r.cowork">In Cowork: what did it ask you, and which files did it make?</span><textarea rows="3" data-r="cowork"></textarea></label>
+      <label class="seed-field"><span data-i18n="ho.r.trust">Which result would you send to your programme manager, and why?</span><textarea rows="3" data-r="trust"></textarea></label>
+      <label class="seed-field"><span data-i18n="ho.r.caught">The files hide some data problems. Which ones did chat or Cowork catch?</span><textarea rows="3" data-r="caught"></textarea></label>
+    </div>
+    <details class="faq key">
+      <summary data-i18n="ho.key.t">After you have tried it: what was hidden in the files</summary>
+      <ul class="plain-list">
+        <li data-i18n="ho.key.1">Sabaka: one implementation unit reports more people treated than live there (112%). The district total looks fine, so only a careful check finds it.</li>
+        <li data-i18n="ho.key.2">Tarsani: one implementation unit has no figure for people treated, so its coverage cannot be verified.</li>
+        <li data-i18n="ho.key.3">Ostala: the file uses different column names from the others.</li>
+        <li data-i18n="ho.key.4">Lindora: a typed narrative report, not a table.</li>
+        <li data-i18n="ho.key.5">Kovu Hills (60.8%) and Nyamro (61.2%) are under the 65% threshold.</li>
+      </ul>
+    </details>
+  </div>
+
+  <!-- real data: ESPEN Portal -->
+  <div class="card handson" id="espen">
+    <h3 data-i18n="es.t">Now with real data: three years of oncho coverage from the ESPEN Portal</h3>
+    <p class="hint" data-i18n="es.hint">About 15 minutes. ESPEN data is public and reported by implementation unit (IU), with no personal data, so it is safe to use with AI. Choose your own country if onchocerciasis is endemic there; otherwise use Cameroon.</p>
+    <ol class="steps-list">
+      <li data-i18n="es.s1">Make a new folder on your desktop called ESPEN-oncho.</li>
+      <li data-i18n="es.s2">Go to espen.afro.who.int, open Maps &amp; data, then Country Maps and Data, and choose your country.</li>
+      <li data-i18n="es.s3">Click the ONC tab, then Data. Under IU Level Data, set From to 2022 and To to 2022, then click Download CSV.</li>
+      <li data-i18n="es.s4">Do the same for 2023 only and 2024 only. Save all three files in the ESPEN-oncho folder.</li>
+      <li data-i18n="es.s5">Open Cowork, choose the ESPEN-oncho folder and paste the prompt below. Replace [country] with your country.</li>
+    </ol>
+    <a class="btn small" href="https://espen.afro.who.int/" target="_blank" rel="noopener" data-i18n="es.link">Open the ESPEN Portal</a>
+    <p class="field-label" data-i18n="es.prompt.l">The prompt</p>
+    <p class="seed-prompt" id="es-task" data-i18n="es.prompt">This folder has three ESPEN onchocerciasis files for [country], at implementation-unit (IU) level: one for 2022, one for 2023 and one for 2024. Combine them into one table with one row per IU. Match IUs across years on the IU_ID column, not on the name. Keep the region (ADMIN1), the IU name and IU_ID, then add one coverage column per year: programme coverage (Cov) for 2022, 2023 and 2024, then epidemiological coverage (EpiCov) for each year. Leave a cell empty where an IU had no MDA that year; don’t write 0. Save it as an Excel file. Then tell me how many IUs are in each file and in the combined table, list any IU that appears in some years but not others, and list any coverage over 100%.</p>
+    <button class="btn small" type="button" id="es-copy" data-i18n="copy">Copy prompt</button>
+    <div class="grid2 es-check">
+      <div>
+        <strong data-i18n="es.c.t">Check before you trust it</strong>
+        <ul class="plain-list">
+          <li data-i18n="es.c1">Open one source file and compare three IUs with the combined table.</li>
+          <li data-i18n="es.c2">Do the IU counts it reports match the rows in each file?</li>
+          <li data-i18n="es.c3">Were IUs split, merged or renamed between years? Matching on IU_ID shows it.</li>
+        </ul>
+      </div>
+      <label class="seed-field"><span data-i18n="es.r">What did you find, and what did you have to check or correct?</span><textarea rows="4" data-r="espen"></textarea></label>
+    </div>
+    <p class="hint" data-i18n="es.note">Recent years may still be incomplete on the Portal. If a year is missing for your country, use 2021 instead and say so in the prompt.</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3 data-i18n="when.chat.t">Stay in chat when</h3>
+      <ul class="plain-list">
+        <li data-i18n="when.chat.1">You need one answer you will read and judge now</li>
+        <li data-i18n="when.chat.2">You are thinking, drafting or deciding, and want to steer each step</li>
+        <li data-i18n="when.chat.3">The inputs fit in a message or a couple of files</li>
+        <li data-i18n="when.chat.4">You are still working out what the question is</li>
+      </ul>
+    </div>
+    <div class="card card-agent">
+      <h3 data-i18n="when.agent.t">Hand it to an agent when</h3>
+      <ul class="plain-list">
+        <li data-i18n="when.agent.1">There are many steps or many files</li>
+        <li data-i18n="when.agent.2">The result is a file: a spreadsheet, document or deck</li>
+        <li data-i18n="when.agent.3">You would otherwise be the courier, copying between steps</li>
+        <li data-i18n="when.agent.4">The work needs checking against the sources</li>
+      </ul>
+    </div>
+  </div>
+  <p class="hint" data-i18n="when.trade">The trade-off: agents take longer, use more of your plan’s usage, and act on your files. Give them a clear goal, and keep quick questions in chat.</p>
+
+  <div class="quiz" id="quiz-agent" data-quiz="agent"></div>
+
+  <div class="card">
+    <h3 data-i18n="safe.t">Working safely with agents</h3>
+    <div class="safe-grid">
+      <div><strong data-i18n="safe.1.t">Give it one folder</strong><p data-i18n="safe.1.d">A folder made for the task, holding copies. Not your Documents folder, not your whole drive.</p></div>
+      <div><strong data-i18n="safe.2.t">Read every permission request</strong><p data-i18n="safe.2.d">Before you allow it, read the whole message: which file, which action. If you do not understand it, stop and ask.</p></div>
+      <div><strong data-i18n="safe.3.t">The red lines still apply</strong><p data-i18n="safe.3.d">No patient-identifiable or personal data, and nothing your ministry has not cleared. An agent reads everything in the folder.</p></div>
+      <div><strong data-i18n="safe.4.t">Watch, and stop it if needed</strong><p data-i18n="safe.4.d">You can follow each step as it works. If it heads the wrong way, stop it and correct the brief.</p></div>
+      <div><strong data-i18n="safe.5.t">Its check is not your check</strong><p data-i18n="safe.5.d">Spot-check numbers against the source before anything leaves your desk.</p></div>
+      <div><strong data-i18n="safe.6.t">Keep, retry or discard</strong><p data-i18n="safe.6.d">The habit from Session 1 holds: judge the result, then keep it, try a new idea or discard it.</p></div>
+    </div>
   </div>
 </section>
 
-<!-- ============================ 4 · YOUR PROJECT ============================ -->
-<section id="problem" class="section">
-  <h2 data-i18n="problem.h2">4 · Your project — which Claude, which skill?</h2>
-  <p class="section-lead" data-i18n="problem.lead">Take the project statement you drafted in session 1 and look at it with this session's eyes. Open answers — your instructors read them, so write for them.</p>
+<!-- ============================ 2 · PROMPTS TO SKILLS ============================ -->
+<section id="skills" class="section">
+  <h2 data-i18n="skills.h2">2 · From prompts to skills</h2>
+  <p class="section-lead" data-i18n="skills.lead">A prompt you have refined until it reliably gives a good answer can become a skill that Claude follows without being re-taught. You can build one yourself, or borrow one from someone else.</p>
 
   <div class="card">
-    <h3 data-i18n="app.stmt.t">Your project statement from session 1</h3>
-    <p class="hint" data-i18n="app.stmt.hint">Paste in your project statement.</p>
-    <label class="seed-field"><span class="sr" data-i18n="app.stmt.l">Project statement</span><textarea rows="3" data-app="statement"></textarea></label>
+    <h3 data-i18n="sk.what.t">What a skill is</h3>
+    <p data-i18n="sk.what.d">A skill is a small folder of instructions: a SKILL.md file, plus examples and templates if you want them. Claude reads its description and uses it whenever a task matches, in Chat and in Cowork. In Session 1 you learned that a skill is a saved prompt. Today you save one.</p>
+    <div class="anatomy">
+      <div><b data-i18n="sk.a.name">Name</b><span data-i18n="sk.a.name.d">Short, lowercase, with hyphens: mda-coverage-summary</span></div>
+      <div><b data-i18n="sk.a.desc">Description</b><span data-i18n="sk.a.desc.d">When to use it. Claude reads this to decide, so write it in the words you would use to ask.</span></div>
+      <div><b data-i18n="sk.a.instr">Instructions</b><span data-i18n="sk.a.instr.d">Your P-T-C-F-I: who Claude is, the steps, the output, the checks.</span></div>
+      <div><b data-i18n="sk.a.ex">Examples and templates</b><span data-i18n="sk.a.ex.d">Optional. An example of good output is the fastest way to fix format and tone.</span></div>
+    </div>
   </div>
 
-  <div class="card">
-    <h3><span data-i18n="app.q1.t">Question 1</span> · <span data-i18n="app.q1.q">Which Claude would you use for this project — and why?</span></h3>
-    <fieldset class="seed-pick">
-      <legend class="sr" data-i18n="app.q1.legend">Pick a tool</legend>
-      <label class="seed-radio"><input type="radio" name="app-tool" value="chat" data-app="tool"> <span data-i18n="app.tool.chat">Chat</span></label>
-      <label class="seed-radio"><input type="radio" name="app-tool" value="cowork" data-app="tool"> <span data-i18n="app.tool.cowork">Cowork</span></label>
-      <label class="seed-radio"><input type="radio" name="app-tool" value="code" data-app="tool"> <span data-i18n="app.tool.code">Code</span></label>
-    </fieldset>
-    <label class="seed-field"><span data-i18n="app.q1.why">Why — what about the project (files? repetition? one-off thinking?) points at that tool?</span><textarea rows="3" data-app="why"></textarea></label>
+  <div class="grid3">
+    <div class="card card-step"><span class="step-n">/</span>
+      <h3 data-i18n="sk.w1.t">Run one with a / command</h3>
+      <p data-i18n="sk.w1.d">Type / at the start of the message box to see the skills and commands you have, pick one, then add your input. Claude also uses skills on its own when your request matches their description.</p>
+    </div>
+    <div class="card card-step"><span class="step-n">↓</span>
+      <h3 data-i18n="sk.w2.t">Borrow one someone else made</h3>
+      <p data-i18n="sk.w2.d">Built-in skills for Word, Excel, PowerPoint and PDF; skills shared in the AMPLIFY workspace; public skill libraries. Read before you install.</p>
+    </div>
+    <div class="card card-step card-agent"><span class="step-n">+</span>
+      <h3 data-i18n="sk.w3.t">Build your own</h3>
+      <p data-i18n="sk.w3.d">Take the prompt you refined since Session 1 and turn it into a skill, with Claude’s help or with the builder below. Then test it on a new case.</p>
+    </div>
   </div>
 
-  <div class="card">
-    <h3><span data-i18n="app.q2.t">Question 2</span> · <span data-i18n="app.q2.q">Would a skill help? If so, for what?</span></h3>
-    <label class="seed-field"><span data-i18n="app.q2.l">Is there a repeating step in your project a skill could take on? Name the step, or say honestly if nothing repeats yet.</span><textarea rows="3" data-app="skills"></textarea></label>
+  <div class="grid2">
+    <div class="card">
+      <h3 data-i18n="sk.add.t">Adding a skill in the desktop app</h3>
+      <ol class="steps-list">
+        <li data-i18n="sk.add.1">Open Customize, then Skills.</li>
+        <li data-i18n="sk.add.2">Click +, then upload the ZIP. The ZIP holds one folder named like the skill, with SKILL.md inside.</li>
+        <li data-i18n="sk.add.3">Make sure the skill is turned on.</li>
+        <li data-i18n="sk.add.4">Try it: type / in a new chat, or simply ask for the task.</li>
+      </ol>
+      <p class="hint" data-i18n="sk.add.note">Skills you upload stay private to you until you share them. Menu names can change between app versions: if you cannot find these, search the app’s settings for “Skills”.</p>
+    </div>
+    <div class="card card-red">
+      <h3 data-i18n="sk.check.t">Before you install someone else’s skill</h3>
+      <ul class="plain-list">
+        <li data-i18n="sk.check.1">Who made it? Prefer sources you trust.</li>
+        <li data-i18n="sk.check.2">Read the SKILL.md. It is plain text: you can see every instruction Claude will follow.</li>
+        <li data-i18n="sk.check.3">Does it run scripts or reach the internet? Ask Claude to explain what they do.</li>
+        <li data-i18n="sk.check.4">Test it on copies before using it on real work.</li>
+      </ul>
+      <p class="hint" data-i18n="sk.check.src">Public example library: github.com/anthropics/skills</p>
+    </div>
   </div>
 
-  <div class="card seed-export">
-    <h3 data-i18n="ex.t">Download your session 2 file</h3>
-    <p data-i18n="ex.d">Your instructors review this file and give you feedback on Slack. It shows that you read the page, passed the skill checks, and what you answered above.</p>
-    <ul class="seed-status">
-      <li data-app-status="1"><span data-i18n="ex.s1">Question 1 · Which Claude</span> <span class="st">not finished</span></li>
-      <li data-app-status="2"><span data-i18n="ex.s2">Question 2 · Skills</span> <span class="st">not finished</span></li>
-      <li data-seen-page><span data-i18n="seen.label">Full page · all sections read</span> <span class="st">not finished</span></li>
-    </ul>
-    <label class="seed-field seed-name"><span data-i18n="ex.name">Your name</span><input type="text" data-app="name" autocomplete="name" data-i18n-ph="ex.name.ph" placeholder="First and last name"></label>
-    <p class="hint seed-missing" id="app-missing" data-i18n="ex.missing">Some questions aren't finished yet — the file will show them as incomplete.</p>
-    <button class="btn primary" type="button" id="app-export" data-i18n="ex.btn">Download my session 2 file</button>
-    <p class="hint" data-i18n="ex.note">Saves a web page (.html). Open it in any browser to check it, then post it on Slack as your homework.</p>
+  <div class="quiz" id="quiz-borrow" data-quiz="borrow"></div>
+
+  <!-- skill builder -->
+  <div class="card sb-card" id="builder">
+    <h3 data-i18n="sb.t">Skill builder: turn your prompt into a skill</h3>
+    <p class="hint" data-i18n="sb.hint">Two ways to get there. Let Claude interview you and write the skill, or fill the five boxes yourself. Either way, you end up with a SKILL.md to check, test and upload.</p>
+
+    <div class="sb-route">
+      <h4 data-i18n="sb.a.t">Way A · Let Claude build it</h4>
+      <label class="seed-field"><span data-i18n="sb.a.l">Paste the prompt you have refined (from Session 1 or your own work)</span><textarea rows="4" data-sb="source"></textarea></label>
+      <p class="seed-prompt" id="sb-ask"></p>
+      <button class="btn small" type="button" id="sb-ask-copy" data-i18n="copy">Copy prompt</button>
+      <p class="hint" data-i18n="sb.a.note">Run it in your AMPLIFY project. In Chat, Claude can save the finished skill for you; otherwise paste the SKILL.md it writes into Way B to package it.</p>
+    </div>
+
+    <div class="sb-route">
+      <h4 data-i18n="sb.b.t">Way B · Fill the builder</h4>
+      <div class="sb-grid">
+        <div class="sb-form">
+          <label class="seed-field"><span data-i18n="sb.f.name">Name</span><input type="text" data-sb="name" data-i18n-ph="sb.f.name.ph" placeholder="e.g. mda-coverage-summary"><small class="sb-msg" id="sb-name-msg"></small></label>
+          <label class="seed-field"><span data-i18n="sb.f.desc">Description: when should Claude use it?</span><textarea rows="2" data-sb="desc" data-i18n-ph="sb.f.desc.ph" placeholder="Use when the user shares district MDA treatment reports and wants a coverage summary for a programme review."></textarea></label>
+          <label class="seed-field"><span data-i18n="sb.f.role">Who Claude is, and for whom (P · C)</span><textarea rows="2" data-sb="role" data-i18n-ph="sb.f.role.ph" placeholder="You are an NTD M&amp;E officer preparing figures for a national review committee."></textarea></label>
+          <label class="seed-field"><span data-i18n="sb.f.steps">The steps and the output, one per line (T · F)</span><textarea rows="5" data-sb="steps" data-i18n-ph="sb.f.steps.ph" placeholder="Read every district report. List any you cannot read.&#10;Build one table: district, IU, people targeted, people treated, coverage %."></textarea></label>
+          <label class="seed-field"><span data-i18n="sb.f.checks">Checks it must always run (I)</span><textarea rows="2" data-sb="checks" data-i18n-ph="sb.f.checks.ph" placeholder="Flag coverage under 65% and over 100%. Recheck totals against the source files."></textarea></label>
+          <label class="seed-field"><span data-i18n="sb.f.example">Example of good output (optional)</span><textarea rows="3" data-sb="example"></textarea></label>
+          <div class="sb-actions">
+            <button class="btn small" type="button" id="sb-example" data-i18n="sb.load">Load the worked example</button>
+            <button class="btn small" type="button" id="sb-clear" data-i18n="sb.clear">Clear</button>
+          </div>
+        </div>
+        <div class="sb-out">
+          <p class="field-label">SKILL.md</p>
+          <pre id="sb-preview"></pre>
+          <div class="sb-actions">
+            <button class="btn primary" type="button" id="sb-zip" data-i18n="sb.zip">Download ZIP to upload</button>
+            <button class="btn small" type="button" id="sb-md" data-i18n="sb.md">Download SKILL.md</button>
+            <button class="btn small" type="button" id="sb-copy" data-i18n="sb.copy">Copy SKILL.md</button>
+          </div>
+          <p class="hint" id="sb-status"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sb-route">
+      <h4 data-i18n="sb.test.t">Then test it on a new case</h4>
+      <p class="hint" data-i18n="sb.test.d">Upload it, open a new chat, and run it on data it has not seen. Note what it got wrong and what you changed in the skill. A skill that has only seen one example has not been tested.</p>
+      <label class="seed-field"><span data-i18n="sb.test.l">What happened, and what did you fix?</span><textarea rows="3" data-sb="test"></textarea></label>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card card-agent">
+      <h3 data-i18n="ro.r.t">Repeats: a skill can take it on</h3>
+      <ul class="plain-list">
+        <li data-i18n="ro.r.1">Cleaning each district file the same way</li>
+        <li data-i18n="ro.r.2">Building the coverage table and the 65% / 100% flags</li>
+        <li data-i18n="ro.r.3">Writing the summary in your programme’s house style</li>
+        <li data-i18n="ro.r.4">Producing the French and English versions</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-i18n="ro.o.t">Done once: you, with chat or an agent</h3>
+      <ul class="plain-list">
+        <li data-i18n="ro.o.1">Deciding what the report must help the committee decide</li>
+        <li data-i18n="ro.o.2">Agreeing thresholds and definitions with colleagues</li>
+        <li data-i18n="ro.o.3">Choosing the structure and the audience</li>
+        <li data-i18n="ro.o.4">Final judgement and sign-off</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout callout-accent">
+    <h3 data-i18n="ro.rule.t">Rule of thumb</h3>
+    <p data-i18n="ro.rule.d">If you have given Claude the same instructions twice, the third time should be a skill. The example above is an annual LF coverage report; in the next section you sort the steps of your own project.</p>
   </div>
 </section>
 
-<!-- ============================ 5 · HOMEWORK ============================ -->
+<!-- ============================ 3 · YOUR PROJECT ============================ -->
+<section id="project" class="section">
+  <h2 data-i18n="project.h2">3 · Your project: sharpen it, then find what repeats</h2>
+  <p class="section-lead" data-i18n="project.lead">About 15 minutes in the breakout. Use AI to question your project statement until it is sharper than the version you posted, then separate the steps that repeat from the ones you do once. One repeating step becomes your first skill.</p>
+
+  <div class="seed">
+    <div class="card card-step"><span class="step-n">0</span>
+      <h3 data-i18n="pj.s0.t">Bring in your Session 1 statement</h3>
+      <p data-i18n="pj.s0.d">Load the project file you downloaded in Session 1, or paste your statement in the box below.</p>
+      <label class="btn small file-btn"><input type="file" id="pj-file" accept=".html,text/html"><span data-i18n="pj.s0.btn">Load my Session 1 project file</span></label>
+      <p class="hint" id="pj-file-msg"></p>
+    </div>
+
+    <div class="card card-step"><span class="step-n">1</span>
+      <h3><span data-i18n="pj.s1.t">Let AI question it</span> <span class="seed-time" data-i18n="pj.s1.time">about 7 min</span></h3>
+      <label class="seed-field"><span data-i18n="pj.v1">Your project statement, version 1</span><textarea rows="3" data-pj="v1"></textarea></label>
+      <p class="seed-prompt" id="pj-prompt"></p>
+      <button class="btn small" type="button" id="pj-copy" data-i18n="copy">Copy prompt</button>
+      <p class="hint" data-i18n="pj.s1.hint">Run it in your AMPLIFY project. Push back on the questions rather than accepting the rewrite: the aim is a sharper statement in your own words.</p>
+      <label class="seed-field"><span data-i18n="pj.v2">Your project statement, version 2</span><textarea rows="3" data-pj="v2"></textarea></label>
+      <label class="seed-field"><span data-i18n="pj.changed">What changed from version 1, in one line?</span><input type="text" data-pj="changed"></label>
+    </div>
+
+    <div class="card card-step"><span class="step-n">2</span>
+      <h3><span data-i18n="pj.s2.t">Split the task</span> <span class="seed-time" data-i18n="pj.s2.time">about 5 min</span></h3>
+      <p data-i18n="pj.s2.d">List the steps it takes to produce your output. Mark each one: does it repeat, or do you do it once?</p>
+      <div class="sorter-add">
+        <input type="text" id="pj-step-in" data-i18n-ph="pj.s2.ph" placeholder="e.g. Clean each district’s Excel file">
+        <button class="btn small" type="button" id="pj-step-add" data-i18n="pj.s2.add">Add step</button>
+      </div>
+      <ul class="sorter" id="pj-steps"></ul>
+      <p class="hint" id="pj-steps-sum"></p>
+    </div>
+
+    <div class="card card-step"><span class="step-n">3</span>
+      <h3><span data-i18n="pj.s3.t">Choose one</span> <span class="seed-time" data-i18n="pj.s3.time">about 3 min</span></h3>
+      <p data-i18n="pj.s3.d">Pick one repeating step: small, frequent and easy to check makes a good first skill. That is your homework.</p>
+      <div class="pick-list" id="pj-pick"></div>
+      <button class="btn small" type="button" id="pj-to-builder" data-i18n="pj.s3.btn">Start a skill from this step</button>
+    </div>
+
+    <div class="card seed-export" id="export">
+      <h3 data-i18n="ex.t">Download your session file</h3>
+      <p data-i18n="ex.d">Your instructors review this file and give you feedback on Slack. It shows what you found in the hands-on, the skill you drafted, your sharpened statement and the step you chose.</p>
+      <ul class="seed-status" id="ex-status"></ul>
+      <label class="seed-field seed-name"><span data-i18n="ex.name">Your name</span><input type="text" data-pj="name" autocomplete="name" data-i18n-ph="ex.name.ph" placeholder="First and last name"></label>
+      <p class="hint seed-missing" id="ex-missing" data-i18n="ex.missing">Some steps aren’t finished yet: the file will show them as incomplete.</p>
+      <button class="btn primary" type="button" id="ex-btn" data-i18n="ex.btn">Download my session file</button>
+      <p class="hint" data-i18n="ex.note">Saves a web page (.html). Open it in any browser to check it, then post it on Slack with your skill ZIP.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 4 · HOMEWORK ============================ -->
 <section id="homework" class="section">
-  <h2 data-i18n="homework.h2">5 · Homework — due before Class 3</h2>
-  <p class="section-lead" data-i18n="homework.sub">Three steps, all on Slack or in your Claude project.</p>
+  <h2 data-i18n="hw.h2">Homework: due before Session 3</h2>
+  <p class="section-lead" data-i18n="hw.sub">Four steps, all on Slack. Your instructor replies with feedback.</p>
   <div class="hw-grid">
     <div class="card card-hw"><span class="step-n">1</span>
-      <h3 data-i18n="hw.1.t">Post your session 2 file</h3>
-      <p data-i18n="hw.1.d">Upload it to your private channel, titled FirstNameLastName_Assignment2.</p>
+      <h3 data-i18n="hw.1.t">Post version 2 of your statement</h3>
+      <p data-i18n="hw.1.d">The sharpened statement from today’s breakout, and one line on what changed from version 1.</p>
     </div>
     <div class="card card-hw"><span class="step-n">2</span>
-      <h3 data-i18n="hw.2.t">Run your skill once</h3>
-      <p data-i18n="hw.2.d">Use the skill you drafted on your real project, working in your Claude project, and post one line in the module channel about what worked or didn't.</p>
+      <h3 data-i18n="hw.2.t">Build your first skill</h3>
+      <p data-i18n="hw.2.d">From the repeating step you chose. Test it on a new case and note what you had to fix.</p>
     </div>
     <div class="card card-hw"><span class="step-n">3</span>
-      <h3 data-i18n="hw.3.t">Reply to one classmate</h3>
-      <p data-i18n="hw.3.d">If their tool choice surprises you, say why — the debate is the exercise.</p>
+      <h3 data-i18n="hw.3.t">Hand one task to an agent</h3>
+      <p data-i18n="hw.3.d">A real multi-step task in Cowork, on copies. Note how long it took and what you checked.</p>
+    </div>
+    <div class="card card-hw"><span class="step-n">4</span>
+      <h3 data-i18n="hw.4.t">Try a borrowed skill</h3>
+      <p data-i18n="hw.4.d">A built-in one, such as Excel or PowerPoint, or one shared on Slack, on something you need this fortnight.</p>
     </div>
   </div>
+  <p class="hint homework-note" data-i18n="hw.note">Submit in your private channel as FirstNameLastName_Assignment2, with the session file from this page and your skill ZIP. Homework is required to stay in the course.</p>
 </section>
 
 <!-- ============================ FAQ ============================ -->
 <section class="section">
   <h2 data-i18n="faq.h">Quick answers</h2>
-  <details class="faq"><summary data-i18n="faq.q1">Do I need a paid plan or special access?</summary><p data-i18n="faq.a1">Chat works on what you already have. Cowork and Code need a Pro, Max, Team or Enterprise plan — check yours before class and flag it in your Slack channel if it is missing.</p></details>
-  <details class="faq"><summary data-i18n="faq.q2">Do I need to know how to code?</summary><p data-i18n="faq.a2">No. Claude Code is awareness-level on this course: you should know what it is for and what it can build, but you will never be asked to write code yourself.</p></details>
-  <details class="faq"><summary data-i18n="faq.q3">Can I work in French?</summary><p data-i18n="faq.a3">Yes. Write your answers in whichever language you think in; instructors read both. (This page toggles with EN/FR at the top.)</p></details>
+  <details class="faq"><summary data-i18n="faq.q1">I don’t have the desktop app, or Cowork doesn’t appear</summary><p data-i18n="faq.a1">Install the app from claude.ai/download and sign in with your Teams account. Until then, do the chat half of the hands-on and follow the Cowork half on the shared screen. Ask on Slack if Cowork still doesn’t appear.</p></details>
+  <details class="faq"><summary data-i18n="faq.q2">Claude isn’t using my skill</summary><p data-i18n="faq.a2">Check the skill is turned on, then sharpen the description so it uses the words you actually type when you ask for the task. You can also call it directly with /.</p></details>
+  <details class="faq"><summary data-i18n="faq.q3">Can my colleagues use my skill?</summary><p data-i18n="faq.a3">Skills you upload are private until you share them. Post the ZIP on Slack and others can upload it, after reading it first.</p></details>
+  <details class="faq"><summary data-i18n="faq.q4">Is it safe to give Cowork my programme files?</summary><p data-i18n="faq.a4">The same red lines apply as in chat. Give it a folder of copies with nothing identifiable in it, and read every permission request.</p></details>
 </section>
 
 <footer class="footnote">
   <p data-i18n="ft.credit">AMPLIFY 2027 · Sightsavers · Cohort 2</p>
-  <p data-i18n="ft.note">This page is a plain HTML file with no backend — your answers stay in your browser until you download them.</p>
   <p class="ft-links">
     <a href="../" data-i18n="ft.link0">← Back to AMPLIFY</a> ·
-    <a href="../course-1/" data-i18n="ft.link1">Session 1 page</a> ·
-    <a href="https://claude.ai/download" target="_blank" rel="noopener" data-i18n="ft.link2">Download Claude</a> ·
-    <a href="https://slack.com/help" target="_blank" rel="noopener" data-i18n="ft.link3">Slack Help Center</a>
+    <a href="slides/" data-i18n="ft.slides">Session 2 slides</a> ·
+    <a href="https://claude.ai/download" target="_blank" rel="noopener" data-i18n="ft.link2">Download Claude</a>
   </p>
 </footer>
 

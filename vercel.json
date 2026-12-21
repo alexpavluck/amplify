@@ -7,12 +7,7 @@
   "redirects": [
     {
       "source": "/course-2",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/course-2/",
-      "destination": "/",
+      "destination": "/course-2/",
       "permanent": false
     },
     {
