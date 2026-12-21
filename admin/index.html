@@ -53,7 +53,7 @@ li .acts button.soft{background:var(--ground)}li .acts button.soft:hover{backgro
   </div>
 
   <h1>Unpublished pages</h1>
-  <p class="lead">Pages that are live on amplify-course.com but not linked from the site. Copy a link to share it.</p>
+  <p class="lead">Pages that are live on amplify-course.com but not linked from the site.</p>
 
   <div class="bar">
     <button class="primary" data-copy-group="all">Copy all links</button>
@@ -83,8 +83,7 @@ for (const g of ["locked"]) {
     <li>
       <span class="t">${esc(p.title)}</span>
       <span class="acts">
-        <a class="btn soft" style="background:var(--ground)" href="${esc(p.path)}" target="_blank" rel="noopener">Open</a>
-        <button class="primary" data-copy="${esc(url(p))}">Copy link</button>
+        <a class="btn primary" href="${esc(p.path)}" target="_blank" rel="noopener">Open</a>
       </span>
       <span class="u">${esc(url(p))}</span>
       ${p.note ? `<span class="note">${esc(p.note)}</span>` : ""}
@@ -103,8 +102,6 @@ async function copy(text, msg) {
 }
 
 document.addEventListener("click", e => {
-  const one = e.target.closest("[data-copy]");
-  if (one) return copy(one.dataset.copy, "Link copied");
   const grp = e.target.closest("[data-copy-group]");
   if (!grp) return;
   const g = grp.dataset.copyGroup;
