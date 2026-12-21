@@ -658,14 +658,15 @@ details.faq:has(> summary:hover) { box-shadow: 0 12px 24px -14px rgba(11, 15, 26
 
 .card-tool h3 { margin-top: 2px; }
 
-.handson { border-color: var(--accent); }
+.handson { border-color: var(--accent); margin: 24px 0; }
+.handson > .btn.small { margin-top: 4px; }
 .ho-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0 14px; }
 .ho-step { margin: 0; }
 .ho-step h4 { margin: 0 0 4px; font-size: .95rem; }
 .ho-step p { margin: 0 0 8px; font-size: .9rem; }
 .ho-step .btn { display: inline-block; text-decoration: none; font-size: .85rem; }
 .ho-notes { margin-top: 14px; }
-.field-label { font-size: .8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 10px 0 4px; }
+.field-label { font-size: .8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 20px 0 6px; }
 details.faq.key { margin-top: 12px; }
 @media (max-width: 760px) { .ho-steps { grid-template-columns: 1fr; } }
 
