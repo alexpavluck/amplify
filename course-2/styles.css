@@ -126,7 +126,7 @@ main .section { scroll-margin-top: 24px; }
 main { max-width: 1060px; margin: 0 auto; padding: 0; }
 main:where(:not(.shell > main)) { max-width: 1060px; }
 .section h2 { margin: 0 0 6px; font-size: 1.5rem; letter-spacing: -.01em; }
-.section-lead { color: var(--muted); margin: 0 0 18px; max-width: 72ch; }
+.section-lead { color: var(--muted); margin: 0 0 18px; max-width: 36em; }
 .subhead { margin: 26px 0 10px; font-size: 1.05rem; }
 
 .card {
@@ -179,9 +179,9 @@ main:where(:not(.shell > main)) { max-width: 1060px; }
 .hero { padding: 42px 0 8px; }
 .hero h1, .hero h2 { font-size: 2.2rem; margin: 0 0 6px; letter-spacing: -.02em; }
 .hero-meta { margin: 0 0 14px; font-size: .88rem; color: var(--muted); }
-.lead { max-width: 74ch; font-size: 1.02rem; margin: 0 0 14px; }
+.lead { max-width: 36em; font-size: 1.02rem; margin: 0 0 14px; }
 .hero .chips { margin: 4px 0 14px; display: flex; gap: 8px; flex-wrap: wrap; }
-.hero-note { color: var(--muted); font-size: .88rem; max-width: 70ch; }
+.hero-note { color: var(--muted); font-size: .88rem; max-width: 38em; }
 
 /* ---------------- checklists ---------------- */
 .checklist-card { margin: 14px 0; }
@@ -556,7 +556,7 @@ details.faq p { margin: 0; padding: 0 16px 14px; color: var(--muted); }
 .seed > h3 { margin: 0 0 4px; font-size: 1.05rem; }
 .seed .card-step, .seed .seed-export { margin: 12px 0; }
 .seed-time { font-weight: 400; font-size: .8rem; color: var(--muted); margin-left: 6px; white-space: nowrap; }
-.seed-prompt { font-size: .86rem; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; white-space: pre-wrap; }
+.seed-prompt { font-size: .86rem; background: var(--bg); border-radius: 8px; padding: 10px 12px; white-space: pre-wrap; max-width: 36em; }
 .seed blockquote { margin: 6px 0 0; }
 .seed-field { display: grid; gap: 4px; margin: 12px 0 0; font-size: .84rem; font-weight: 600; min-width: 0; }
 .seed-field input, .seed-field textarea {
@@ -601,9 +601,10 @@ a { text-underline-offset: .2em; }
 .why-arrow .i, .ss-arrow .i { vertical-align: -.15em; }
 
 /* running-text measure */
-.card > p:not(.seed-prompt):not(.lab-prompt), .callout > p:not(.banned), .hint, .q-expl,
-.coach-feedback, .coach-suggestions, .flow-list, .red-list { max-width: 70ch; }
-details.faq p { max-width: calc(70ch + 32px); }
+/* about 75 characters a line: in Instrument Sans, ch is wider than an average letter, so measure in em */
+main p:not(.seed-prompt):not(.lab-prompt), main li, .hint, .q-expl,
+.coach-feedback, .coach-suggestions, .flow-list, .red-list { max-width: 36em; }
+details.faq p { max-width: calc(36em + 32px); }
 
 /* numbers: tabular figures */
 .score-chip, .meter-num, .meter-mini, .nav-checks, .ring-label, .checklist-head svg text, .ptcf-score,
@@ -667,7 +668,12 @@ details.faq:has(> summary:hover) { box-shadow: 0 12px 24px -14px rgba(11, 15, 26
 .ho-step .btn { display: inline-block; text-decoration: none; font-size: .85rem; }
 .ho-notes { margin-top: 14px; }
 .field-label { font-size: .8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 20px 0 6px; }
-details.faq.key { margin-top: 12px; }
+/* the answer key sits inside the hands-on card: a flat row under a hairline, not a second card */
+details.faq.key { margin: 14px 0 0; background: none; border: 0; border-top: 1px solid var(--border); border-radius: 0; box-shadow: none; transform: none; }
+details.faq.key summary { padding-left: 0; padding-right: 28px; }
+details.faq.key > :not(summary) { padding-left: 0; }
+details.faq.key:has(> summary:hover), details.faq.key:has(> summary:active) { box-shadow: none; transform: none; }
+details.faq.key > ul.plain-list { padding-left: 1.1em; margin-bottom: 4px; }
 @media (max-width: 760px) { .ho-steps { grid-template-columns: 1fr; } }
 
 .safe-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 18px; }
@@ -675,11 +681,12 @@ details.faq.key { margin-top: 12px; }
 .safe-grid p { margin: 0; font-size: .9rem; color: var(--muted); }
 @media (max-width: 760px) { .safe-grid { grid-template-columns: 1fr; } }
 
-.anatomy { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
-.anatomy > div { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+.anatomy { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px 18px; margin-top: 14px; }
+/* four columns under a hairline, not four cards inside the card */
+.anatomy > div { border-top: 2px solid var(--border); padding: 10px 0 0; }
 .anatomy b { display: block; font-size: .88rem; margin-bottom: 2px; }
 .anatomy span { font-size: .84rem; color: var(--muted); }
-@media (max-width: 760px) { .anatomy { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .anatomy { grid-template-columns: 1fr 1fr; gap: 14px 18px; } }
 
 .sb-route { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 14px; }
 .sb-route h4 { margin: 0 0 8px; }
