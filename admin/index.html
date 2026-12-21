@@ -53,21 +53,16 @@ li .acts button.soft{background:var(--ground)}li .acts button.soft:hover{backgro
   </div>
 
   <h1>Unpublished pages</h1>
-  <p class="lead">Pages that are live on amplify-course.com but not linked from the site. Copy a link to share it, or copy them all at once.</p>
+  <p class="lead">Pages that are live on amplify-course.com but not linked from the site. Copy a link to share it.</p>
 
   <div class="bar">
     <button class="primary" data-copy-group="all">Copy all links</button>
-    <button class="soft" data-copy-group="locked">Copy instructor links</button>
-    <button class="soft" data-copy-group="open">Copy unlisted links</button>
   </div>
 
   <h2>Instructor preview</h2>
   <p class="hint">These ask for the instructor password. Whoever you share them with needs the password too: any username works.</p>
   <ul id="locked"></ul>
 
-  <h2>Unlisted</h2>
-  <p class="hint">Anyone with the link can open these. Nothing on the site points to them.</p>
-  <ul id="open"></ul>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -75,20 +70,15 @@ li .acts button.soft{background:var(--ground)}li .acts button.soft:hover{backgro
 // Keep this list up to date when a page is added, published or retired.
 // group: "locked" = behind the instructor password (middleware.js); "open" = public but unlinked.
 const PAGES = [
-  { group: "locked", title: "Session 2 · Chat vs agents and prompts to skills", path: "/course-2/",
-    note: "Right now this address sends visitors to the homepage (redirect in vercel.json). Share the slides below instead until it's ready." },
+  { group: "locked", title: "Session 2 · Interactive session: chat vs agents and prompts to skills", path: "/course-2/" },
   { group: "locked", title: "Session 2 slides", path: "/course-2/slides/" },
-  { group: "locked", title: "Session 2 slides · PDF (English)", path: "/course-2/slides/session-2-slides-en.pdf" },
-  { group: "locked", title: "Session 2 slides · PDF (French)", path: "/course-2/slides/session-2-slides-fr.pdf" },
-  { group: "open", title: "Africa country selection tool", path: "/country-selection/" },
-  { group: "open", title: "Programme Data Academy (ESPEN MCP)", path: "/shortcourses/choose-visual/full/espen-mcp-academy.html" },
 ];
 
 const ORIGIN = "https://amplify-course.com";
 const url = p => ORIGIN + p.path;
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-for (const g of ["locked", "open"]) {
+for (const g of ["locked"]) {
   document.getElementById(g).innerHTML = PAGES.filter(p => p.group === g).map((p, i) => `
     <li>
       <span class="t">${esc(p.title)}</span>
