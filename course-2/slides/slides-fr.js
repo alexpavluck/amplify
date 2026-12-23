@@ -378,7 +378,7 @@ window.SLIDES_FR = {
  "k375": "Laissez-le travailler",
  "k376": "Pendant ce temps, passez à la diapositive suivante et installez le skill.",
  "k377": "Le prompt : le même pour les deux tours",
- "k378": "« Crée un site web d’une page pour le ministère de la Santé de [votre pays]. Il s’adresse au public et aux équipes de santé des districts. Présente le rôle du ministère, le programme MTN, la prochaine campagne de DMM et les contacts. Si tu ne connais pas une information, mets un texte provisoire bien visible. Indique “Brouillon d’exercice” sur la page et n’utilise pas de logo officiel. Enregistre le tout en un seul fichier HTML dans ce dossier. »",
+ "k378": "« Crée un site web d’une page pour le ministère de la Santé de [votre pays]. Il s’adresse au public et aux équipes de santé des districts. Présente le rôle du ministère, le programme MTN, la prochaine campagne de DMM et les contacts. Le site doit marquer les esprits, évoquer clairement [votre pays] et se lire facilement sur un téléphone. Si tu ne connais pas une information, mets un texte provisoire bien visible. Indique “Brouillon d’exercice” sur la page et n’utilise pas de logo officiel. Enregistre le tout en un seul fichier HTML dans ce dossier. »",
  "k379": "Exercice uniquement : ne publiez pas cette page. Elle ressemblerait à un site officiel du ministère.",
  "k380": "<b>Notes</b>Prévoyez 3 minutes, puis continuez pendant la création du site. Collez le prompt dans le chat de Meet. L’ordre compte : une fois Impeccable installé, Claude peut l’utiliser de lui-même pour toute tâche de design, et il n’y aurait plus de vraie version « sans ». Les personnes qui l’ont déjà doivent le désactiver pour ce tour. Rappelez de ne mettre ni contacts réels ni chiffres non publiés dans le prompt.",
  "k381": "Pratique · Installer le skill",
@@ -401,7 +401,7 @@ window.SLIDES_FR = {
  "k398": "Lancez-y une nouvelle tâche Cowork",
  "k399": "Tapez /, choisissez <b style=\"display:inline;font-size:inherit\">impeccable</b>, puis collez le même prompt.",
  "k400": "Répondez à ses questions",
- "k401": "Il demande à qui s’adresse le site et quelle direction vous préférez. C’est le skill qui travaille.",
+ "k401": "Choisissez la direction la plus audacieuse qui reste facile à lire. Trop sage ? Tapez <b style=\"display:inline;font-size:inherit\">/impeccable bolder</b>.",
  "k402": "Ouvrez les deux pages côte à côte",
  "k403": "Double-cliquez sur chaque fichier HTML pour l’ouvrir dans votre navigateur.",
  "k404": "Comparez les deux",
@@ -410,5 +410,5 @@ window.SLIDES_FR = {
  "k407": "L’un des deux a-t-il <b>inventé une information</b> ? Un beau design donne l’air vrai à un chiffre faux.",
  "k408": "La différence valait-elle <b>le temps supplémentaire</b> ?",
  "k409": "<b>Publiez les deux captures d’écran sur Slack</b> et laissez vos collègues deviner laquelle a utilisé le skill.",
- "k410": "<b>Notes</b>Prévoyez 6 minutes : faites lancer le tour 2 à tout le monde, puis montrez votre propre paire et continuez, même si les leurs ne sont pas terminés. Même prompt, même Claude : seul le skill a changé. Le tour 2 est plus long, car le skill pose des questions et vérifie son travail. Il peut aussi demander une fois s’il peut partager des données d’utilisation anonymes ; vous pouvez refuser. Préparez votre propre paire de sites à montrer au cas où la création serait lente, et laissez finir après la session : cela compte pour l’étape 4 des devoirs, « Essayez un skill emprunté ». Terminez par la transition : quelqu’un a mis par écrit ce qu’il sait du design, et tout le monde peut s’en servir. Que savez-vous qui mérite d’être écrit ?"
+ "k410": "<b>Notes</b>Prévoyez 6 minutes : faites lancer le tour 2 à tout le monde, puis montrez votre propre paire et continuez, même si les leurs ne sont pas terminés. Même prompt, même Claude : ce qui change, c’est le skill, et les choix qu’il vous demande de faire. Les résultats varient : certaines paires se ressembleront plus que d’autres. Le tour 2 est plus long, car le skill pose des questions et vérifie son travail. Il peut aussi demander une fois s’il peut partager des données d’utilisation anonymes ; vous pouvez refuser. Préparez votre propre paire de sites à montrer au cas où la création serait lente, et laissez finir après la session : cela compte pour l’étape 4 des devoirs, « Essayez un skill emprunté ». Terminez par la transition : quelqu’un a mis par écrit ce qu’il sait du design, et tout le monde peut s’en servir. Que savez-vous qui mérite d’être écrit ?"
 };
