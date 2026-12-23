@@ -32,14 +32,17 @@ button:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(--
 h2{font-size:1.25rem;letter-spacing:-.015em;font-weight:600;margin:2.5rem 0 .35rem}
 .hint{font-size:.9375rem;color:var(--ink-2);margin:0 0 1rem;max-width:44em}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
-li{background:var(--muted);border-radius:12px;padding:1rem 1.15rem;display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;align-items:center}
 .t{font-weight:600;letter-spacing:-.01em}
 .u{font-size:.875rem;color:var(--ink-2);word-break:break-all}
 .note{grid-column:1/-1;font-size:.875rem;color:#8A6400;background:#FBF0C8;border-radius:6px;padding:.4rem .6rem}
 .acts{display:flex;gap:.4rem;grid-row:span 2}
 .acts .btn,.acts button{padding:.55rem .8rem;font-size:.875rem}
 li .acts button.soft{background:var(--ground)}li .acts button.soft:hover{background:var(--tile)}
-@media (max-width:560px){li{grid-template-columns:1fr}.acts{grid-row:auto}}
+/* One session = slides first, then its interactive page indented underneath */
+.sess+.sess{margin-top:1rem}
+.sess>ul{margin:.5rem 0 0 1.1rem;padding-left:1.1rem;border-left:2px solid var(--line);gap:.5rem}
+.row{background:var(--muted);border-radius:12px;padding:1rem 1.15rem;display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;align-items:center}
+@media (max-width:560px){.sess>ul{margin-left:.4rem;padding-left:.7rem}.row{grid-template-columns:1fr}.acts{grid-row:auto}}
 </style>
 </head>
 <body>
@@ -61,27 +64,34 @@ li .acts button.soft{background:var(--ground)}li .acts button.soft:hover{backgro
 
 <script>
 // Keep this list up to date when a page is added, published or retired.
-// group: "locked" = behind the instructor password (middleware.js); "open" = public but unlinked.
-const PAGES = [
-  { group: "locked", title: "Session 2 · Interactive session: chat vs agents and prompts to skills", path: "/course-2/" },
-  { group: "locked", title: "Session 2 slides", path: "/course-2/slides/" },
+// All of these are behind the instructor password (middleware.js).
+// Each session shows its slides first, with the interactive session indented underneath, whatever the order here.
+const SESSIONS = [
+  {
+    slides: { title: "Session 2 slides", path: "/course-2/slides/" },
+    interactive: { title: "Session 2 · Interactive session: chat vs agents and prompts to skills", path: "/course-2/" },
+  },
 ];
 
 const ORIGIN = "https://amplify-course.com";
 const url = p => ORIGIN + p.path;
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-for (const g of ["locked"]) {
-  document.getElementById(g).innerHTML = PAGES.filter(p => p.group === g).map((p, i) => `
-    <li>
-      <span class="t">${esc(p.title)}</span>
-      <span class="acts">
-        <a class="btn primary" href="${esc(p.path)}" target="_blank" rel="noopener">Open</a>
-      </span>
-      <span class="u">${esc(url(p))}</span>
-      ${p.note ? `<span class="note">${esc(p.note)}</span>` : ""}
+const row = p => `
+      <div class="row">
+        <span class="t">${esc(p.title)}</span>
+        <span class="acts">
+          <a class="btn primary" href="${esc(p.path)}" target="_blank" rel="noopener">Open</a>
+        </span>
+        <span class="u">${esc(url(p))}</span>
+        ${p.note ? `<span class="note">${esc(p.note)}</span>` : ""}
+      </div>`;
+
+document.getElementById("locked").innerHTML = SESSIONS.map(({ slides, interactive }) => `
+    <li class="sess">
+      ${slides ? row(slides) : ""}
+      ${!interactive ? "" : slides ? `<ul><li class="sess">${row(interactive)}</li></ul>` : row(interactive)}
     </li>`).join("");
-}
 
 </script>
 </body>
