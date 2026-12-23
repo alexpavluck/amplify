@@ -68,6 +68,11 @@
     <span class="chip chip-accent" data-i18n="hero.chip.count">Class 2 of 8</span>
   </div>
   <p class="hero-note" data-i18n="hero.note">This page is part of the course. Run the same task in chat and with an agent, pass the two skill checks, build your first skill, and sharpen your project. Your answers are saved in this browser only. At the end, download your session file for Slack.</p>
+  <ul class="when-key">
+    <li><span class="when w-c" data-i18n="tag.class">In class</span> <span data-i18n="key.class">Do it live during the session</span></li>
+    <li><span class="when w-h" data-i18n="tag.home">Homework</span> <span data-i18n="key.home">Finish it before Session 3</span></li>
+    <li><span class="when w-o" data-i18n="tag.opt">Optional</span> <span data-i18n="key.opt">Extra practice if you want more</span></li>
+  </ul>
 </section>
 
 <!-- ============================ 1 · CHAT VS AGENTS ============================ -->
@@ -134,7 +139,7 @@
 
   <!-- hands-on -->
   <div class="card handson" id="handson">
-    <h3 data-i18n="ho.t">Hands-on: run the same task in chat, then in Cowork</h3>
+    <h3><span data-i18n="ho.t">Hands-on: run the same task in chat, then in Cowork</span> <span class="when w-c" data-i18n="tag.class">In class</span></h3>
     <p class="hint" data-i18n="ho.hint">About 12 minutes. The practice files are 12 made-up district reports: every name and number is invented, so they are safe to use with any AI tool.</p>
     <div class="ho-steps">
       <div class="card-step ho-step"><span class="step-n">1</span>
@@ -175,8 +180,10 @@
 
   <!-- real data: ESPEN Portal -->
   <div class="card handson" id="espen">
-    <h3 data-i18n="es.t">Now with real data: three years of oncho coverage from the ESPEN Portal</h3>
+    <h3><span data-i18n="es.t">Now with real data: three years of oncho coverage from the ESPEN Portal</span> <span class="when w-o" data-i18n="tag.opt">Optional</span></h3>
     <p class="hint" data-i18n="es.hint">About 15 minutes. ESPEN data is public and reported by implementation unit (IU), with no personal data, so it is safe to use with AI. Choose your own country if onchocerciasis is endemic there; otherwise use Cameroon.</p>
+    <details class="fold">
+      <summary data-i18n="es.open">Show the exercise</summary>
     <ol class="steps-list">
       <li data-i18n="es.s1">Make a new folder on your desktop called ESPEN-oncho.</li>
       <li data-i18n="es.s2">Go to espen.afro.who.int, open Maps &amp; data, then Country Maps and Data, and choose your country.</li>
@@ -200,6 +207,7 @@
       <label class="seed-field"><span data-i18n="es.r">What did you find, and what did you have to check or correct?</span><textarea rows="4" data-r="espen"></textarea></label>
     </div>
     <p class="hint" data-i18n="es.note">Recent years may still be incomplete on the Portal. If a year is missing for your country, use 2021 instead and say so in the prompt.</p>
+    </details>
   </div>
 
   <div class="grid2">
@@ -266,7 +274,7 @@
     </div>
     <div class="card card-step card-agent"><span class="step-n">+</span>
       <h3 data-i18n="sk.w3.t">Build your own</h3>
-      <p data-i18n="sk.w3.d">Take the prompt you refined since Session 1 and turn it into a skill, with Claude’s help or with the builder below. Then test it on a new case.</p>
+      <p data-i18n="sk.w3.d">Take the prompt you refined since Session 1 and let Claude turn it into a skill, in the skill builder below. Then test it on a new case.</p>
     </div>
   </div>
 
@@ -279,7 +287,7 @@
         <li data-i18n="sk.add.3">Make sure the skill is turned on.</li>
         <li data-i18n="sk.add.4">Try it: type / in a new chat, or simply ask for the task.</li>
       </ol>
-      <p class="hint" data-i18n="sk.add.note">Skills you upload stay private to you until you share them. Menu names can change between app versions: if you cannot find these, search the app’s settings for “Skills”.</p>
+      <p class="hint" data-i18n="sk.add.note">In newer versions, open Plugins in the sidebar instead, then click Add and Upload plugin. Skills you upload stay private to you until you share them.</p>
     </div>
     <div class="card card-red">
       <h3 data-i18n="sk.check.t">Before you install someone else’s skill</h3>
@@ -295,21 +303,87 @@
 
   <div class="quiz" id="quiz-borrow" data-quiz="borrow"></div>
 
+  <!-- breakout 1: the same website without and with a borrowed skill (slides 20-23) -->
+  <div class="card handson" id="lab">
+    <h3><span data-i18n="lab.t">Breakout 1: build one website twice, without and with a borrowed skill</span> <span class="when w-c" data-i18n="tag.class">In class</span></h3>
+    <p class="hint" data-i18n="lab.hint">About 15 minutes: we install the skill together, then you build in the breakout. The skill is Impeccable, a free design skill by Paul Bakaus. It downloads and runs a small helper program, so use a new empty folder and public information only. On a ministry computer, ask IT first.</p>
+    <div class="ho-steps">
+      <div class="card-step ho-step"><span class="step-n">1</span>
+        <h4 data-i18n="lab.1.t">Install Impeccable · together</h4>
+        <ol class="steps-list">
+          <li data-i18n="lab.1.a">In the desktop app, open Customize, then Plugins.</li>
+          <li data-i18n="lab.1.b">Click Add, then Add marketplace, then Add from a repository.</li>
+          <li data-i18n="lab.1.c">Paste pbakaus/impeccable, then find Impeccable in the list and click Add.</li>
+          <li data-i18n="lab.1.d">Start a new Cowork task and type / to check that impeccable is there.</li>
+        </ol>
+        <button class="btn small" type="button" id="lab-copy-repo" data-i18n="lab.1.copy">Copy pbakaus/impeccable</button>
+      </div>
+      <div class="card-step ho-step"><span class="step-n">2</span>
+        <h4 data-i18n="lab.2.t">Round 1, without · 3 min</h4>
+        <ol class="steps-list">
+          <li data-i18n="lab.2.a">Make an empty folder called site-without.</li>
+          <li data-i18n="lab.2.b">Start a Cowork task in it and paste the round 1 prompt.</li>
+          <li data-i18n="lab.2.c">Do not wait for it to finish: go to round 2.</li>
+        </ol>
+      </div>
+      <div class="card-step ho-step"><span class="step-n">3</span>
+        <h4 data-i18n="lab.3.t">Round 2, with · 6 min</h4>
+        <ol class="steps-list">
+          <li data-i18n="lab.3.a">Make a second empty folder called site-with.</li>
+          <li data-i18n="lab.3.b">Start a new Cowork task in it, type /, pick impeccable and paste the round 2 prompt.</li>
+          <li data-i18n="lab.3.c">Answer its questions. Pick the boldest direction that is still easy to read. Too plain? Type /impeccable bolder.</li>
+        </ol>
+      </div>
+    </div>
+    <label class="seed-field lab-country"><span data-i18n="lab.country">Your country</span><input type="text" data-r="country" autocomplete="country-name"></label>
+    <p class="field-label" data-i18n="lab.prompt.l">The prompt</p>
+    <p class="seed-prompt" id="lab-prompt"></p>
+    <div class="sb-actions">
+      <button class="btn small" type="button" id="lab-copy-1" data-i18n="lab.copy1">Copy for round 1</button>
+      <button class="btn small" type="button" id="lab-copy-2" data-i18n="lab.copy2">Copy for round 2</button>
+    </div>
+    <p class="hint" data-i18n="lab.copy.note">Round 1 adds one line: “Do not use any skills for this task.” Without it, Claude may use Impeccable by itself and you would have nothing to compare.</p>
+    <div class="grid2 es-check">
+      <div>
+        <strong data-i18n="lab.c.t">Open both pages and compare</strong>
+        <ul class="plain-list">
+          <li data-i18n="lab.c1">Where would a district health officer find their way faster?</li>
+          <li data-i18n="lab.c2">Which one looks like your country’s ministry, and which could be anyone’s?</li>
+          <li data-i18n="lab.c3">Did either one invent a fact?</li>
+          <li data-i18n="lab.c4">Was the difference worth the extra time?</li>
+        </ul>
+      </div>
+      <label class="seed-field"><span data-i18n="lab.r">What did the skill change, and was it worth it?</span><textarea rows="4" data-r="lab"></textarea></label>
+    </div>
+    <p class="lab-warn" data-i18n="lab.warn">Practice only: do not publish either page. It would look like an official ministry site.</p>
+    <p class="hint" data-i18n="lab.stuck">Not finished? Complete it at home: it counts as homework step 4. If you cannot see Add marketplace, menus differ by version and workspace: ask on Slack.</p>
+  </div>
+
+  <!-- worked example: P-T-C-F-I next to the finished file; rows are filled from SKILL_EXAMPLE in app.js -->
+  <div class="card" id="worked">
+    <h3><span data-i18n="wx.t">A worked example: the Session 1 coverage prompt, saved as a skill</span> <span class="when w-c" data-i18n="tag.class">In class</span></h3>
+    <p class="hint" data-i18n="wx.d">Nothing here is new: it is P-T-C-F-I with a name and a description on top. Read it once before you build your own.</p>
+    <div class="wx" id="wx-rows"></div>
+  </div>
+
   <!-- skill builder -->
   <div class="card sb-card" id="builder">
-    <h3 data-i18n="sb.t">Skill builder: turn your prompt into a skill</h3>
-    <p class="hint" data-i18n="sb.hint">Two ways to get there. Let Claude interview you and write the skill, or fill the five boxes yourself. Either way, you end up with a SKILL.md to check, test and upload.</p>
+    <h3><span data-i18n="sb.t">Skill builder: turn your prompt into a skill</span> <span class="when w-h" data-i18n="tag.home">Homework</span></h3>
+    <p class="hint" data-i18n="sb.hint">Start with Way A: Claude asks you questions and writes the skill for you. You end up with a SKILL.md to check, test and upload.</p>
 
     <div class="sb-route">
-      <h4 data-i18n="sb.a.t">Way A · Let Claude build it</h4>
+      <h4 data-i18n="sb.a.t">Start here: let Claude build it (Way A)</h4>
       <label class="seed-field"><span data-i18n="sb.a.l">Paste the prompt you have refined (from Session 1 or your own work)</span><textarea rows="4" data-sb="source"></textarea></label>
       <p class="seed-prompt" id="sb-ask"></p>
       <button class="btn small" type="button" id="sb-ask-copy" data-i18n="copy">Copy prompt</button>
-      <p class="hint" data-i18n="sb.a.note">Run it in your AMPLIFY project. In Chat, Claude can save the finished skill for you; otherwise paste the SKILL.md it writes into Way B to package it.</p>
+      <p class="hint" data-i18n="sb.a.note">Run it in your AMPLIFY project and answer its questions. If Claude offers to save the skill to your account, accept. Then paste the SKILL.md it wrote below, so your instructor can see it.</p>
+      <label class="seed-field"><span data-i18n="sb.a.md">Paste the finished SKILL.md from Claude</span><textarea rows="5" data-sb="md"></textarea></label>
+      <p class="hint" id="sb-md-status"></p>
+      <button class="btn small" type="button" id="sb-a-zip" data-i18n="sb.a.zip">Not saved in Claude yet? Download it as a ZIP to upload</button>
     </div>
 
-    <div class="sb-route">
-      <h4 data-i18n="sb.b.t">Way B · Fill the builder</h4>
+    <details class="sb-route fold" id="sb-wayb">
+      <summary data-i18n="sb.b.open">Prefer to fill in a form? Use the builder (Way B)</summary>
       <div class="sb-grid">
         <div class="sb-form">
           <label class="seed-field"><span data-i18n="sb.f.name">Name</span><input type="text" data-sb="name" data-i18n-ph="sb.f.name.ph" placeholder="e.g. mda-coverage-summary"><small class="sb-msg" id="sb-name-msg"></small></label>
@@ -334,11 +408,21 @@
           <p class="hint" id="sb-status"></p>
         </div>
       </div>
-    </div>
+    </details>
 
     <div class="sb-route">
       <h4 data-i18n="sb.test.t">Then test it on a new case</h4>
       <p class="hint" data-i18n="sb.test.d">Upload it, open a new chat, and run it on data it has not seen. Note what it got wrong and what you changed in the skill. A skill that has only seen one example has not been tested.</p>
+      <div class="fix">
+        <strong data-i18n="fix.t">If it goes wrong</strong>
+        <dl>
+          <div><dt data-i18n="fix.1.p">Claude didn’t use the skill</dt><dd data-i18n="fix.1.f">Rewrite the description with the words you type when you ask. Or call it with /.</dd></div>
+          <div><dt data-i18n="fix.2.p">The format or tone is wrong</dt><dd data-i18n="fix.2.f">Add one example of good output.</dd></div>
+          <div><dt data-i18n="fix.3.p">It skipped a step or did extra work</dt><dd data-i18n="fix.3.f">Make that step more precise, or write what not to do.</dd></div>
+          <div><dt data-i18n="fix.4.p">A number was wrong</dt><dd data-i18n="fix.4.f">Add a check: compare the totals with the source files.</dd></div>
+        </dl>
+        <p class="hint" data-i18n="fix.d">Change one thing at a time. Save or upload the new version, then test again in a new chat.</p>
+      </div>
       <label class="seed-field"><span data-i18n="sb.test.l">What happened, and what did you fix?</span><textarea rows="3" data-sb="test"></textarea></label>
     </div>
   </div>
@@ -372,7 +456,7 @@
 <!-- ============================ 3 · YOUR PROJECT ============================ -->
 <section id="project" class="section">
   <h2 data-i18n="project.h2">3 · Your project: sharpen it, then find what repeats</h2>
-  <p class="section-lead" data-i18n="project.lead">About 15 minutes in the breakout. Use AI to question your project statement until it is sharper than the version you posted, then separate the steps that repeat from the ones you do once. One repeating step becomes your first skill.</p>
+  <p class="section-lead" data-i18n="project.lead">About 15 minutes in breakout 2. Use AI to question your project statement until it is sharper than the version you posted, then separate the steps that repeat from the ones you do once. One repeating step becomes your first skill.</p>
 
   <div class="seed">
     <div class="card card-step"><span class="step-n">0</span>
@@ -383,7 +467,7 @@
     </div>
 
     <div class="card card-step"><span class="step-n">1</span>
-      <h3><span data-i18n="pj.s1.t">Let AI question it</span> <span class="seed-time" data-i18n="pj.s1.time">about 7 min</span></h3>
+      <h3><span data-i18n="pj.s1.t">Let AI question it</span> <span class="seed-time" data-i18n="pj.s1.time">about 7 min</span> <span class="when w-c" data-i18n="tag.class">In class</span></h3>
       <label class="seed-field"><span data-i18n="pj.v1">Your project statement, version 1</span><textarea rows="3" data-pj="v1"></textarea></label>
       <p class="seed-prompt" id="pj-prompt"></p>
       <button class="btn small" type="button" id="pj-copy" data-i18n="copy">Copy prompt</button>
@@ -393,7 +477,7 @@
     </div>
 
     <div class="card card-step"><span class="step-n">2</span>
-      <h3><span data-i18n="pj.s2.t">Split the task</span> <span class="seed-time" data-i18n="pj.s2.time">about 5 min</span></h3>
+      <h3><span data-i18n="pj.s2.t">Split the task</span> <span class="seed-time" data-i18n="pj.s2.time">about 5 min</span> <span class="when w-c" data-i18n="tag.class">In class</span></h3>
       <p data-i18n="pj.s2.d">List the steps it takes to produce your output. Mark each one: does it repeat, or do you do it once?</p>
       <div class="sorter-add">
         <input type="text" id="pj-step-in" data-i18n-ph="pj.s2.ph" placeholder="e.g. Clean each district’s Excel file">
@@ -404,14 +488,14 @@
     </div>
 
     <div class="card card-step"><span class="step-n">3</span>
-      <h3><span data-i18n="pj.s3.t">Choose one</span> <span class="seed-time" data-i18n="pj.s3.time">about 3 min</span></h3>
+      <h3><span data-i18n="pj.s3.t">Choose one</span> <span class="seed-time" data-i18n="pj.s3.time">about 3 min</span> <span class="when w-c" data-i18n="tag.class">In class</span></h3>
       <p data-i18n="pj.s3.d">Pick one repeating step: small, frequent and easy to check makes a good first skill. That is your homework.</p>
       <div class="pick-list" id="pj-pick"></div>
       <button class="btn small" type="button" id="pj-to-builder" data-i18n="pj.s3.btn">Start a skill from this step</button>
     </div>
 
     <div class="card seed-export" id="export">
-      <h3 data-i18n="ex.t">Download your session file</h3>
+      <h3><span data-i18n="ex.t">Download your session file</span> <span class="when w-h" data-i18n="tag.home">Homework</span></h3>
       <p data-i18n="ex.d">Your instructors review this file and give you feedback on Slack. It shows what you found in the hands-on, the skill you drafted, your sharpened statement and the step you chose.</p>
       <ul class="seed-status" id="ex-status"></ul>
       <label class="seed-field seed-name"><span data-i18n="ex.name">Your name</span><input type="text" data-pj="name" autocomplete="name" data-i18n-ph="ex.name.ph" placeholder="First and last name"></label>
@@ -441,7 +525,7 @@
     </div>
     <div class="card card-hw"><span class="step-n">4</span>
       <h3 data-i18n="hw.4.t">Try a borrowed skill</h3>
-      <p data-i18n="hw.4.d">A built-in one, such as Excel or PowerPoint, or one shared on Slack, on something you need this fortnight.</p>
+      <p data-i18n="hw.4.d">Finish the website exercise with Impeccable, or try a built-in skill, such as Excel or PowerPoint, or one shared on Slack, on something you need this fortnight.</p>
     </div>
   </div>
   <p class="hint homework-note" data-i18n="hw.note">Submit in your private channel as FirstNameLastName_Assignment2, with the session file from this page and your skill ZIP. Homework is required to stay in the course.</p>

@@ -66,6 +66,18 @@ en: {
   "rep.espen": "Real data from ESPEN: what you found and checked",
   "rep.foot": "Post this file in your private Slack channel as FirstNameLastName_Assignment2, with your skill ZIP.",
   "rep.completed": "completed",
+  "lab.prompt": "Build a one-page website for the Ministry of Health of {c}. It is for the public and for district health teams. Include what the ministry does, the NTD programme, the next MDA campaign and how to contact us. Make it memorable and unmistakably {c}, and easy to read on a phone. Where you don’t know a fact, write a clear placeholder. Label the page ‘Practice draft’ and do not use official logos. Save it as one HTML file in this folder.",
+  "sb.md.need": "It should start with a name and a description, between two lines of ---.",
+  "sb.md.ok": "Looks complete: {s}",
+  "lab.noskill": "Do not use any skills for this task.",
+  "lab.country.empty": "[your country]",
+  "wx.name": "Name",
+  "wx.desc": "Description",
+  "wx.desc.d": "When to use it: the trigger",
+  "wx.pc": "Who Claude is, and for whom",
+  "wx.tf": "The numbered steps and the output",
+  "wx.i": "The checks it must always run",
+  "rep.lab": "Breakout 1: what the borrowed skill changed",
 },
 fr: {
   "brand.title": "AMPLIFY 2027",
@@ -178,13 +190,13 @@ fr: {
   "sk.w2.t": "En emprunter un créé par d’autres",
   "sk.w2.d": "Skills intégrés pour Word, Excel, PowerPoint et PDF ; skills partagés dans l’espace AMPLIFY ; bibliothèques publiques. Lisez avant d’installer.",
   "sk.w3.t": "Créer le vôtre",
-  "sk.w3.d": "Prenez le prompt que vous affinez depuis la session 1 et transformez-le en skill, avec l’aide de Claude ou avec le générateur ci-dessous. Puis testez-le sur un nouveau cas.",
+  "sk.w3.d": "Prenez le prompt que vous affinez depuis la session 1 et laissez Claude en faire un skill, dans le générateur ci-dessous. Puis testez-le sur un nouveau cas.",
   "sk.add.t": "Ajouter un skill dans l’application de bureau",
   "sk.add.1": "Ouvrez Personnaliser, puis Skills.",
   "sk.add.2": "Cliquez sur +, puis téléversez le ZIP. Le ZIP contient un dossier qui porte le nom du skill, avec SKILL.md à l’intérieur.",
   "sk.add.3": "Vérifiez que le skill est activé.",
   "sk.add.4": "Essayez-le : tapez / dans une nouvelle conversation, ou demandez simplement la tâche.",
-  "sk.add.note": "Les skills que vous téléversez restent privés jusqu’à ce que vous les partagiez. Les noms des menus peuvent changer d’une version à l’autre : si vous ne les trouvez pas, cherchez « Skills » dans les réglages de l’application.",
+  "sk.add.note": "Dans les versions récentes, ouvrez plutôt Plugins dans la barre latérale, puis cliquez sur Add et Upload plugin. Les skills que vous téléversez restent privés jusqu’à ce que vous les partagiez.",
   "sk.check.t": "Avant d’installer le skill de quelqu’un d’autre",
   "sk.check.1": "Qui l’a créé ? Préférez des sources de confiance.",
   "sk.check.2": "Lisez le SKILL.md. C’est du texte simple : vous voyez chaque instruction que Claude suivra.",
@@ -192,11 +204,10 @@ fr: {
   "sk.check.4": "Testez-le sur des copies avant de l’utiliser sur un vrai travail.",
   "sk.check.src": "Bibliothèque publique d’exemples : github.com/anthropics/skills",
   "sb.t": "Générateur de skills : transformez votre prompt en skill",
-  "sb.hint": "Deux façons d’y arriver. Laissez Claude vous interroger et rédiger le skill, ou remplissez vous-même les cinq cases. Dans les deux cas, vous obtenez un SKILL.md à vérifier, tester et téléverser.",
-  "sb.a.t": "Façon A · Laissez Claude le créer",
+  "sb.hint": "Commencez par la façon A : Claude vous pose des questions et rédige le skill pour vous. Vous obtenez un SKILL.md à vérifier, tester et téléverser.",
+  "sb.a.t": "Commencez ici : laissez Claude le créer (façon A)",
   "sb.a.l": "Collez le prompt que vous avez affiné (de la session 1 ou de votre travail)",
-  "sb.a.note": "Lancez-le dans votre projet AMPLIFY. En Chat, Claude peut enregistrer le skill terminé pour vous ; sinon, collez le SKILL.md qu’il rédige dans la façon B pour le mettre en forme.",
-  "sb.b.t": "Façon B · Remplissez le générateur",
+  "sb.a.note": "Lancez-le dans votre projet AMPLIFY et répondez à ses questions. Si Claude propose d’enregistrer le skill dans votre compte, acceptez. Collez ensuite ci-dessous le SKILL.md qu’il a rédigé, pour que votre formateur·rice puisse le voir.",
   "sb.f.name": "Nom", "sb.f.name.ph": "ex. mda-coverage-summary",
   "sb.f.desc": "Description : quand Claude doit-il l’utiliser ?",
   "sb.f.desc.ph": "À utiliser quand l’utilisateur partage des rapports de traitement DMM des districts et veut une synthèse de couverture pour une revue.",
@@ -226,7 +237,7 @@ fr: {
   "ro.rule.d": "Si vous avez donné deux fois les mêmes instructions à Claude, la troisième fois devrait être un skill. L’exemple ci-dessus est un rapport annuel de couverture FL ; dans la section suivante, vous triez les étapes de votre propre projet.",
 
   "project.h2": "3 · Votre projet : affûtez-le, puis trouvez ce qui se répète",
-  "project.lead": "Environ 15 minutes en sous-groupe. Demandez à l’IA d’interroger votre énoncé de projet jusqu’à ce qu’il soit plus précis que la version publiée, puis séparez les étapes qui se répètent de celles qui ne se font qu’une fois. Une étape qui se répète deviendra votre premier skill.",
+  "project.lead": "Environ 15 minutes dans l’atelier 2. Demandez à l’IA d’interroger votre énoncé de projet jusqu’à ce qu’il soit plus précis que la version publiée, puis séparez les étapes qui se répètent de celles qui ne se font qu’une fois. Une étape qui se répète devient votre premier skill.",
   "pj.s0.t": "Reprenez votre énoncé de la session 1",
   "pj.s0.d": "Chargez le fichier de projet téléchargé en session 1, ou collez votre énoncé dans la case ci-dessous.",
   "pj.s0.btn": "Charger mon fichier de projet de la session 1",
@@ -254,7 +265,7 @@ fr: {
   "hw.1.t": "Publiez la version 2 de votre énoncé", "hw.1.d": "L’énoncé affûté pendant l’atelier, et une ligne sur ce qui a changé depuis la version 1.",
   "hw.2.t": "Créez votre premier skill", "hw.2.d": "À partir de l’étape qui se répète que vous avez choisie. Testez-le sur un nouveau cas et notez ce que vous avez dû corriger.",
   "hw.3.t": "Confiez une tâche à un agent", "hw.3.d": "Une vraie tâche en plusieurs étapes dans Cowork, sur des copies. Notez le temps passé et ce que vous avez vérifié.",
-  "hw.4.t": "Essayez un skill emprunté", "hw.4.d": "Un skill intégré, comme Excel ou PowerPoint, ou un skill partagé sur Slack, sur un travail dont vous avez besoin ces deux semaines.",
+  "hw.4.t": "Essayez un skill emprunté", "hw.4.d": "Terminez l’exercice du site web avec Impeccable, ou essayez un skill intégré, comme Excel ou PowerPoint, ou un skill partagé sur Slack, sur un travail dont vous avez besoin ces deux semaines.",
   "hw.note": "Déposez dans votre canal privé sous le nom PrénomNom_Devoir2, avec le fichier de session de cette page et le ZIP de votre skill. Les devoirs sont obligatoires pour rester dans le cours.",
   "faq.h": "Réponses rapides",
   "faq.q1": "Je n’ai pas l’application de bureau, ou Cowork n’apparaît pas",
@@ -322,6 +333,69 @@ fr: {
   "rep.prompt": "Prompt utilisé",
   "rep.foot": "Publiez ce fichier dans votre canal Slack privé sous le nom PrénomNom_Devoir2, avec le ZIP de votre skill.",
   "rep.completed": "réussies",
+  "tag.class": "En classe",
+  "key.class": "À faire en direct pendant la session",
+  "tag.home": "Devoirs",
+  "key.home": "À terminer avant la session 3",
+  "tag.opt": "Facultatif",
+  "key.opt": "Pour aller plus loin, si vous le souhaitez",
+  "es.open": "Afficher l’exercice",
+  "lab.t": "Atelier 1 : créez deux fois le même site web, sans puis avec un skill emprunté",
+  "lab.hint": "Environ 15 minutes : nous installons le skill ensemble, puis vous créez les sites en atelier. Le skill s’appelle Impeccable, un skill de design gratuit de Paul Bakaus. Il télécharge et lance un petit programme : utilisez un nouveau dossier vide et des informations publiques uniquement. Sur un ordinateur du ministère, demandez d’abord au service informatique.",
+  "lab.1.t": "Installer Impeccable · ensemble",
+  "lab.1.a": "Dans l’application de bureau, ouvrez Personnaliser (Customize), puis Plugins.",
+  "lab.1.b": "Cliquez sur Add, puis Add marketplace, puis Add from a repository.",
+  "lab.1.c": "Collez pbakaus/impeccable, puis trouvez Impeccable dans la liste et cliquez sur Add.",
+  "lab.1.d": "Lancez une nouvelle tâche Cowork et tapez / pour vérifier qu’impeccable apparaît.",
+  "lab.1.copy": "Copier pbakaus/impeccable",
+  "lab.2.t": "Tour 1, sans le skill · 3 min",
+  "lab.2.a": "Créez un dossier vide nommé site-sans.",
+  "lab.2.b": "Lancez une tâche Cowork dans ce dossier et collez le prompt du tour 1.",
+  "lab.2.c": "N’attendez pas la fin : passez au tour 2.",
+  "lab.3.t": "Tour 2, avec le skill · 6 min",
+  "lab.3.a": "Créez un second dossier vide nommé site-avec.",
+  "lab.3.b": "Lancez-y une nouvelle tâche Cowork, tapez /, choisissez impeccable et collez le prompt du tour 2.",
+  "lab.3.c": "Répondez à ses questions. Choisissez la direction la plus audacieuse qui reste facile à lire. Trop sage ? Tapez /impeccable bolder.",
+  "lab.country": "Votre pays",
+  "lab.prompt.l": "Le prompt",
+  "lab.copy1": "Copier pour le tour 1",
+  "lab.copy2": "Copier pour le tour 2",
+  "lab.copy.note": "Le tour 1 ajoute une phrase : « N’utilise aucun skill pour cette tâche. » Sans elle, Claude pourrait utiliser Impeccable de lui-même et vous n’auriez rien à comparer.",
+  "lab.c.t": "Ouvrez les deux pages et comparez",
+  "lab.c1": "Où un·e responsable de district se repérerait le plus vite ?",
+  "lab.c2": "Lequel ressemble au ministère de votre pays, et lequel pourrait être celui de n’importe qui ?",
+  "lab.c3": "L’un des deux a-t-il inventé une information ?",
+  "lab.c4": "La différence valait-elle le temps supplémentaire ?",
+  "lab.r": "Qu’est-ce que le skill a changé, et cela en valait-il la peine ?",
+  "lab.warn": "Exercice uniquement : ne publiez aucune des deux pages. Elles ressembleraient à un site officiel du ministère.",
+  "lab.stuck": "Pas terminé ? Finissez chez vous : cela compte pour l’étape 4 des devoirs. Si vous ne voyez pas Add marketplace, les menus varient selon la version et l’espace de travail : demandez sur Slack.",
+  "wx.t": "Un exemple complet : le prompt de couverture de la session 1, enregistré comme skill",
+  "wx.d": "Rien de nouveau ici : c’est P-T-C-F-I, avec un nom et une description en tête. Lisez-le une fois avant de créer le vôtre.",
+  "sb.b.open": "Vous préférez un formulaire ? Utilisez le générateur (façon B)",
+  "fix.t": "Si ça ne marche pas",
+  "fix.1.p": "Claude n’a pas utilisé le skill",
+  "fix.1.f": "Réécrivez la description avec les mots que vous tapez pour demander. Ou appelez-le avec /.",
+  "fix.2.p": "Le format ou le ton ne va pas",
+  "fix.2.f": "Ajoutez un exemple de bon résultat.",
+  "fix.3.p": "Il a sauté une étape ou en a trop fait",
+  "fix.3.f": "Précisez cette étape, ou écrivez ce qu’il ne faut pas faire.",
+  "fix.4.p": "Un chiffre était faux",
+  "fix.4.f": "Ajoutez une vérification : comparer les totaux aux fichiers sources.",
+  "fix.d": "Changez une seule chose à la fois. Enregistrez ou téléversez la nouvelle version, puis testez de nouveau dans une nouvelle conversation.",
+  "lab.prompt": "Crée un site web d’une page pour le ministère de la Santé de mon pays ({c}). Il s’adresse au public et aux équipes de santé des districts. Présente le rôle du ministère, le programme MTN, la prochaine campagne de DMM et les contacts. Le site doit marquer les esprits, évoquer clairement mon pays et se lire facilement sur un téléphone. Si tu ne connais pas une information, mets un texte provisoire bien visible. Indique « Brouillon d’exercice » sur la page et n’utilise pas de logo officiel. Enregistre le tout en un seul fichier HTML dans ce dossier.",
+  "sb.a.md": "Collez le SKILL.md terminé rédigé par Claude",
+  "sb.a.zip": "Pas encore enregistré dans Claude ? Téléchargez-le en ZIP à téléverser",
+  "sb.md.need": "Il doit commencer par un nom et une description, entre deux lignes de ---.",
+  "sb.md.ok": "Il semble complet : {s}",
+  "lab.noskill": "N’utilise aucun skill pour cette tâche.",
+  "lab.country.empty": "[votre pays]",
+  "wx.name": "Nom",
+  "wx.desc": "Description",
+  "wx.desc.d": "Quand l’utiliser : le déclencheur",
+  "wx.pc": "Qui est Claude, et pour qui",
+  "wx.tf": "Les étapes numérotées et le résultat",
+  "wx.i": "Les vérifications à faire à chaque fois",
+  "rep.lab": "Atelier 1 : ce que le skill emprunté a changé",
 },
 };
 
@@ -332,7 +406,7 @@ const TRY = bi("Try it", "L’essayer"), READ = bi("Read it first", "Le lire d�
 
 const QUIZZES = {
 agent: {
-  title: "quiz.agent.title", sub: "quiz.agent.sub",
+  when: ["c", "tag.class"], title: "quiz.agent.title", sub: "quiz.agent.sub",
   questions: [
     { q: bi("Explain the difference between TAS1 and TAS2 to a new district officer.", "Expliquer la différence entre TAS1 et TAS2 à un nouvel agent de district."),
       opts: [CHAT, AGENT], correct: 0,
@@ -355,7 +429,7 @@ agent: {
   ],
 },
 borrow: {
-  title: "quiz.borrow.title", sub: "quiz.borrow.sub",
+  when: ["h", "tag.home"], title: "quiz.borrow.title", sub: "quiz.borrow.sub",
   questions: [
     { q: bi("Anthropic’s built-in Excel skill, already switched on in your account.", "Le skill Excel intégré d’Anthropic, déjà activé dans votre compte."),
       opts: [TRY, READ, NO], correct: 0,
@@ -397,8 +471,8 @@ const LS_KEY = "c2_state_v1";
 const DEFAULTS = () => ({
   lang: null,
   quizzes: { agent: {}, borrow: {} },
-  r: { chat: "", cowork: "", trust: "", caught: "", espen: "" },
-  sb: { source: "", name: "", desc: "", role: "", steps: "", checks: "", example: "", test: "" },
+  r: { chat: "", cowork: "", trust: "", caught: "", espen: "", lab: "", country: "" },
+  sb: { source: "", name: "", desc: "", role: "", steps: "", checks: "", example: "", test: "", md: "" },
   pj: { v1: "", v2: "", changed: "", name: "" },
   steps: [],          // [{ id, text, kind: "r" | "o" | "" }]
   chosen: null,       // step id
@@ -504,7 +578,7 @@ function renderQuiz(id) {
   const st = S.quizzes[id];
   const done = def.questions.filter((_, i) => st[i]).length, all = done === def.questions.length;
   el.innerHTML =
-    '<div class="quiz-head"><div><h3>' + esc(t(def.title)) + '</h3><p class="hint">' + esc(t(def.sub)) + "</p></div>" +
+    '<div class="quiz-head"><div><h3>' + esc(t(def.title)) + ' <span class="when w-' + def.when[0] + '">' + esc(t(def.when[1])) + '</span></h3><p class="hint">' + esc(t(def.sub)) + "</p></div>" +
     '<span class="score-chip' + (all ? " full" : "") + '">' + done + "/" + def.questions.length + "</span></div>" +
     '<div class="quiz-body">' + def.questions.map((q, i) => {
       const answered = !!st[i];
@@ -541,10 +615,31 @@ function wireQuizzes() {
 function wireHandsOn() {
   $$("[data-r]").forEach((el) => {
     el.value = S.r[el.dataset.r] || "";
-    el.addEventListener("input", () => { S.r[el.dataset.r] = el.value; save(); updateProgress(); });
+    el.addEventListener("input", () => { S.r[el.dataset.r] = el.value; save(); renderLab(); updateProgress(); });
   });
   $("#ho-copy").addEventListener("click", async () => { await copyText(t("ho.task")); showToast(t("toast.copy")); });
   $("#es-copy").addEventListener("click", async () => { await copyText(t("es.prompt")); showToast(t("toast.copy")); });
+}
+/* breakout 1: same prompt both rounds; round 1 adds the "no skills" line because Impeccable is already installed */
+const labPrompt = () => tf("lab.prompt", { c: trim(S.r.country) || t("lab.country.empty") });
+function renderLab() { $("#lab-prompt").textContent = labPrompt(); }
+function wireLab() {
+  const copy = (id, text) => $(id).addEventListener("click", async () => { await copyText(text()); showToast(t("toast.copy")); });
+  copy("#lab-copy-repo", () => "pbakaus/impeccable");
+  copy("#lab-copy-1", () => labPrompt() + "\n\n" + t("lab.noskill"));
+  copy("#lab-copy-2", labPrompt);
+}
+/* worked example: each part of the file next to the P-T-C-F-I letters it comes from */
+function renderWorked() {
+  const ex = SKILL_EXAMPLE[S.lang] || SKILL_EXAMPLE.en;
+  const letters = (s) => s.split("").map((l) => '<span class="wx-l" style="background:var(--c-' + l + "-bg);color:var(--c-" + l + ')">' + l + "</span>").join("");
+  const row = (head, sub, code) => '<div class="wx-row"><div class="wx-k">' + head + (sub ? "<span>" + esc(sub) + "</span>" : "") + "</div><pre>" + esc(code) + "</pre></div>";
+  $("#wx-rows").innerHTML =
+    row("<b>" + esc(t("wx.name")) + "</b>", "", "name: " + ex.name) +
+    row("<b>" + esc(t("wx.desc")) + "</b>", t("wx.desc.d"), "description: " + ex.desc) +
+    row(letters("PC"), t("wx.pc"), ex.role) +
+    row(letters("TF"), t("wx.tf"), lines(ex.steps).map((x, i) => (i + 1) + ". " + x).join("\n")) +
+    row(letters("I"), t("wx.i"), lines(ex.checks).map((x) => "- " + x).join("\n"));
 }
 const handsOnDone = () => ["chat", "cowork", "trust", "caught"].filter((k) => trim(S.r[k])).length >= 3;
 
@@ -562,6 +657,14 @@ function skillReady() {
   const b = S.sb;
   return nameValid(trim(b.name)) && !!trim(b.desc) && trim(b.desc).length <= 1024 && lines(b.steps).length > 0;
 }
+/* Way A: the SKILL.md Claude wrote, pasted back in. Tolerates a surrounding code fence. */
+function pastedSkill() {
+  const md = trim(S.sb.md).replace(/^```[a-z]*\s*\n/i, "").replace(/\n```\s*$/, "").trim();
+  const fm = md.match(/^---\s*\n([\s\S]*?)\n---/), name = fm && fm[1].match(/^name:\s*["']?([^"'\n]+?)["']?\s*$/m);
+  const ok = !!name && nameValid(name[1]) && /^description:\s*\S/m.test(fm[1]) && md.length > fm[0].length;
+  return { md, ok, name: ok ? name[1] : "" };
+}
+const skillDone = () => pastedSkill().ok || skillReady();
 function skillMd() {
   const b = S.sb, name = trim(b.name) || "my-skill";
   const title = name.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
@@ -577,6 +680,9 @@ function skillMd() {
 function renderBuilder() {
   const src = trim(S.sb.source);
   $("#sb-ask").textContent = tf("sb.ask", { prompt: src || t("sb.ask.empty") });
+  const a = pastedSkill();
+  $("#sb-md-status").textContent = !a.md ? "" : a.ok ? tf("sb.md.ok", { s: a.name }) : t("sb.md.need");
+  $("#sb-a-zip").disabled = !a.ok;
   $("#sb-preview").textContent = skillMd();
   const name = trim(S.sb.name), msg = $("#sb-name-msg");
   msg.className = "sb-msg";
@@ -611,6 +717,11 @@ function wireBuilder() {
     save(); setupBuilderFromState(); renderBuilder(); updateProgress();
   });
   $("#sb-copy").addEventListener("click", async () => { await copyText(skillMd()); showToast(t("toast.copy")); });
+  $("#sb-a-zip").addEventListener("click", () => {
+    const a = pastedSkill(); if (!a.ok) return;
+    download(a.name + ".zip", makeZip([{ path: a.name + "/", data: "" }, { path: a.name + "/SKILL.md", data: a.md + "\n" }]));
+    showToast(t("sb.dl"));
+  });
   $("#sb-md").addEventListener("click", () => {
     if (!skillReady()) return;
     download("SKILL.md", new Blob([skillMd()], { type: "text/markdown;charset=utf-8" }));
@@ -718,6 +829,7 @@ function wireProject() {
     if (!trim(S.sb.name)) S.sb.name = slugify(step.text).split("-").slice(0, 5).join("-");
     if (!trim(S.sb.desc)) S.sb.desc = tf("pj.desc.from", { s: step.text });
     save(); setupBuilderFromState(); renderBuilder(); updateProgress();
+    $("#sb-wayb").open = true;
     $("#builder").scrollIntoView({ behavior: "smooth", block: "start" });
   });
   $("#pj-file").addEventListener("change", async (e) => {
@@ -744,7 +856,7 @@ function wireProject() {
 function activity() {
   return {
     handson: handsOnDone(),
-    skill: skillReady(),
+    skill: skillDone(),
     v2: !!trim(S.pj.v2),
     sort: S.steps.length >= 3 && S.steps.every((s) => s.kind),
     pick: !!S.chosen && S.steps.some((s) => s.id === S.chosen && s.kind === "r"),
@@ -806,8 +918,8 @@ function fileData() {
     complete: activity(),
     page: pageSeenData(),
     skillChecks: { passed: QUIZ_IDS.filter(quizPassed).length, total: QUIZ_IDS.length },
-    handsOn: { chat: trim(S.r.chat), cowork: trim(S.r.cowork), trust: trim(S.r.trust), caught: trim(S.r.caught), espen: trim(S.r.espen) },
-    skill: { name: trim(S.sb.name), ready: skillReady(), md: skillReady() || trim(S.sb.desc) ? skillMd() : "", test: trim(S.sb.test) },
+    handsOn: { chat: trim(S.r.chat), cowork: trim(S.r.cowork), trust: trim(S.r.trust), caught: trim(S.r.caught), espen: trim(S.r.espen), lab: trim(S.r.lab) },
+    skill: { name: pastedSkill().name || trim(S.sb.name), ready: skillDone(), md: trim(S.sb.md) ? pastedSkill().md : skillReady() || trim(S.sb.desc) ? skillMd() : "", test: trim(S.sb.test) },
     project: { v1: trim(S.pj.v1), v2: trim(S.pj.v2), changed: trim(S.pj.changed), prompt: projectPrompt(),
       steps: S.steps.map((s) => ({ text: s.text, kind: s.kind || null })), chosen: step ? step.text : "" },
   };
@@ -842,7 +954,7 @@ function fileHtml(d) {
     row(t("ex.s.page"), d.page.seen + "/" + d.page.total) +
     row(t("nav.checks"), d.skillChecks.passed + "/" + d.skillChecks.total + " " + t("rep.completed")) + "</section>" +
     "<section><h2>2 · " + esc(t("rep.s2")) + status(d.complete.handson) + "</h2>" +
-    row(t("ho.r.chat"), d.handsOn.chat) + row(t("ho.r.cowork"), d.handsOn.cowork) + row(t("ho.r.trust"), d.handsOn.trust) + row(t("ho.r.caught"), d.handsOn.caught) + row(t("rep.espen"), d.handsOn.espen) + "</section>" +
+    row(t("ho.r.chat"), d.handsOn.chat) + row(t("ho.r.cowork"), d.handsOn.cowork) + row(t("ho.r.trust"), d.handsOn.trust) + row(t("ho.r.caught"), d.handsOn.caught) + row(t("rep.lab"), d.handsOn.lab) + row(t("rep.espen"), d.handsOn.espen) + "</section>" +
     "<section><h2>3 · " + esc(t("rep.s3")) + (d.skill.name ? " · " + esc(d.skill.name) : "") + status(d.complete.skill) + "</h2>" +
     '<div class="row"><div class="k">' + esc(t("rep.skillmd")) + "</div>" + (d.skill.md ? "<pre>" + esc(d.skill.md) + "</pre>" : val("")) + "</div>" +
     row(t("rep.test"), d.skill.test) + "</section>" +
@@ -884,6 +996,8 @@ function wireScroll() {
 function renderDynamic() {
   QUIZ_IDS.forEach(renderQuiz);
   updateNavChecks();
+  renderLab();
+  renderWorked();
   renderBuilder();
   $("#pj-prompt").textContent = projectPrompt();
   renderSteps();
@@ -898,8 +1012,10 @@ function init() {
   applyI18n();
   wireQuizzes();
   wireHandsOn();
+  wireLab();
   setupBuilderFromState();
   wireBuilder();
+  if (trim(S.sb.name) || trim(S.sb.desc) || trim(S.sb.steps)) $("#sb-wayb").open = true;
   setupProjectFromState();
   wireProject();
   wireScroll();
