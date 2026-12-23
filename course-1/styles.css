@@ -514,6 +514,11 @@ blockquote { margin: 6px 0; padding: 2px 14px; border-left: 3px solid var(--bord
 #tour-out { max-height: 460px; overflow: auto; }
 .tour-fill { background: var(--accent-soft); color: var(--accent); font-weight: 600; border-radius: 4px; padding: 1px 5px; }
 .tour-card .builder-out .hint { margin: 0; }
+.fulltour { margin: 16px 0; }
+.fulltour .builder-actions { margin: 12px 0; }
+.fulltour .btn { min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; }
+.fulltour-preview summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
+.fulltour-preview pre { margin: 8px 0 0; max-height: 420px; overflow: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; font: .84rem/1.7 ui-monospace, "SF Mono", Menlo, monospace; white-space: pre-wrap; overflow-wrap: break-word; }
 .b-part { font-weight: 700; }
 .b-P .b-part, .b-l-P { color: var(--c-P); } .b-T .b-part, .b-l-T { color: var(--c-T); }
 .b-C .b-part, .b-l-C { color: var(--c-C); } .b-F .b-part, .b-l-F { color: var(--c-F); }
