@@ -263,7 +263,7 @@ fr: {
   "hw.h2": "Devoirs : à rendre avant la session 3",
   "hw.sub": "Quatre étapes, toutes sur Slack. Votre formateur·rice vous répond.",
   "hw.1.t": "Publiez la version 2 de votre énoncé", "hw.1.d": "L’énoncé affûté pendant l’atelier, et une ligne sur ce qui a changé depuis la version 1.",
-  "hw.2.t": "Créez votre premier skill", "hw.2.d": "À partir de l’étape qui se répète que vous avez choisie. Testez-le sur un nouveau cas et notez ce que vous avez dû corriger.",
+  "tag.key": "Essentiel", "hw.2.t": "Créez et testez un skill", "hw.2.d": "À partir de l’étape qui se répète que vous avez choisie. Testez-le sur un nouveau cas et notez ce que vous avez dû corriger. Peu de temps ? Commencez par cette étape.",
   "hw.3.t": "Confiez une tâche à un agent", "hw.3.d": "Une vraie tâche en plusieurs étapes dans Cowork, sur des copies. Notez le temps passé et ce que vous avez vérifié.",
   "hw.4.t": "Essayez un skill emprunté", "hw.4.d": "Terminez l’exercice du site web avec Impeccable, ou essayez un skill intégré, comme Excel ou PowerPoint, ou un skill partagé sur Slack, sur un travail dont vous avez besoin ces deux semaines.",
   "hw.note": "Déposez dans votre canal privé sous le nom PrénomNom_Devoir2, avec le fichier de session de cette page et le ZIP de votre skill. Les devoirs sont obligatoires pour rester dans le cours.",
