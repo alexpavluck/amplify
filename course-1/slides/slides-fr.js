@@ -5,7 +5,7 @@ window.SLIDES_FR = {
  "k493": "Facultatif · à votre rythme",
  "k494": "Deux façons de mieux connaître Claude avant la session 2",
  "k495": "Pour celles et ceux qui veulent en savoir plus sur l’outil que nous utilisons tout au long du cours. Les deux se recoupent un peu, volontairement : la répétition aide à retenir.",
- "k496": "Dans la session interactive · votre page de devoirs",
+ "k496": "Votre page de devoirs",
  "k497": "Visite guidée dans le module d’apprentissage interactif de la session 1",
  "k498": "Dans la section 2 de la session interactive, remplissez vos informations et copiez le prompt. Collez-le dans une nouvelle conversation de votre projet AMPLIFY : Claude vous guide à travers cinq étapes — l’application, votre compte Team, votre projet, les fichiers et un premier artefact. Environ 15 à 20 minutes.",
  "k499": "amplify-course.com/course-1 → section 2 · Claude",
