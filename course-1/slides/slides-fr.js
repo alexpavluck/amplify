@@ -1,6 +1,19 @@
 /* French text for the Session 1 slides. Keys match data-i18n attributes in index.html.
    English stays in index.html; edit both when changing copy. */
 window.SLIDES_FR = {
+ "k492": "Partie 1 · En savoir plus sur Claude",
+ "k493": "Facultatif · à votre rythme",
+ "k494": "Deux façons de mieux connaître Claude avant la session 2",
+ "k495": "Pour celles et ceux qui veulent en savoir plus sur l’outil que nous utilisons tout au long du cours. Les deux se recoupent un peu, volontairement : la répétition aide à retenir.",
+ "k496": "Dans la session interactive · votre page de devoirs",
+ "k497": "Visite guidée dans votre projet",
+ "k498": "Dans la section 2 de la session interactive, remplissez vos informations et copiez le prompt. Collez-le dans une nouvelle conversation de votre projet AMPLIFY : Claude vous guide à travers cinq étapes — l’application, votre compte Team, votre projet, les fichiers et un premier artefact. Environ 15 à 20 minutes.",
+ "k499": "amplify-course.com/course-1 → section 2 · Claude",
+ "k500": "Cours express · 40 minutes · débutant",
+ "k501": "Claude Teams : travailler ensemble, garder ce qui vous appartient",
+ "k502": "Les trois pièces de l’espace d’équipe, six mots à connaître, un jeu sur la confidentialité « qui peut voir ceci ? », une visite de l’application et des missions pratiques à faire en autonomie.",
+ "k503": "amplify-course.com/shortcourses/claude-teams",
+ "k504": "<b>Notes</b>Les deux sont facultatifs. Orientez les participant·e·s vers la visite guidée de la section 2 de la session interactive, qu’ils utilisent déjà pour les devoirs, et vers le cours express Claude Teams pour en savoir plus sur l’espace de travail, la confidentialité et le partage. Le recoupement est voulu. Ne les parcourez pas maintenant ; nous approfondirons Chat, Cowork et Code à la session 2.",
  "k473": "Déposez le fichier issu du site de la session interactive amplify-course.com. Vous recevrez sur Slack le retour de votre formateur·rice sur votre travail.",
  "k475": "Partie 1 · Intervenant invité",
  "k476": "Dieu merci Dwe (participant·e de la cohorte 1)",
