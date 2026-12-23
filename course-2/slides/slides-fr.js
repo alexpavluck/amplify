@@ -346,7 +346,7 @@ window.SLIDES_FR = {
  "k343": "Cohorte 2 · 2027",
  "k344": "Session 2 sur 8",
  "k345": "Merci",
- "k346": "Apportez votre premier skill sur Slack. La prochaine fois, vous donnez à Claude les connaissances de votre programme",
+ "k346": "Apportez votre premier skill sur Slack. La prochaine fois, vous connectez Claude aux outils que vous utilisez déjà",
  "k347": "Prochaine session",
  "k348": "Jeudi 18 mars",
  "k349": "Session 3 · Connecteurs : intégrés et personnalisés",
