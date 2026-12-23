@@ -604,8 +604,8 @@ const bi = (en, fr) => ({ en, fr });
 const TIMELINE = [
   bi("Named", "Nommé"),
   bi("Sharper", "Affiné"),
-  bi("Organized", "Organisé"),
   bi("Connected", "Connecté"),
+  bi("Organized", "Organisé"),
   bi("Decisive", "Décisif"),
   bi("Pitched", "Argumenté"),
   bi("Presented", "Présenté"),
@@ -614,8 +614,8 @@ const TIMELINE = [
 const TIMELINE_D = [
   bi("You post it on Slack; the whole cohort knows what you're solving.", "Vous le publiez sur Slack ; toute la cohorte sait ce que vous résolvez."),
   bi("Refine it by prompting; find or build your first skill.", "Vous l'affinez avec des prompts ; vous trouvez ou construisez votre premier skill."),
-  bi("A knowledge notebook gathers everything around it.", "Un carnet de connaissances rassemble tout ce qui l'entoure."),
   bi("Connectors reach your real data.", "Des connecteurs accèdent à vos données réelles."),
+  bi("A knowledge notebook gathers everything around it.", "Un carnet de connaissances rassemble tout ce qui l'entoure."),
   bi("A data-to-action framework drives it.", "Un cadre « des données à l'action » le fait avancer."),
   bi("You draft the pitch of your solution.", "Vous rédigez l'argumentaire de votre solution."),
   bi("Showcase-ready, with dashboards.", "Prêt pour la présentation finale, avec des tableaux de bord."),
