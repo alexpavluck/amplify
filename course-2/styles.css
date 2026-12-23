@@ -760,3 +760,4 @@ details.faq.key > ul.plain-list { padding-left: 1.1em; margin-bottom: 4px; }
 .fix dd { margin: 0; }
 @media (max-width: 640px) { .wx-row, .fix dl > div { grid-template-columns: minmax(0, 1fr); gap: 6px; } }
 #sb-a-zip[disabled] { opacity: .45; cursor: not-allowed; }
+.lab-noinstall { background: var(--bg); border-radius: 8px; padding: 10px 12px; font-size: .9rem; font-weight: 600; }

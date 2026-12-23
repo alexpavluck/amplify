@@ -368,6 +368,7 @@ fr: {
   "lab.c4": "La différence valait-elle le temps supplémentaire ?",
   "lab.r": "Qu’est-ce que le skill a changé, et cela en valait-il la peine ?",
   "lab.warn": "Exercice uniquement : ne publiez aucune des deux pages. Elles ressembleraient à un site officiel du ministère.",
+  "lab.noinstall": "Impeccable ne s’installe pas ? Faites le tour 1, puis suivez le tour 2 sur un écran partagé et comparez. Nous vous aiderons à l’installer après la session.",
   "lab.stuck": "Pas terminé ? Finissez chez vous : cela compte pour l’étape 4 des devoirs. Si vous ne voyez pas Add marketplace, les menus varient selon la version et l’espace de travail : demandez sur Slack.",
   "wx.t": "Un exemple complet : le prompt de couverture de la session 1, enregistré comme skill",
   "wx.d": "Rien de nouveau ici : c’est P-T-C-F-I, avec un nom et une description en tête. Lisez-le une fois avant de créer le vôtre.",
