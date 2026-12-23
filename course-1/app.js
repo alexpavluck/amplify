@@ -271,12 +271,6 @@ en: {
   "hw.4.t": "Run the prompt builder on a real task",
   "hw.4.d": "Pick something you actually did this week. Build the prompt, run it in Claude (inside your project), and note what changed.",
   "hw.note": "Submissions go to your private channel, titled FirstNameLastName_Assignment1. Homework is required to stay in the course.",
-  "ft2.t": "Optional: take the full Claude tour",
-  "ft2.d": "Want to go further before Class 2? This longer tour adds prompting, web search and connectors, model choice, responsible use in public health, and a first NTD artifact of your own. It skims what you covered in class. Allow 45–60 minutes; you can stop and pick up the same chat later.",
-  "ft2.how": "It uses the details you typed into the guided tour in section 2. Copy the prompt, open your project, start a new chat and paste it.",
-  "ft2.copy": "Copy full tour prompt",
-  "ft2.edit": "Edit your details",
-  "ft2.preview": "See the full prompt",
 
   "faq.h": "Quick answers",
   "faq.q1": "What if I miss a live class?",
@@ -572,12 +566,6 @@ fr: {
   "hw.4.t": "Testez le constructeur de prompts sur une vraie tâche",
   "hw.4.d": "Choisissez quelque chose que vous avez vraiment fait cette semaine. Construisez le prompt, exécutez-le dans Claude (dans votre projet), et notez ce qui change.",
   "hw.note": "Les remises vont dans votre canal privé, avec le titre PrenomNom_Devoir1. Les devoirs sont obligatoires pour rester dans le cours.",
-  "ft2.t": "Facultatif : faites la visite complète de Claude",
-  "ft2.d": "Envie d'aller plus loin avant le cours 2 ? Cette visite plus longue ajoute l'écriture de prompts, la recherche web et les connecteurs, le choix du modèle, l'usage responsable en santé publique, et un premier artefact MNT bien à vous. Elle passe vite sur ce que vous avez vu en cours. Comptez 45 à 60 minutes ; vous pouvez vous arrêter et reprendre la même conversation plus tard.",
-  "ft2.how": "Elle reprend les informations saisies dans la visite guidée de la section 2. Copiez le prompt, ouvrez votre projet, démarrez une nouvelle conversation et collez-le.",
-  "ft2.copy": "Copier le prompt de la visite complète",
-  "ft2.edit": "Modifier vos informations",
-  "ft2.preview": "Voir le prompt complet",
 
   "faq.h": "Réponses rapides",
   "faq.q1": "Que faire si je manque un cours en direct ?",
@@ -1153,94 +1141,15 @@ function renderTour() {
   const out = $("#tour-out"); if (!out) return;
   out.innerHTML = esc(TOUR_PROMPT[S.lang] || TOUR_PROMPT.en).replace(/\{(\w+)\}/g, (m, k) => '<mark class="tour-fill">' + esc(tourValue(k)) + "</mark>");
 }
-
-const FULL_TOUR_PROMPT = {
-en: `You are my guide for the AMPLIFY course. I'm new to Claude: the course gave me a Claude Team account and I'm using the Claude desktop app. My instructors set up a Project for me, and this chat is inside it. During the course we'll build artifacts (interactive pages, tools, dashboards and visuals) for neglected tropical disease (NTD) programmes.
-
-About me:
-- Name: {name}
-- Country or programme I work with: {prog}
-- NTDs I focus on: {ntds}
-- Experience with AI tools: {exp}
-
-In class I already did a short tour of stops 1, 2, 3, 5 and 6 below. Go quickly through those (a two-line recap and one new tip each) and spend most of the time on the others.
-
-Run the walkthrough like this:
-1. First, build a small interactive artifact I can keep open beside our chat: a "tour map" checklist of the stops below, with one line about each and a box I can tick when it's done.
-2. Then take me through one stop at a time in the chat. For each stop: explain it in 3 to 5 plain sentences, tell me where to click in the desktop app, give me one small thing to try right now, then stop and wait for me to say "done" or ask a question. Don't move on until I reply.
-3. Use examples from my NTD work, not generic business examples.
-4. If you aren't sure where a button is in the current version of the app, say so and tell me what to look for instead of guessing. Point me to support.claude.com for anything you can't confirm.
-
-The stops:
-1. Getting around the desktop app: new chat, the sidebar, finding old chats, search, settings, and how the desktop app and claude.ai on the web share the same account.
-2. My Team account: a shared workspace managed by our course instructors; my chats are private unless I share them; how usage limits work and what to do if I hit one; how a Team plan handles my data.
-3. My Project: project files (knowledge) and project instructions, why every course chat starts inside my project, how to add reports, spreadsheets and PDFs, and what never goes in (patient names or registers that identify people, passwords or keys, unpublished or confidential documents).
-4. Talking to Claude well: giving context, audience and format; asking follow-up questions; editing a message and trying again; asking Claude to ask me questions before it starts.
-5. Files and data: uploading a PDF or spreadsheet, asking questions about it, and checking that Claude read the numbers correctly.
-6. Artifacts: what they are, how to ask for one, how to change one by chatting, going back to earlier versions, and how to share one with classmates or my instructors.
-7. Search and connectors: when Claude searches the web, how to ask for sources, and which connectors (outside tools linked to Claude) are switched on for our class. Show me where to see them.
-8. Models and thinking options: what the model picker and any thinking or effort settings do, in plain terms, and when the choice matters.
-9. Using AI responsibly in public health: Claude can be wrong, especially with figures, dates and disease data, so I always check against the source (WHO, ESPEN, programme reports); I never upload personal or patient-identifiable data; I say when AI helped with my work.
-10. Mini-project: help me build my first NTD artifact in my project, for example a one-page explainer of a mass drug administration (MDA) campaign for community drug distributors, or a simple programme coverage calculator (people treated ÷ people eligible). Then help me improve it with two rounds of feedback and show me how to share it.
-
-To finish, make me a one-page cheat sheet of what I learned, as an artifact I can come back to.
-
-Start now with a short welcome and the tour map.`,
-fr: `Tu es mon guide pour le cours AMPLIFY. Je découvre Claude : le cours m'a donné un compte Claude Team et j'utilise l'application de bureau Claude. Mes formateurs ont créé un Projet pour moi, et cette conversation se trouve dedans. Pendant le cours, nous créerons des artefacts (pages interactives, outils, tableaux de bord et visuels) pour des programmes de lutte contre les maladies tropicales négligées (MNT).
-
-Réponds-moi en français.
-
-À propos de moi :
-- Prénom : {name}
-- Pays ou programme : {prog}
-- MNT sur lesquelles je travaille : {ntds}
-- Expérience des outils d'IA : {exp}
-
-En cours, j'ai déjà fait une courte visite des points 1, 2, 3, 5 et 6 ci-dessous. Passe vite sur ceux-là (un rappel en deux lignes et une nouvelle astuce pour chacun) et consacre l'essentiel du temps aux autres.
-
-Déroule la visite ainsi :
-1. Commence par créer un petit artefact interactif que je peux garder ouvert à côté de notre conversation : une « carte de la visite » sous forme de liste des points ci-dessous, avec une ligne pour chacun et une case à cocher quand c'est fait.
-2. Ensuite, avance un point à la fois dans la conversation. Pour chaque point : explique-le en 3 à 5 phrases simples, dis-moi où cliquer dans l'application de bureau, donne-moi une petite chose à essayer tout de suite, puis arrête-toi et attends que je réponde « fait » ou que je pose une question. Ne passe pas à la suite avant ma réponse.
-3. Prends des exemples dans mon travail sur les MNT, pas des exemples génériques d'entreprise.
-4. Si tu n'es pas sûr de l'emplacement d'un bouton dans la version actuelle de l'application, dis-le et indique-moi quoi chercher au lieu de deviner. Renvoie-moi vers support.claude.com pour ce que tu ne peux pas confirmer.
-
-Les points :
-1. Se repérer dans l'application de bureau : nouvelle conversation, barre latérale, retrouver d'anciennes conversations, recherche, paramètres, et le fait que l'application de bureau et claude.ai sur le web partagent le même compte.
-2. Mon compte Team : un espace de travail partagé géré par nos formateurs ; mes conversations restent privées sauf si je les partage ; comment fonctionnent les limites d'utilisation et que faire si j'en atteins une ; comment une offre Team traite mes données.
-3. Mon Projet : les fichiers (connaissances) et les instructions du projet, pourquoi chaque conversation du cours commence dans mon projet, comment ajouter rapports, tableurs et PDF, et ce qui n'y entre jamais (noms de patients ou registres qui identifient des personnes, mots de passe ou clés, documents non publiés ou confidentiels).
-4. Bien parler à Claude : donner le contexte, le public et le format ; poser des questions de suivi ; modifier un message et réessayer ; demander à Claude de me poser des questions avant de commencer.
-5. Fichiers et données : téléverser un PDF ou un tableur, poser des questions dessus, et vérifier que Claude a bien lu les chiffres.
-6. Artefacts : ce que c'est, comment en demander un, comment le modifier en discutant, revenir à une version précédente, et le partager avec mes camarades ou mes formateurs.
-7. Recherche et connecteurs : quand Claude cherche sur le web, comment demander des sources, et quels connecteurs (outils externes reliés à Claude) sont activés pour notre classe. Montre-moi où les voir.
-8. Modèles et options de réflexion : ce que font le sélecteur de modèle et les éventuels réglages de réflexion ou d'effort, en termes simples, et quand ce choix compte.
-9. Utiliser l'IA de façon responsable en santé publique : Claude peut se tromper, surtout sur les chiffres, les dates et les données de maladies, donc je vérifie toujours à la source (OMS, ESPEN, rapports de programme) ; je ne téléverse jamais de données personnelles ou permettant d'identifier des patients ; je signale quand l'IA m'a aidé.
-10. Mini-projet : aide-moi à créer mon premier artefact MNT dans mon projet, par exemple une page qui explique une campagne de traitement de masse (TDM) aux distributeurs communautaires, ou un simple calculateur de couverture du programme (personnes traitées ÷ personnes éligibles). Puis aide-moi à l'améliorer en deux tours de commentaires et montre-moi comment le partager.
-
-Pour finir, crée-moi un aide-mémoire d'une page de ce que j'ai appris, sous forme d'artefact que je peux retrouver.
-
-Commence maintenant par un court mot d'accueil et la carte de la visite.`,
-};
-function fullTourPlainText() {
-  return (FULL_TOUR_PROMPT[S.lang] || FULL_TOUR_PROMPT.en).replace(/\{(\w+)\}/g, (m, k) => tourValue(k));
-}
-function renderFullTour() {
-  const out = $("#full-tour-out"); if (!out) return;
-  out.innerHTML = esc(FULL_TOUR_PROMPT[S.lang] || FULL_TOUR_PROMPT.en).replace(/\{(\w+)\}/g, (m, k) => '<mark class="tour-fill">' + esc(tourValue(k)) + "</mark>");
-}
 function wireTour() {
   if (!$("#tour-out")) return;
   ["name", "prog", "ntds", "exp"].forEach((k) => {
     const el = $("#tour-" + k);
     el.value = S.tour[k] || (k === "exp" ? "1" : "");
-    el.addEventListener(k === "exp" ? "change" : "input", () => { S.tour[k] = el.value; save(); renderTour(); renderFullTour(); });
+    el.addEventListener(k === "exp" ? "change" : "input", () => { S.tour[k] = el.value; save(); renderTour(); });
   });
   $("#tour-copy").addEventListener("click", async () => {
     await copyText(tourPlainText());
-    showToast(t("toast.copy"));
-  });
-  const fc = $("#full-tour-copy");
-  if (fc) fc.addEventListener("click", async () => {
-    await copyText(fullTourPlainText());
     showToast(t("toast.copy"));
   });
 }
@@ -1660,7 +1569,6 @@ function renderDynamic() {
   renderBA();
   renderBuilderOut();
   renderTour();
-  renderFullTour();
   renderLab();
   renderAutopsy();
   updatePsMeter();
