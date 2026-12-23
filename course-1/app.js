@@ -49,15 +49,25 @@ en: {
 
 
   "claude.h2": "2 · Claude — your AI teammate",
-  "claude.lead": "Every student gets a Claude Teams account. Today you only need three things: install, log in, and find Projects. In Class 2 we compare Chat, Cowork, and Code (the CLI) — the right tool for the job.",
+  "claude.lead": "Every student gets a Claude Teams account. Today: install, log in, find your project, and take the guided tour. In Class 2 we compare Chat, Cowork, and Code (the CLI) — the right tool for the job.",
   "claude.s1.t": "Accept the Teams invite",
   "claude.s1.d": "Your instructor sent you an invite to the AMPLIFY Claude Teams plan. Accept it with the email you gave us — that account is your course login.",
   "claude.s2.t": "Install the desktop app",
   "claude.s2.d": "Get the app for macOS or Windows from",
   "claude.s2.link": "claude.ai/download",
   "claude.s2.d2": "Mobile apps exist too — install whatever you like.",
-  "claude.s3.t": "Log in and look around",
-  "claude.s3.d": "Open the app, log in with your Teams account, and spend ten minutes clicking around. The map below shows you what matters.",
+  "claude.s3.t": "Log in and take the tour",
+  "claude.s3.d": "Open the app and log in with your Teams account. Use the map below to find Projects, then run the guided tour: Claude shows you around inside your own project.",
+  "tour.t": "Take the guided tour — Claude shows you around",
+  "tour.hint": "About 15–20 minutes. Fill in your details, copy the prompt, then open your project in the Claude app, start a new chat and paste it. Claude takes you through five stops and waits for you after each one.",
+  "tour.f.name": "Your name", "tour.ph.name": "e.g. Amina",
+  "tour.f.prog": "Country or programme", "tour.ph.prog": "e.g. Niger national NTD programme",
+  "tour.f.ntds": "Diseases you focus on", "tour.ph.ntds": "e.g. LF, schistosomiasis, trachoma",
+  "tour.f.exp": "Experience with AI tools",
+  "tour.exp0": "I have never used an AI tool", "tour.exp1": "I have tried ChatGPT or similar a few times", "tour.exp2": "I use AI tools regularly",
+  "tour.stop1": "Getting around the app", "tour.stop2": "Your Team account", "tour.stop3": "Your project, and what never goes in", "tour.stop4": "Uploading a file and checking a number", "tour.stop5": "Your first artifact: a reference card",
+  "tour.copy": "Copy tour prompt",
+  "tour.note": "Blank fields stay as placeholders. If a button Claude mentions isn't where it says, tell it what you see — menus change between app versions.",
   "claude.rule.t": "The project rule: do your project work inside your project",
   "claude.rule.d": "We create one project for every student. Open it from Projects in the sidebar and start there whenever you touch your course project — your files, context, and best prompts stay together, so Claude gets better every week. Working on something else? The main workspace is fine.",
   "claude.next.t": "Coming in Class 2 — the right tool for the job",
@@ -333,15 +343,25 @@ fr: {
 
 
   "claude.h2": "2 · Claude — votre coéquipier IA",
-  "claude.lead": "Chaque étudiant·e reçoit un compte Claude Teams. Aujourd'hui, trois choses suffisent : installer, se connecter, trouver Projects. Au cours 2, nous comparerons Chat, Cowork et Code (la CLI) — le bon outil pour la bonne tâche.",
+  "claude.lead": "Chaque étudiant·e reçoit un compte Claude Teams. Aujourd'hui : installer, se connecter, trouver votre projet et faire la visite guidée. Au cours 2, nous comparerons Chat, Cowork et Code (la CLI) — le bon outil pour la bonne tâche.",
   "claude.s1.t": "Acceptez l'invitation Teams",
   "claude.s1.d": "Votre instructeur vous a envoyé une invitation au plan Claude Teams d'AMPLIFY. Acceptez-la avec l'e-mail que vous nous avez donné — ce compte est votre identifiant pour le cours.",
   "claude.s2.t": "Installez l'application de bureau",
   "claude.s2.d": "Récupérez l'application pour macOS ou Windows sur",
   "claude.s2.link": "claude.ai/download",
   "claude.s2.d2": "Des applications mobiles existent aussi — installez ce que vous préférez.",
-  "claude.s3.t": "Connectez-vous et explorez",
-  "claude.s3.d": "Ouvrez l'application, connectez-vous avec votre compte Teams, et passez dix minutes à cliquer partout. La carte ci-dessous montre ce qui compte.",
+  "claude.s3.t": "Connectez-vous et faites la visite",
+  "claude.s3.d": "Ouvrez l'application et connectez-vous avec votre compte Teams. Trouvez Projects grâce à la carte ci-dessous, puis lancez la visite guidée : Claude vous fait découvrir l'outil dans votre propre projet.",
+  "tour.t": "Faites la visite guidée — Claude vous montre l'essentiel",
+  "tour.hint": "Environ 15 à 20 minutes. Remplissez vos informations, copiez le prompt, puis ouvrez votre projet dans l'application Claude, démarrez une nouvelle conversation et collez-le. Claude vous guide à travers cinq étapes et vous attend après chacune.",
+  "tour.f.name": "Votre prénom", "tour.ph.name": "ex. Amina",
+  "tour.f.prog": "Pays ou programme", "tour.ph.prog": "ex. programme national MNT du Niger",
+  "tour.f.ntds": "Maladies sur lesquelles vous travaillez", "tour.ph.ntds": "ex. FL, schistosomiase, trachome",
+  "tour.f.exp": "Expérience des outils d'IA",
+  "tour.exp0": "Je n'ai jamais utilisé d'outil d'IA", "tour.exp1": "J'ai essayé ChatGPT ou un outil similaire quelques fois", "tour.exp2": "J'utilise régulièrement des outils d'IA",
+  "tour.stop1": "Se repérer dans l'application", "tour.stop2": "Votre compte Team", "tour.stop3": "Votre projet, et ce qui n'y entre jamais", "tour.stop4": "Téléverser un fichier et vérifier un chiffre", "tour.stop5": "Votre premier artefact : une fiche de référence",
+  "tour.copy": "Copier le prompt de la visite",
+  "tour.note": "Les champs vides restent à compléter. Si un bouton n'est pas là où Claude l'indique, dites-lui ce que vous voyez — les menus changent selon les versions.",
   "claude.rule.t": "La règle du projet : le travail du projet se fait dans votre projet",
   "claude.rule.d": "Nous créons un projet pour chaque étudiant·e. Ouvrez-le depuis Projects dans la barre latérale et commencez là chaque fois que vous touchez à votre projet du cours — vos fichiers, votre contexte et vos meilleurs prompts restent ensemble, et Claude s'améliore chaque semaine. Autre chose à faire ? L'espace principal suffit.",
   "claude.next.t": "Au cours 2 — le bon outil pour la bonne tâche",
@@ -755,6 +775,7 @@ const DEFAULTS = () => ({
   quizzes: { channel: {}, redline: {}, missing: {} },
   ba: "bad",
   builder: { P: "", T: "", C: "", F: "", I: "" },
+  tour: { name: "", prog: "", ntds: "", exp: "1" },
   lab: { P: 0, T: 0, C: 1, F: 0, I: 0 },
   autopsy: 1,
   seed: { name: "", role: "", prog: "", place: "", notes: "", options: "", chosen: "", statement: "" },
@@ -772,6 +793,7 @@ function load() {
     S.checks = Object.assign({}, (raw && raw.checks) || {});
     S.ps = Object.assign({}, (raw && raw.ps) || {});
     S.builder = Object.assign(DEFAULTS().builder, (raw && raw.builder) || {});
+    S.tour = Object.assign(DEFAULTS().tour, (raw && raw.tour) || {});
     S.lab = Object.assign(DEFAULTS().lab, (raw && raw.lab) || {});
     S.autopsy = raw && raw.autopsy ? raw.autopsy : 1;
     S.seed = Object.assign(DEFAULTS().seed, (raw && raw.seed) || {});
@@ -1059,6 +1081,77 @@ async function copyText(text) {
     ta.remove();
   }
   return ok;
+}
+
+/* ---------------------------------------------------------------- guided tour prompt (section 2) */
+const TOUR_PROMPT = {
+en: `You are my guide for the AMPLIFY course. I'm new to Claude: the course gave me a Claude Team account and I'm using the Claude desktop app. My instructors set up a Project for me, and this chat is inside it. During the course we'll build artifacts (interactive pages, tools and visuals) for neglected tropical disease (NTD) programmes.
+
+About me:
+- Name: {name}
+- Country or programme I work with: {prog}
+- NTDs I focus on: {ntds}
+- Experience with AI tools: {exp}
+
+Give me a short, hands-on tour of five things, about 15 to 20 minutes in all. Go one stop at a time: explain it in 3 to 5 plain sentences, tell me where to click in the desktop app, give me one small thing to try, then stop and wait until I say "done" or ask a question. Use examples from my NTD work. If you aren't sure where a button is in the current version of the app, say so and tell me what to look for instead of guessing.
+
+1. Getting around the app: new chat, the sidebar, finding old chats, search and settings. The desktop app and claude.ai on the web share the same account.
+2. My Team account: a shared course workspace managed by our instructors; my chats are private unless I share them; how usage limits work and what to do if I hit one.
+3. My Project: what project files and project instructions are, and why every course chat starts here. What never goes in: patient names or registers that identify people, passwords or keys, unpublished or confidential documents.
+4. Files: have me upload a short public document, such as a published WHO fact sheet on one of my diseases, ask two questions about it, and check one number against the original.
+5. Artifacts: make me a one-page reference card of this tour as an artifact, then show me how to change it by chatting and how to go back to an earlier version.
+
+When we finish, tell me that the next part of today's class is about writing good prompts, and stop there.
+
+Start now with a short welcome and stop 1.`,
+fr: `Tu es mon guide pour le cours AMPLIFY. Je découvre Claude : le cours m'a donné un compte Claude Team et j'utilise l'application de bureau Claude. Mes formateurs ont créé un Projet pour moi, et cette conversation se trouve dedans. Pendant le cours, nous créerons des artefacts (pages interactives, outils et visuels) pour des programmes de lutte contre les maladies tropicales négligées (MNT).
+
+Réponds-moi en français.
+
+À propos de moi :
+- Prénom : {name}
+- Pays ou programme : {prog}
+- MNT sur lesquelles je travaille : {ntds}
+- Expérience des outils d'IA : {exp}
+
+Fais-moi une visite courte et pratique de cinq points, environ 15 à 20 minutes au total. Avance un point à la fois : explique-le en 3 à 5 phrases simples, dis-moi où cliquer dans l'application de bureau, donne-moi une petite chose à essayer, puis arrête-toi et attends que je réponde « fait » ou que je pose une question. Prends des exemples dans mon travail sur les MNT. Si tu n'es pas sûr de l'emplacement d'un bouton dans la version actuelle de l'application, dis-le et indique-moi quoi chercher au lieu de deviner.
+
+1. Se repérer dans l'application : nouvelle conversation, barre latérale, retrouver d'anciennes conversations, recherche et paramètres. L'application de bureau et claude.ai sur le web partagent le même compte.
+2. Mon compte Team : un espace de travail partagé pour le cours, géré par nos formateurs ; mes conversations restent privées sauf si je les partage ; comment fonctionnent les limites d'utilisation et que faire si j'en atteins une.
+3. Mon Projet : ce que sont les fichiers et les instructions du projet, et pourquoi chaque conversation du cours commence ici. Ce qui n'y entre jamais : noms de patients ou registres qui identifient des personnes, mots de passe ou clés, documents non publiés ou confidentiels.
+4. Fichiers : fais-moi téléverser un court document public, par exemple un aide-mémoire de l'OMS sur l'une de mes maladies, poser deux questions dessus et vérifier un chiffre dans l'original.
+5. Artefacts : crée-moi une fiche de référence d'une page sur cette visite, sous forme d'artefact, puis montre-moi comment la modifier en discutant et comment revenir à une version précédente.
+
+À la fin, dis-moi que la suite du cours d'aujourd'hui porte sur l'écriture de bons prompts, et arrête-toi là.
+
+Commence maintenant par un court mot d'accueil et le point 1.`,
+};
+const TOUR_PH = {
+  en: { name: "[your name]", prog: "[your country or programme]", ntds: "[the NTDs you focus on]" },
+  fr: { name: "[votre prénom]", prog: "[votre pays ou programme]", ntds: "[les MNT sur lesquelles vous travaillez]" },
+};
+function tourValue(k) {
+  if (k === "exp") return t("tour.exp" + (S.tour.exp || "1"));
+  return (S.tour[k] || "").trim() || (TOUR_PH[S.lang] || TOUR_PH.en)[k];
+}
+function tourPlainText() {
+  return (TOUR_PROMPT[S.lang] || TOUR_PROMPT.en).replace(/\{(\w+)\}/g, (m, k) => tourValue(k));
+}
+function renderTour() {
+  const out = $("#tour-out"); if (!out) return;
+  out.innerHTML = esc(TOUR_PROMPT[S.lang] || TOUR_PROMPT.en).replace(/\{(\w+)\}/g, (m, k) => '<mark class="tour-fill">' + esc(tourValue(k)) + "</mark>");
+}
+function wireTour() {
+  if (!$("#tour-out")) return;
+  ["name", "prog", "ntds", "exp"].forEach((k) => {
+    const el = $("#tour-" + k);
+    el.value = S.tour[k] || (k === "exp" ? "1" : "");
+    el.addEventListener(k === "exp" ? "change" : "input", () => { S.tour[k] = el.value; save(); renderTour(); });
+  });
+  $("#tour-copy").addEventListener("click", async () => {
+    await copyText(tourPlainText());
+    showToast(t("toast.copy"));
+  });
 }
 
 /* ---------------------------------------------------------------- 5 · find your project (three prompts + project file) */
@@ -1475,6 +1568,7 @@ function renderDynamic() {
   renderWorked();
   renderBA();
   renderBuilderOut();
+  renderTour();
   renderLab();
   renderAutopsy();
   updatePsMeter();
@@ -1494,6 +1588,7 @@ function init() {
   wireChecklist();
   wireSelfCheck();
   wireBuilder();
+  wireTour();
   setupSeedFromState();
   wireSeed();
   wireBA();

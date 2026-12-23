@@ -503,6 +503,17 @@ blockquote { margin: 6px 0; padding: 2px 14px; border-left: 3px solid var(--bord
   white-space: pre-wrap; overflow-wrap: break-word;
 }
 .builder-out .btn { align-self: flex-start; }
+.tour-form { display: flex; flex-direction: column; gap: 12px; }
+.tour-form label { display: grid; gap: 5px; }
+.tour-form input, .tour-form select {
+  font: inherit; font-size: 1rem; min-height: 44px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--fg);
+}
+.tour-form input:focus, .tour-form select:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+.tour-stops { margin: 6px 0 0; padding: 12px 14px 12px 34px; background: var(--accent-soft); border-radius: 10px; font-size: .9rem; display: grid; gap: 4px; }
+.tour-stops li::marker { color: var(--accent); font-weight: 700; }
+#tour-out { max-height: 460px; overflow: auto; }
+.tour-fill { background: var(--accent-soft); color: var(--accent); font-weight: 600; border-radius: 4px; padding: 1px 5px; }
+.tour-card .builder-out .hint { margin: 0; }
 .b-part { font-weight: 700; }
 .b-P .b-part, .b-l-P { color: var(--c-P); } .b-T .b-part, .b-l-T { color: var(--c-T); }
 .b-C .b-part, .b-l-C { color: var(--c-C); } .b-F .b-part, .b-l-F { color: var(--c-F); }

@@ -142,7 +142,7 @@
 <!-- ============================ 2 · CLAUDE ============================ -->
 <section id="claude" class="section">
   <h2 data-i18n="claude.h2">2 · Claude — your AI teammate</h2>
-  <p class="section-lead" data-i18n="claude.lead">Every student gets a Claude Teams account. Today you only need three things: install, log in, and find Projects. In Class 2 we compare Chat, Cowork, and Code (the CLI) — the right tool for the job.</p>
+  <p class="section-lead" data-i18n="claude.lead">Every student gets a Claude Teams account. Today: install, log in, find your project, and take the guided tour. In Class 2 we compare Chat, Cowork, and Code (the CLI) — the right tool for the job.</p>
 
   <div class="grid3">
     <div class="card card-step"><span class="step-n">1</span>
@@ -154,8 +154,8 @@
       <p><span data-i18n="claude.s2.d">Get the app for macOS or Windows from</span> <a href="https://claude.ai/download" target="_blank" rel="noopener" data-i18n="claude.s2.link">claude.ai/download</a>. <span data-i18n="claude.s2.d2">Mobile apps exist too — install whatever you like.</span></p>
     </div>
     <div class="card card-step"><span class="step-n">3</span>
-      <h3 data-i18n="claude.s3.t">Log in and look around</h3>
-      <p data-i18n="claude.s3.d">Open the app, log in with your Teams account, and spend ten minutes clicking around. The map below shows you what matters.</p>
+      <h3 data-i18n="claude.s3.t">Log in and take the tour</h3>
+      <p data-i18n="claude.s3.d">Open the app and log in with your Teams account. Use the map below to find Projects, then run the guided tour: Claude shows you around inside your own project.</p>
     </div>
   </div>
 
@@ -201,6 +201,39 @@
       </div>
     </div>
     <p class="hint" data-i18n="mock.hint">(Illustration — the real app looks a little different, but the parts are these.)</p>
+  </div>
+
+  <div class="card builder-card tour-card" id="tour">
+    <h3 data-i18n="tour.t">Take the guided tour — Claude shows you around</h3>
+    <p class="hint" data-i18n="tour.hint">About 15–20 minutes. Fill in your details, copy the prompt, then open your project in the Claude app, start a new chat and paste it. Claude takes you through five stops and waits for you after each one.</p>
+    <div class="builder">
+      <div class="tour-form">
+        <label><span class="b-label" data-i18n="tour.f.name">Your name</span><input type="text" id="tour-name" autocomplete="given-name" data-i18n-ph="tour.ph.name" placeholder="e.g. Amina"></label>
+        <label><span class="b-label" data-i18n="tour.f.prog">Country or programme</span><input type="text" id="tour-prog" data-i18n-ph="tour.ph.prog" placeholder="e.g. Niger national NTD programme"></label>
+        <label><span class="b-label" data-i18n="tour.f.ntds">Diseases you focus on</span><input type="text" id="tour-ntds" data-i18n-ph="tour.ph.ntds" placeholder="e.g. LF, schistosomiasis, trachoma"></label>
+        <label><span class="b-label" data-i18n="tour.f.exp">Experience with AI tools</span>
+          <select id="tour-exp">
+            <option value="0" data-i18n="tour.exp0">I have never used an AI tool</option>
+            <option value="1" data-i18n="tour.exp1">I have tried ChatGPT or similar a few times</option>
+            <option value="2" data-i18n="tour.exp2">I use AI tools regularly</option>
+          </select>
+        </label>
+        <ol class="tour-stops">
+          <li data-i18n="tour.stop1">Getting around the app</li>
+          <li data-i18n="tour.stop2">Your Team account</li>
+          <li data-i18n="tour.stop3">Your project, and what never goes in</li>
+          <li data-i18n="tour.stop4">Uploading a file and checking a number</li>
+          <li data-i18n="tour.stop5">Your first artifact: a reference card</li>
+        </ol>
+      </div>
+      <div class="builder-out">
+        <pre id="tour-out"></pre>
+        <div class="builder-actions">
+          <button class="btn primary" id="tour-copy" type="button" data-i18n="tour.copy">Copy tour prompt</button>
+        </div>
+        <p class="hint" data-i18n="tour.note">Blank fields stay as placeholders. If a button Claude mentions isn't where it says, tell it what you see — menus change between app versions.</p>
+      </div>
+    </div>
   </div>
 
   <h3 class="subhead" data-i18n="claude.next.t">Coming in Class 2 — the right tool for the job</h3>
