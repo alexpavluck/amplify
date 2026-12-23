@@ -156,8 +156,8 @@ body.presenting.show-bar .pbar{opacity:1}
 .lg .flow .dot{width:2.8cqw;height:2.8cqw;font-size:1.2cqw}
 .lg .flow .st:not(:last-child)::after{left:calc(1.4cqw - 1px);top:2.8cqw}
 .lg .pipe{font-size:1.15cqw}
-#s20 .card h3{font-size:1.6cqw}#s20 .card p{font-size:1.25cqw}#s20 .quote{font-size:1.1cqw}
-#s21 .row{grid-template-columns:8cqw 1fr}
+#s24 .card h3{font-size:1.6cqw}#s24 .card p{font-size:1.25cqw}#s24 .quote{font-size:1.1cqw}
+#s25 .row{grid-template-columns:8cqw 1fr}
 .lg .row{grid-template-columns:16cqw 1fr;padding:1cqw 1.2cqw}.lg .row .k{font-size:1.05cqw}.lg .row p{font-size:1.3cqw}
 .lg .sched.cmp{font-size:1.45cqw}.lg .sched.cmp th{font-size:1cqw}.lg .sched.cmp td{padding:.85cqw 1cqw}
 .lg .quote{font-size:1.25cqw}
@@ -472,7 +472,7 @@ body.presenting.show-bar .pbar{opacity:1}
 </div>
 </div>
 <div class="foot"><span></span><span>17</span></div></div>
-<div class="notes" data-i18n="k243"><b>Notes</b>Overview slide: the next three slides take each way in turn. Most participants will use all three before Session 3.</div></div>
+<div class="notes" data-i18n="k243"><b>Notes</b>Overview slide: the next slides take each way in turn, with a hands-on example for borrowing. Most participants will use all three before Session 3.</div></div>
 
 <!-- slash -->
 <div class="wrap" id="s18"><div class="label"><span>Slide 18 · / commands</span></div>
@@ -514,8 +514,81 @@ body.presenting.show-bar .pbar{opacity:1}
 <div class="foot"><span></span><span>19</span></div></div>
 <div class="notes" data-i18n="k273"><b>Notes</b>Show the Skills settings in the desktop app and the built-in skills already switched on. The menu path can change between versions; if it has moved, search the app’s settings for “Skills”. A skill is instructions Claude will follow, so a borrowed skill deserves the same care as any software you install.</div></div>
 
+<!-- example: impeccable -->
+<div class="wrap" id="s20"><div class="label"><span>Slide 20 · Example: Impeccable</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k356">Part 2 · Borrowing Skills: An Example</span></div>
+<div class="in lg">
+<h2 data-i18n="k357">Let’s borrow one: Impeccable, a design skill for websites</h2>
+<p data-i18n="k358" class="sub">It teaches Claude to design with more care, so pages look less like every other AI-made site. First, the four checks</p>
+<div style="display:flex;flex-direction:column;gap:1cqw;flex:1;justify-content:center">
+<div class="row"><span data-i18n="k359" class="k">Who made it?</span><p data-i18n="k360">Paul Bakaus. It is free and open source: github.com/pbakaus/impeccable</p></div>
+<div class="row"><span data-i18n="k361" class="k">What does it say?</span><p data-i18n="k362">Open plugin/skills/impeccable/SKILL.md on that page and read the first screen.</p></div>
+<div class="row" style="border-left-color:var(--red-ink);background:var(--red-bg)"><span data-i18n="k363" class="k" style="color:var(--red-ink)">Scripts? Internet?</span><p data-i18n="k364">Yes to both. It downloads and runs a small helper program, and fetches design ideas from impeccable.style.</p></div>
+<div class="row"><span data-i18n="k365" class="k">Safe to test?</span><p data-i18n="k366">Yes, in a new empty folder, with public information only.</p></div>
+</div>
+</div>
+<div class="foot"><span></span><span>20</span></div></div>
+<div data-i18n="k367" class="notes"><b>Notes</b>Two minutes. This is the checklist from the previous slide, applied to a real skill. Open the GitHub page and scroll through SKILL.md: it is plain text, and nobody needs to understand all of it. Be honest about the third check: a skill that runs a program is a bigger decision than one that is only text. We accept it here because the source is public and the test folder is empty. On a ministry computer, ask IT first. Anyone who prefers not to install it can watch your screen.</div></div>
+
+<!-- round 1: without -->
+<div class="wrap" id="s21"><div class="label"><span>Slide 21 · Round 1: without the skill</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k368">Hands on · Round 1, without the skill</span></div>
+<div class="in lg">
+<h2 data-i18n="k369">Round 1: build a website for your Ministry of Health</h2>
+<p data-i18n="k370" class="sub">Do this before you install anything, so you have something to compare with</p>
+<div class="grid" style="grid-template-columns:1fr 1.25fr;flex:1;gap:2.4cqw;align-items:center">
+<div class="flow" style="gap:1.4cqw">
+<div class="st"><span class="dot">1</span><div><b data-i18n="k371">Make a new, empty folder</b><p data-i18n="k372">On your desktop. Call it <b style="display:inline;font-size:inherit">site-without</b>.</p></div></div>
+<div class="st"><span class="dot">2</span><div><b data-i18n="k373">Start a Cowork task there</b><p data-i18n="k374">Choose the folder, then paste the prompt with your country filled in.</p></div></div>
+<div class="st"><span class="dot">3</span><div><b data-i18n="k375">Let it work</b><p data-i18n="k376">While it builds, go to the next slide and install the skill.</p></div></div>
+</div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border);padding:1.8cqw"><span data-i18n="k377" class="k">The prompt: same one for both rounds</span>
+<div data-i18n="k378" class="quote" style="line-height:1.55">“Build a one-page website for the Ministry of Health of [your country]. It is for the public and for district health teams. Include what the ministry does, the NTD programme, the next MDA campaign and how to contact us. Where you don’t know a fact, write a clear placeholder. Label the page ‘Practice draft’ and do not use official logos. Save it as one HTML file in this folder.”</div></div>
+</div>
+<div data-i18n="k379" class="banner red">Practice only: do not publish this page. It would look like an official ministry site.</div>
+</div>
+<div class="foot"><span></span><span>21</span></div></div>
+<div data-i18n="k380" class="notes"><b>Notes</b>Paste the prompt into the Meet chat. The order matters: once Impeccable is installed, Claude may use it by itself on any design task, and there would be no fair “without” version. Anyone who already has it should turn it off for this round. Remind people not to put real contacts or unpublished figures in the prompt.</div></div>
+
+<!-- install -->
+<div class="wrap" id="s22"><div class="label"><span>Slide 22 · Install Impeccable</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k381">Hands on · Install the skill</span></div>
+<div class="in lg">
+<h2 data-i18n="k382">Install Impeccable in the desktop app</h2>
+<p data-i18n="k383" class="sub">It comes as a plugin: a package that can hold one or more skills. No ZIP file needed</p>
+<div class="grid g4" style="flex:1;align-items:stretch">
+<div class="card"><div class="letter">1</div><h3 data-i18n="k384">Open Plugins</h3><p data-i18n="k385">In the left sidebar, open <b>Customize</b>, then the <b>Plugins</b> tab.</p></div>
+<div class="card"><div class="letter">2</div><h3 data-i18n="k386">Add the source</h3><p data-i18n="k387">Click <b>Add → Add marketplace → Add from a repository</b>, and enter:</p><div class="quote mt-auto" style="font-size:1.15cqw">pbakaus/impeccable</div></div>
+<div class="card"><div class="letter">3</div><h3 data-i18n="k388">Add the plugin</h3><p data-i18n="k389">Find <b>Impeccable</b> in the list, open it and click <b>Add</b>.</p></div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border)"><div class="letter">4</div><h3 data-i18n="k390">Check it is there</h3><p data-i18n="k391">Start a new Cowork task and type / in the message box. You should see:</p><div class="quote mt-auto" style="font-size:1.15cqw">impeccable</div></div>
+</div>
+<div data-i18n="k392" class="banner sky"><b>Can’t see “Add marketplace”?</b> Menus differ by version and workspace. Post in Slack, and follow on the instructor’s screen for now.</div>
+</div>
+<div class="foot"><span></span><span>22</span></div></div>
+<div data-i18n="k393" class="notes"><b>Notes</b>Do this live on your screen, slowly. Before the session, run the whole path with a participant account, not an admin one: a workspace owner can restrict plugins, and menu names change between versions. In newer layouts, Plugins may sit directly in the sidebar. The previous slide’s website keeps building while people install. To remove the skill later, go back to the same Plugins tab.</div></div>
+
+<!-- round 2: with -->
+<div class="wrap" id="s23"><div class="label"><span>Slide 23 · Round 2: with the skill</span></div>
+<div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k394">Hands on · Round 2, with the skill</span></div>
+<div class="in lg">
+<h2 data-i18n="k395">Round 2: same prompt, now with Impeccable</h2>
+<div class="grid" style="grid-template-columns:1fr 1fr;flex:1;gap:2.4cqw;align-items:center">
+<div class="flow" style="gap:1.6cqw">
+<div class="st"><span class="dot">1</span><div><b data-i18n="k396">Make a second empty folder</b><p data-i18n="k397">Call it <b style="display:inline;font-size:inherit">site-with</b>, so Claude cannot copy the first site.</p></div></div>
+<div class="st"><span class="dot">2</span><div><b data-i18n="k398">Start a new Cowork task there</b><p data-i18n="k399">Type /, pick <b style="display:inline;font-size:inherit">impeccable</b>, then paste the same prompt.</p></div></div>
+<div class="st"><span class="dot">3</span><div><b data-i18n="k400">Answer its questions</b><p data-i18n="k401">It asks who the site is for and which direction you prefer. That is the skill at work.</p></div></div>
+<div class="st"><span class="dot">4</span><div><b data-i18n="k402">Open both pages side by side</b><p data-i18n="k403">Double-click each HTML file to open it in your browser.</p></div></div>
+</div>
+<div class="card" style="background:var(--sky-soft);border-color:var(--sky-border);padding:2cqw"><span data-i18n="k404" class="k">Compare the two</span>
+<ul style="gap:1.1cqw"><li data-i18n="k405">Which one would a district health officer <b>find their way around</b> faster?</li><li data-i18n="k406">Which one looks like <b>your country’s ministry</b>, and which could be anyone’s?</li><li data-i18n="k407">Did either one <b>invent a fact</b>? Good design makes a wrong number look right.</li><li data-i18n="k408">Was the difference <b>worth the extra time</b>?</li></ul></div>
+</div>
+<div data-i18n="k409" class="banner"><b>Post both screenshots on Slack</b> and let your classmates guess which one used the skill.</div>
+</div>
+<div class="foot"><span></span><span>23</span></div></div>
+<div data-i18n="k410" class="notes"><b>Notes</b>Same prompt, same Claude: the only thing that changed is the skill. Round 2 takes longer because the skill asks questions and checks its work. It may also ask once whether it can share anonymous usage data; saying no is fine. Have your own finished pair ready to show in case builds are slow, and let people finish after class: it counts as homework step 4, “Try a borrowed skill”. Close with the bridge to the next slide: somebody wrote down what they know about design, and now everyone can use it. What do you know that is worth writing down?</div></div>
+
 <!-- build -->
-<div class="wrap" id="s20"><div class="label"><span>Slide 20 · Build your own</span></div>
+<div class="wrap" id="s24"><div class="label"><span>Slide 24 · Build your own</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k274">Part 2 · Build Your Own</span></div>
 <div class="in lg">
 <h2 data-i18n="k275">Turn a prompt that works into a skill in five steps</h2>
@@ -528,11 +601,11 @@ body.presenting.show-bar .pbar{opacity:1}
 </div>
 <div class="banner sky" data-i18n="k287"><b>Try the skill builder</b> at amplify-course.com/course-2: paste your prompt and it drafts the SKILL.md for you to check and upload.</div>
 </div>
-<div class="foot"><span></span><span>20</span></div></div>
+<div class="foot"><span></span><span>24</span></div></div>
 <div class="notes" data-i18n="k288"><b>Notes</b>Demonstrate steps 2 to 5 live with the coverage prompt from Session 1. Claude has a built-in skill for creating skills, so it will interview you and produce the file; in Chat it can save the skill straight to your account. Step 5 is the one people skip: a skill that has only seen one example has not been tested.</div></div>
 
 <!-- worked skill -->
-<div class="wrap" id="s21"><div class="label"><span>Slide 21 · A worked skill</span></div>
+<div class="wrap" id="s25"><div class="label"><span>Slide 25 · A worked skill</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k289">Part 2 · Worked NTD Skill</span></div>
 <div class="in lg" style="flex-direction:row;gap:3cqw">
 <div style="flex:1;display:flex;flex-direction:column;gap:1.4cqw">
@@ -565,11 +638,11 @@ national review committee.
 5. Before finishing, recheck the totals against the
    source files and say what you could not verify.</div>
 </div>
-<div class="foot"><span></span><span>21</span></div></div>
+<div class="foot"><span></span><span>25</span></div></div>
 <div class="notes" data-i18n="k301"><b>Notes</b>This is the prompt from Session 1, slide 19, reorganised as a file. Point out that nothing here is new: it is P–T–C–F–I with a description on top. The description is written in the words a colleague would use to ask for the task, so Claude can recognise the request. Run it live on the practice files with /mda-coverage-summary if you have set it up.</div></div>
 
 <!-- repeat vs once -->
-<div class="wrap" id="s22"><div class="label"><span>Slide 22 · Repeat or once?</span></div>
+<div class="wrap" id="s26"><div class="label"><span>Slide 26 · Repeat or once?</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k302">Part 2 · What Repeats?</span></div>
 <div class="in lg">
 <h2 data-i18n="k303">Separate the steps that repeat from the ones you do once</h2>
@@ -582,11 +655,11 @@ national review committee.
 </div>
 <div class="banner" data-i18n="k315"><b>Rule of thumb:</b> if you have given Claude the same instructions twice, the third time should be a skill.</div>
 </div>
-<div class="foot"><span></span><span>22</span></div></div>
+<div class="foot"><span></span><span>26</span></div></div>
 <div class="notes" data-i18n="k316"><b>Notes</b>This is the bridge to the breakout. The right-hand column is where your expertise lives and stays with you. The left-hand column is where a skill saves time every month. Ask one participant to name a step from their own project and place it.</div></div>
 
 <!-- breakout -->
-<div class="wrap" id="s23"><div class="label"><span>Slide 23 · Breakout</span></div>
+<div class="wrap" id="s27"><div class="label"><span>Slide 27 · Breakout</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k317">Part 3 · Breakout Activity</span></div>
 <div class="in lg">
 <h2 data-i18n="k318">Breakout: sharpen your project, then find what repeats</h2>
@@ -597,11 +670,11 @@ national review committee.
 </div>
 <div class="banner sky" data-i18n="k326">The course-2 page has this prompt ready to copy, and a sorter for your steps that saves the result for Slack.</div>
 </div>
-<div class="foot"><span></span><span>23</span></div></div>
+<div class="foot"><span></span><span>27</span></div></div>
 <div class="notes" data-i18n="k327"><b>Notes</b>15 minutes in breakout rooms, one instructor per room where possible. In step 1, encourage people to push back on the AI’s questions rather than accept its rewrite: the aim is a statement sharper than the one on Slack, in their own words. In step 3, steer people towards a step that is small and repeats often; that makes a good first skill.</div></div>
 
 <!-- homework -->
-<div class="wrap" id="s24"><div class="label"><span>Slide 24 · Homework</span></div>
+<div class="wrap" id="s28"><div class="label"><span>Slide 28 · Homework</span></div>
 <div class="slide"><div class="top"><img alt="" src="img/logo.png"/><span data-i18n="k328">Before Session 3 · Homework</span><span class="pill" data-i18n="k329">Due Before Session 3 · All on Slack</span></div>
 <div class="in lg">
 <h2 data-i18n="k330">Four steps before Session 3</h2>
@@ -614,11 +687,11 @@ national review committee.
 </div>
 <div class="banner sky" data-i18n="k340">Submit in your private channel as <b>FirstNameLastName_Assignment2</b>, with the file from the course-2 page and your SKILL.md.</div>
 </div>
-<div class="foot"><span data-i18n="k341">amplify-course.com · Next live class: Session 3 — Connectors: built-in &amp; custom</span><span>24</span></div></div>
+<div class="foot"><span data-i18n="k341">amplify-course.com · Next live class: Session 3 — Connectors: built-in &amp; custom</span><span>28</span></div></div>
 <div class="notes" data-i18n="k342"><b>Notes</b>Four homework steps before Session 3, all on Slack, matching the Homework section of the course-2 page. Point out the file name, FirstNameLastName_Assignment2, and ask people to attach their SKILL.md so instructors can give feedback on it. Then use the remaining 10 minutes as slack time: help with the desktop app, Cowork permissions and uploading skills.</div></div>
 
 <!-- thanks -->
-<div class="wrap" id="s25"><div class="label"><span>Slide 25 · Thank you</span></div>
+<div class="wrap" id="s29"><div class="label"><span>Slide 29 · Thank you</span></div>
 <div class="slide night"><div class="top" style="color:#fff"><img alt="" src="img/logo.png" style="filter:brightness(0) invert(1)"/><span data-i18n="k343">Cohort 2 · 2027</span><span class="pill" data-i18n="k344">Session 2 of 8</span></div>
 <div class="in" style="justify-content:center;gap:2cqw">
 <h2 data-i18n="k345" style="font-size:6cqw">Thank you</h2>
@@ -629,7 +702,7 @@ national review committee.
 <div class="card"><span class="k" data-i18n="k352">Course companion</span><h3>amplify-course.com/course-2</h3><p data-i18n="k353">Today’s practice files, skill builder and homework</p></div>
 </div>
 </div>
-<div class="foot"><span data-i18n="k354">amplify-course.com · Supported by the Gates Foundation &amp; Sightsavers · In collaboration with WHO ESPEN</span><span>25</span></div></div>
+<div class="foot"><span data-i18n="k354">amplify-course.com · Supported by the Gates Foundation &amp; Sightsavers · In collaboration with WHO ESPEN</span><span>29</span></div></div>
 <div class="notes" data-i18n="k355"><b>Notes</b>Thank everyone. Homework is due before Session 3 on Thursday 18 March. Questions go to Slack, not email or WhatsApp.</div></div>
 <script src="slides-fr.js"></script>
 <script>
